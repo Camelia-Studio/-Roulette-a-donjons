@@ -1,0 +1,8 @@
+image: mwienk/docker-lftp
+
+deploy:
+  stage: deploy
+  script:
+  - lftp -c "set ftp:ssl-allow no; open -u $USERNAME,$PASSWORD $HOST;  cd concepts.esenjin.xyz/roulette-donjons; mirror -Rnev --parallel=10"
+  only:
+  - master
