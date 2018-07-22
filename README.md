@@ -17,6 +17,8 @@ ___________
 
 Il est possible d'utiliser cet outil à l'adresse suivante : http://ersatz.xyz/donjons
 
+Un problème ? Des améliorations à proposer ? Ou tout simplement échanger autour du projet ? Rejoignez-nous sur Discord ! https://discord.gg/nBuZ9vJ dans le canal *#dev_plateformes*. Nous vous y accueillerons à bras ouverts ;)
+
 Le code original a été pris à cette adresse : https://codepen.io/kkoutoup/pen/zxmGLE
 
 Sont utilisés : HTML,CSS & jQuery.
