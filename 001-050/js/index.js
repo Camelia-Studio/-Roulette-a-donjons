@@ -60,6 +60,10 @@
 	    	quote:"Caverne des Bulbes",
 	    	name:"Bulbig Brozeur"
 	    },
+	    {
+	    	quote:"Tu ne voudrais pas plutôt aller finir les quêtes que tu as en cours ?",
+	    	name:"La Voix de la Raison"
+	    }
 
 	];
 		

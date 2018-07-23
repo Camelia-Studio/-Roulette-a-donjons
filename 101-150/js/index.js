@@ -95,6 +95,10 @@
 	    {
 	    	quote:"Galerie du Phossile",
 	    	name:"Phossile"
+	    },
+	    {
+	    	quote:"Tu devrais aussi t'intéresser au JcJ. Va donc taper un percepteur !",
+	    	name:"La Voix de la Raison"
 	    }
 
 	];

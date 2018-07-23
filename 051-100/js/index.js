@@ -79,6 +79,10 @@
 	    {
 	    	quote:"Fabrique de Malléfisk",
 	    	name:"Malléfisk"
+	    },
+	    {
+	    	quote:"Tu mérites un peu de repos non ? Reste glander au zaap aujourd'hui.",
+	    	name:"La Voix de la Raison"
 	    }
 
 	];

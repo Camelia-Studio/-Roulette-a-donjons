@@ -391,6 +391,10 @@
 	    {
 	    	quote:"Brasserie du roi Dazak",
 	    	name:"Dazak Martegel"
+	    },
+	    {
+	    	quote:"Parmis toutes les possibilités, tu tombes sur moi ? Nos destins sont certainement liés !",
+	    	name:"La Voix de la Raison"
 	    }
 
 	];

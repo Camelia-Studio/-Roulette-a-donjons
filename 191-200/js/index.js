@@ -79,6 +79,10 @@
 	    {
 	    	quote:"Brasserie du roi Dazak",
 	    	name:"Dazak Martegel"
+	    },
+	    {
+	    	quote:"Fouyaya. Les donjons de ce niveau sont bien trop difficiles pour toi !",
+	    	name:"La Voix de la Raison"
 	    }
 
 	];

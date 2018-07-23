@@ -75,6 +75,10 @@
 	    {
 	    	quote:"Camp du Comte Razof",
 	    	name:"Comte Razof"
+	    },
+	    {
+	    	quote:"Il fait beau aujourd'hui, tu devrais aller prendre l'air dehors.",
+	    	name:"La Voix de la Raison"
 	    }
 
 	];
