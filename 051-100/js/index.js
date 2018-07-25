@@ -74,7 +74,7 @@
 	    },
 	    {
 	    	quote:"Théâtre de Dramak",
-	    	name:"mMître des Pantins"
+	    	name:"Maître des Pantins"
 	    },
 	    {
 	    	quote:"Fabrique de Malléfisk",
