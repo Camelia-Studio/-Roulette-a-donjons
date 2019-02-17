@@ -4,32 +4,75 @@
 <head>
   <meta charset="UTF-8">
   <title>Roulette à donjons</title>
-      <link rel="stylesheet" href="css/style.css"> 
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="css/bootstrap.min.css" >
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/bootstrap.min.js"></script>
 </head>
 
 <body>
   <html lang="fr">
-<head>
-	<meta charset="UTF-8">
-	<title>Roulette à donjons</title>
-	<link rel="stylesheet" href="quote.css">
-	<link href='https://fonts.googleapis.com/css?family=Roboto:400,700' rel='stylesheet' type='text/css'>
-</head>
-<body>
-	<div id="container">
-		<h2>Ce site vous permet de consulter Écaflip, afin de savoir quel donjon aller faire avec votre guilde.</h2>
-		<h2>Commencez par choisir la tranche de niveau qui vous correspond ci-dessous.</h2>
-			<div id="buttonContainer">
-				<a href="./001-050/index.html" target="_blank" id="quoteButton">Niveau 1 à 50</a>
-				<a href="./051-100/index.html" target="_blank" id="quoteButton">Niveau 51 à 100</a>
-				<a href="./101-150/index.html" target="_blank" id="quoteButton">Niveau 101 à 150</a>
-				<a href="./151-190/index.html" target="_blank" id="quoteButton">Niveau 151 à 190</a>
-				<a href="./191-200/index.html" target="_blank" id="quoteButton">Niveau 191 à 200</a>
-				<a href="./001-200/index.html" target="_blank" id="quoteButton">Tous les niveaux</a>
-		</div><!--end buttonContainer-->
-		<p>Cet outil a été réalisé par <a href="http://esenjin.xyz" target="_blank">Esenjin</a>, meneur de <a href="https://www.dofus.com/fr/forum/1599-guildes/2246631-guilde-compagnie-sufokia-10-ans" target="_blank">La Compagnie de Sufokia</a> sur le serveur <i>Pandore</i> (anciennement <i>Maimane</i>). Vous pouvez retrouver plus de renseignements sur <a href="./infos.html" target="_blank">la page infos</a>.</p>
 
-	</div><!--end container-->
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <a class="navbar-brand" href="#">Roulette à donjons</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNavDropdown">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">Accueil <span class="sr-only">(actuel)</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="infos.html">Informations</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="https://lab.shelter.moe/camelia-studio/roulette-donjons" target="_blank">Contribuer &#8599;</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="soutenir.html">Soutenir</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="livre.html">Infos base</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="faq.html">FAQ</a>
+      </li>
+
+    </ul>
+  </div>
+</nav>
+
+<main role="main">
+
+      <section class="jumbotron text-center">
+        <div class="container">
+          <h1 class="jumbotron-heading">Roulette à donjons</h1>
+          <p><img  width="300px" alt="des" src="logo_écaflip.png"></p>
+          <h2 class="lead text-muted">Ce site vous permet de consulter Écaflip, afin de savoir quel donjon aller faire avec votre guilde !</h2>
+
+      			<p>
+      				<a href="roulette.html" target="_blank"><button target="_blank" id="quoteButton">Tourner la roulette</button></a>
+      		 </p>
+      		<p>Cet outil a été réalisé pour <a href="https://www.dofus.com/fr/forum/1599-guildes/2246631-guilde-compagnie-sufokia-10-ans" target="_blank">La Compagnie de Sufokia</a> (guilde sur le serveur Pandore). Vous pouvez retrouver plus de renseignements sur <a href="./infos.html" target="_blank">la page infos</a>.</p>
+          <p>Sauf mention contraire, toutes les illustrations présentes sur ce site sont la propriété d'<img src="img/logo_ankama.png"> <b>Ankama Games ©</b>, tous droits réservés.</p>
+          <p>Cet outil est distribué sous licence <img src="img/cc.png"> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.fr" target="_blank">Creative Commons 4.0</a></p>
+        </div>
+      </section>
+
+<div id="slider">
+  <figure>
+    <img src="img/carrousel/Gg-Ez.png" alt>
+    <img src="img/carrousel/Hidsad.png" alt>
+    <img src="img/carrousel/Nerf-This-X.png" alt>
+    <img src="img/carrousel/Okita-Souji.png" alt>
+    <img src="img/carrousel/Jmeposesurladalle.png" alt>
+  </figure>
+</div>
+
+    </main>
+
 </body>
 </html>
 
