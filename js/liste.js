@@ -12,7 +12,7 @@ $(document).ready(function(){
         clef: "Clef de la Crypte de Kardorim",
         composition: "img/compo/1.png",
         placement: "img/places/1.png",
-        succès: [
+        succes: [
             "Zombie",
             "Premier",
             "Duo",
@@ -20,7 +20,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "2",
@@ -34,7 +34,7 @@ $(document).ready(function(){
         clef: "Clef des Champs",
         composition: "img/compo/2.png",
         placement: "img/places/2.png",
-        succès: [
+        succes: [
             "Collant",
             "Premier",
             "Duo",
@@ -42,7 +42,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "3",
@@ -56,7 +56,7 @@ $(document).ready(function(){
         clef: "Clef du Château Ensablé",
         composition: "img/compo/3.png",
         placement: "img/places/3.png",
-        succès: [
+        succes: [
             "Anachorète",
             "Versatile",
             "Duo",
@@ -64,7 +64,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "4",
@@ -78,7 +78,7 @@ $(document).ready(function(){
         clef: "Clef de la Cour du Bouftou Royal",
         composition: "img/compo/4.png",
         placement: "img/places/4.png",
-        succès: [
+        succes: [
             "Pusillanime",
             "Blitzkrieg",
             "Duo",
@@ -86,7 +86,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "5",
@@ -100,7 +100,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Scarafeuilles",
         composition: "img/compo/5.png",
         placement: "img/places/5.png",
-        succès: [
+        succes: [
             "Zombie",
             "Mains Propres",
             "Duo",
@@ -108,7 +108,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "6",
@@ -122,7 +122,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Tofus",
         composition: "img/compo/6.png",
         placement: "img/places/6.png",
-        succès: [
+        succes: [
             "Statue",
             "Versatile",
             "Duo",
@@ -130,7 +130,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "7",
@@ -144,7 +144,7 @@ $(document).ready(function(){
         clef: "Clef de la Maison Fantôme",
         composition: "img/compo/7.png",
         placement: "img/places/7.png",
-        succès: [
+        succes: [
             "Anachorète",
             "Dernier",
             "Duo",
@@ -152,7 +152,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Djim",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "8",
@@ -166,7 +166,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Squelettes",
         composition: "img/compo/8.png",
         placement: "img/places/8.png",
-        succès: [
+        succes: [
             "Nomade",
             "Premier",
             "Duo",
@@ -174,7 +174,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "9",
@@ -188,7 +188,7 @@ $(document).ready(function(){
         clef: "Clef de la Cache de Kankreblath",
         composition: "img/compo/9.png",
         placement: "img/places/9.png",
-        succès: [
+        succes: [
             "Collant",
             "Dernier",
             "Duo",
@@ -196,7 +196,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Posséder la « Baguette Rikiki »"
+        specificites: "Posséder la « Baguette Rikiki »"
 },
 {
         id: "10",
@@ -210,7 +210,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Bworks",
         composition: "img/compo/10.png",
         placement: "img/places/10.png",
-        succès: [
+        succes: [
             "Anachorète",
             "Premier",
             "Duo",
@@ -218,7 +218,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "11",
@@ -232,7 +232,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Forgerons",
         composition: "img/compo/11.png",
         placement: "img/places/11.png",
-        succès: [
+        succes: [
             "Nomade",
             "Premier",
             "Duo",
@@ -240,7 +240,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "12",
@@ -254,7 +254,7 @@ $(document).ready(function(){
         clef: "Il faut utiliser un Œuf de Larve Dorée",
         composition: "img/compo/12.png",
         placement: "img/places/12.png",
-        succès: [
+        succes: [
             "Pusillanime",
             "Versatile",
             "Duo",
@@ -262,7 +262,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être au moins 2 personnages"
+        specificites: "Être au moins 2 personnages"
 },
 {
         id: "13",
@@ -276,7 +276,7 @@ $(document).ready(function(){
         clef: "Clef de la Grotte Hesque",
         composition: "img/compo/13.png",
         placement: "img/places/13.png",
-        succès: [
+        succes: [
             "Hardi",
             "Blitzkrieg",
             "Duo",
@@ -284,7 +284,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
+        specificites: "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
         id: "14",
@@ -298,7 +298,7 @@ $(document).ready(function(){
         clef: "Clef du Nid du Kwakwa",
         composition: "img/compo/14.png",
         placement: "img/places/14.png",
-        succès: [
+        succes: [
             "Zombie",
             "Mains Propres",
             "Duo",
@@ -306,7 +306,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "15",
@@ -320,7 +320,7 @@ $(document).ready(function(){
         clef: "Clef de la caverne des Bulbes",
         composition: "img/compo/15.png",
         placement: "img/places/15.png",
-        succès: [
+        succes: [
             "Anachorète",
             "Mains Propres",
             "Duo",
@@ -328,7 +328,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être au moins 2 personnages et il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
+        specificites: "Être au moins 2 personnages et il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
 },
 {
         id: "16",
@@ -342,7 +342,7 @@ $(document).ready(function(){
         clef: "Clef du Château du Wa Wabbit",
         composition: "img/compo/16.png",
         placement: "img/places/16.png",
-        succès: [
+        succes: [
             "Hardi",
             "Blitzkrieg",
             "Duo",
@@ -350,7 +350,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "17",
@@ -364,7 +364,7 @@ $(document).ready(function(){
         clef: "Clef du Village Kanniboul",
         composition: "img/compo/17.png",
         placement: "img/places/17.png",
-        succès: [
+        succes: [
             "Zombie",
             "Premier",
             "Duo",
@@ -372,7 +372,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Posséder 1 « Casque », 1 « Ailes en bois » et 1 « Ticket pour l'Île de Moon » et vous rendre au canon en 11,10 pour débloquer l'accès à l'île"
+        specificites: "Posséder 1 « Casque », 1 « Ailes en bois » et 1 « Ticket pour l'Île de Moon » et vous rendre au canon en 11,10 pour débloquer l'accès à l'île"
 },
 {
         id: "18",
@@ -386,7 +386,7 @@ $(document).ready(function(){
         clef: "Clef du Clos des Blops",
         composition: "img/compo/18.png",
         placement: "img/places/18.png",
-        succès: [
+        succes: [
             "Duel",
             "Pusillanime",
             "Duo",
@@ -394,7 +394,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Il y a 4 boss dans 4 salles distinctes ce qui nécessite de faire 4 fois le donjon pour réussir les succès"
+        specificites: "Il y a 4 boss dans 4 salles distinctes ce qui nécessite de faire 4 fois le donjon pour réussir les succes"
 },
 {
         id: "19",
@@ -408,7 +408,7 @@ $(document).ready(function(){
         clef: "Il faut manger une « Multigely » ce qui téléporte dedans le donjon",
         composition: "img/compo/19.png",
         placement: "img/places/19.png",
-        succès: [
+        succes: [
             "Duel",
             "Collant",
             "Duo",
@@ -416,7 +416,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Pour avoir les 4 boss dans le même combat à la fin, ne combattez pas deux fois un groupe comportant le plus d'une couleur de Gelée"
+        specificites: "Pour avoir les 4 boss dans le même combat à la fin, ne combattez pas deux fois un groupe comportant le plus d'une couleur de Gelée"
 },
 {
         id: "20",
@@ -430,7 +430,7 @@ $(document).ready(function(){
         clef: "Clef du Laboratoire de Brumen Tinctorias",
         composition: "img/compo/20.png",
         placement: "img/places/20.png",
-        succès: [
+        succes: [
             "Dernier",
             "Anachorète",
             "Duo",
@@ -438,7 +438,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Nécessite d'avoir fini la quête « Où est passée la 7e Compagnie ? » pour y accéder"
+        specificites: "Nécessite d'avoir fini la quête « Où est passée la 7e Compagnie ? » pour y accéder"
 },
 {
         id: "21",
@@ -452,7 +452,7 @@ $(document).ready(function(){
         clef: "Clef de l'Arche d'Otomaï",
         composition: "img/compo/21.png",
         placement: "img/places/21.png",
-        succès: [
+        succes: [
             "Premier",
             "Économe",
             "Duo",
@@ -460,7 +460,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Avoir fait les quêtes « Le nouveau Monde », « L'Île des naufragés » et la quête du « Gardien du Pont de la Mort » pour accéder à la zone"
+        specificites: "Avoir fait les quêtes « Le nouveau Monde », « L'Île des naufragés » et la quête du « Gardien du Pont de la Mort » pour accéder à la zone"
 },
 {
         id: "22",
@@ -474,7 +474,7 @@ $(document).ready(function(){
         clef: "Clef des Pitons Rocheux des Craqueleurs",
         composition: "img/compo/22.png",
         placement: "img/places/22.png",
-        succès: [
+        succes: [
             "Pusillanime",
             "Premier",
             "Duo",
@@ -482,7 +482,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "23",
@@ -496,7 +496,7 @@ $(document).ready(function(){
         clef: "Clef du Repaire de Daïgoro",
         composition: "img/compo/23.png",
         placement: "img/places/23.png",
-        succès: [
+        succes: [
             "Pusillanime",
             "Premier",
             "Duo",
@@ -504,7 +504,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
+        specificites: "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
 },
 {
         id: "24",
@@ -518,7 +518,7 @@ $(document).ready(function(){
         clef: "Clef du Terrier du Wa Wabbit",
         composition: "img/compo/24.png",
         placement: "img/places/24.png",
-        succès: [
+        succes: [
             "Mains Propres",
             "Blitzkrieg",
             "Duo",
@@ -526,7 +526,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "25",
@@ -540,7 +540,7 @@ $(document).ready(function(){
         clef: "Clef du Cimetière des Mastodontes",
         composition: "img/compo/25.png",
         placement: "img/places/25.png",
-        succès: [
+        succes: [
             "Mains Propres",
             "Zombie",
             "Duo",
@@ -548,7 +548,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "26",
@@ -562,7 +562,7 @@ $(document).ready(function(){
         clef: "Clef de l'Antre de la Reine Nyée",
         composition: "img/compo/26.png",
         placement: "img/places/26.png",
-        succès: [
+        succes: [
             "Premier",
             "Hardi",
             "Duo",
@@ -570,7 +570,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "27",
@@ -584,7 +584,7 @@ $(document).ready(function(){
         clef: "Clef du Domaine Ancestral",
         composition: "img/compo/27.png",
         placement: "img/places/27.png",
-        succès: [
+        succes: [
             "Nomade",
             "Premier",
             "Duo",
@@ -592,7 +592,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "28",
@@ -606,7 +606,7 @@ $(document).ready(function(){
         clef: "Clef du Bateau du Chouque",
         composition: "img/compo/28.png",
         placement: "img/places/28.png",
-        succès: [
+        succes: [
             "Dernier",
             "Nomade",
             "Duo",
@@ -614,7 +614,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Posséder 1 « Casque », 1 « Ailes en bois » et 1 « Ticket pour l'Île de Moon » et vous rendre au canon en 11,10 pour débloquer l'accès à l'île"
+        specificites: "Posséder 1 « Casque », 1 « Ailes en bois » et 1 « Ticket pour l'Île de Moon » et vous rendre au canon en 11,10 pour débloquer l'accès à l'île"
 },
 {
         id: "29",
@@ -628,7 +628,7 @@ $(document).ready(function(){
         clef: "Clef du Chapiteau des Magik Riktus",
         composition: "img/compo/29.png",
         placement: "img/places/29.png",
-        succès: [
+        succes: [
             "Collant",
             "Hardi",
             "Duo",
@@ -639,7 +639,7 @@ $(document).ready(function(){
             "Pého",
             "Leukide"
                     ],
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "30",
@@ -653,7 +653,7 @@ $(document).ready(function(){
         clef: "Clef de l'Antre du Dragon Cochon",
         composition: "img/compo/30.png",
         placement: "img/places/30.png",
-        succès: [
+        succes: [
             "Hardi",
             "Versatile",
             "Duo",
@@ -661,7 +661,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "31",
@@ -675,7 +675,7 @@ $(document).ready(function(){
         clef: "Clef de la Caverne du Koulosse",
         composition: "img/compo/31.png",
         placement: "img/places/31.png",
-        succès: [
+        succes: [
             "Zombie",
             "Mains Propres",
             "Duo",
@@ -683,7 +683,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "32",
@@ -697,7 +697,7 @@ $(document).ready(function(){
         clef: "Clef de la Tanière du Meulou",
         composition: "img/compo/32.png",
         placement: "img/places/32.png",
-        succès: [
+        succes: [
             "Premier",
             "Hardi",
             "Duo",
@@ -705,7 +705,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "33",
@@ -719,7 +719,7 @@ $(document).ready(function(){
         clef: "Clef de l'Arbre de Moon",
         composition: "img/compo/33.png",
         placement: "img/places/33.png",
-        succès: [
+        succes: [
             "Versatile",
             "Statue",
             "Duo",
@@ -727,7 +727,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Posséder 1 « Casque », 1 « Ailes en bois » et 1 « Ticket pour l'Île de Moon » et vous rendre au canon en 11,10 pour débloquer l'accès à l'île"
+        specificites: "Posséder 1 « Casque », 1 « Ailes en bois » et 1 « Ticket pour l'Île de Moon » et vous rendre au canon en 11,10 pour débloquer l'accès à l'île"
 },
 {
         id: "34",
@@ -741,7 +741,7 @@ $(document).ready(function(){
         clef: "Clef du Théâtre de Dramak",
         composition: "img/compo/34.png",
         placement: "img/places/34.png",
-        succès: [
+        succes: [
             "Statue",
             "Mains Propres",
             "Duo",
@@ -752,7 +752,7 @@ $(document).ready(function(){
             "Djim",
             "Nahuatl"
                     ],
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "35",
@@ -766,7 +766,7 @@ $(document).ready(function(){
         clef: "Clef de la Fabrique de Malléfisk",
         composition: "img/compo/35.png",
         placement: "img/places/35.png",
-        succès: [
+        succes: [
             "Circulez",
             "Blitzkrieg",
             "Duo",
@@ -774,7 +774,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "36",
@@ -788,7 +788,7 @@ $(document).ready(function(){
         clef: "Clef du Goulet du Rasboul",
         composition: "img/compo/36.png",
         placement: "img/places/36.png",
-        succès: [
+        succes: [
             "Premier",
             "Temps qui court",
             "Duo",
@@ -796,7 +796,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
+        specificites: "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
         id: "37",
@@ -810,7 +810,7 @@ $(document).ready(function(){
         clef: "Clef de la Bibliothèque$ du Maître Corbac",
         composition: "img/compo/37.png",
         placement: "img/places/37.png",
-        succès: [
+        succes: [
             "Collant",
             "Premier",
             "Duo",
@@ -818,7 +818,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "38",
@@ -832,7 +832,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Rats de Bonta",
         composition: "img/compo/38.png",
         placement: "img/places/38.png",
-        succès: [
+        succes: [
             "Premier",
             "Hardi",
             "Duo",
@@ -840,7 +840,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "39",
@@ -854,7 +854,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Rats de Brâkmar",
         composition: "img/compo/39.png",
         placement: "img/places/39.png",
-        succès: [
+        succes: [
             "Hardi",
             "Blitzkrieg",
             "Duo",
@@ -862,7 +862,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "40",
@@ -876,7 +876,7 @@ $(document).ready(function(){
         clef: "Clef du Miausolée du Pounicheur",
         composition: "img/compo/40.png",
         placement: "img/places/40.png",
-        succès: [
+        succes: [
             "Blitzkrieg",
             "Statue",
             "Duo",
@@ -884,7 +884,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "41",
@@ -901,7 +901,7 @@ $(document).ready(function(){
                 ],
         composition: "img/compo/41.png",
         placement: "img/places/41.png",
-        succès: [
+        succes: [
             "Hardi",
             "Duel",
             "Duo",
@@ -909,7 +909,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Il faut faire au préalable le « Donjon des Blops » afin de pouvoir rentrer dans ce donjon"
+        specificites: "Il faut faire au préalable le « Donjon des Blops » afin de pouvoir rentrer dans ce donjon"
 },
 {
         id: "42",
@@ -923,7 +923,7 @@ $(document).ready(function(){
         clef: "Clef du Labyrinthe du Minotoror",
         composition: "img/compo/42.png",
         placement: "img/places/42.png",
-        succès: [
+        succes: [
             "Anachorète",
             "Mains Propres",
             "Duo",
@@ -931,7 +931,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "43",
@@ -948,7 +948,7 @@ $(document).ready(function(){
         clef: "Clef de la serre du Royalmouth",
         composition: "img/compo/43.png",
         placement: "img/places/43.png",
-        succès: [
+        succes: [
             "Mains Propres",
             "Premier",
             "Duo",
@@ -956,7 +956,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Djim",
-        spécificités: "Être de niveau 50 au minimum pour accéder à la zone"
+        specificites: "Être de niveau 50 au minimum pour accéder à la zone"
 },
 {
         id: "44",
@@ -970,7 +970,7 @@ $(document).ready(function(){
         clef: "Clef des Pandikazes",
         composition: "img/compo/44.png",
         placement: "img/places/44.png",
-        succès: [
+        succes: [
             "Premier",
             "Collant",
             "Duo",
@@ -978,7 +978,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
+        specificites: "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
 },
 {
         id: "45",
@@ -992,7 +992,7 @@ $(document).ready(function(){
         clef: "Clef Secrète du Tofulailler Royal",
         composition: "img/compo/45.png",
         placement: "img/places/45.png",
-        succès: [
+        succes: [
             "Dernier",
             "Statue",
             "Duo",
@@ -1000,7 +1000,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "46",
@@ -1017,7 +1017,7 @@ $(document).ready(function(){
                 ],
         composition: "img/compo/46.png",
         placement: "img/places/46.png",
-        succès: [
+        succes: [
             "Collant",
             "Blitzkrieg",
             "Duo",
@@ -1025,7 +1025,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "47",
@@ -1039,7 +1039,7 @@ $(document).ready(function(){
         clef: "Clef du Repaire de Skeunk",
         composition: "img/compo/47.png",
         placement: "img/places/47.png",
-        succès: [
+        succes: [
             "Statue",
             "Blitzkrieg",
             "Duo",
@@ -1047,7 +1047,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "48",
@@ -1061,7 +1061,7 @@ $(document).ready(function(){
         clef: "Clef du Mégalithe de Fraktale",
         composition: "img/compo/48.png",
         placement: "img/places/48.png",
-        succès: [
+        succes: [
             "Anachorète",
             "Blitzkrieg",
             "Duo",
@@ -1069,7 +1069,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "49",
@@ -1083,7 +1083,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Kitsounes",
         composition: "img/compo/49.png",
         placement: "img/places/49.png",
-        succès: [
+        succes: [
             "Focus",
             "Hardi",
             "Duo",
@@ -1091,7 +1091,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
+        specificites: "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
 },
 {
         id: "50",
@@ -1105,7 +1105,7 @@ $(document).ready(function(){
         clef: "Clef de la Volière de la Haute Truche",
         composition: "img/compo/50.png",
         placement: "img/places/50.png",
-        succès: [
+        succes: [
             "Premier",
             "Barbare",
             "Duo",
@@ -1113,7 +1113,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "51",
@@ -1127,7 +1127,7 @@ $(document).ready(function(){
         clef: "Clef de la Caverne d'El Piko",
         composition: "img/compo/51.png",
         placement: "img/places/51.png",
-        succès: [
+        succes: [
             "Blitzkrieg",
             "Duel",
             "Duo",
@@ -1135,7 +1135,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "52",
@@ -1149,7 +1149,7 @@ $(document).ready(function(){
         clef: "Clef du Ring du Capitaine Ekarlatte",
         composition: "img/compo/52.png",
         placement: "img/places/52.png",
-        succès: [
+        succes: [
             "Focus",
             "Statue",
             "Duo",
@@ -1157,7 +1157,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "53",
@@ -1171,7 +1171,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Firefoux",
         composition: "img/compo/53.png",
         placement: "img/places/53.png",
-        succès: [
+        succes: [
             "Statue",
             "Hardi",
             "Duo",
@@ -1184,7 +1184,7 @@ $(document).ready(function(){
             "Nékinéko",
             "Domo"
                     ],
-        spécificités: "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
+        specificites: "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
 },
 {
         id: "54",
@@ -1198,7 +1198,7 @@ $(document).ready(function(){
         clef: "Clef de la Clairière du Chêne Mou",
         composition: "img/compo/54.png",
         placement: "img/places/54.png",
-        succès: [
+        succes: [
             "Liberté",
             "Premier",
             "Duo",
@@ -1206,7 +1206,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "55",
@@ -1220,7 +1220,7 @@ $(document).ready(function(){
         clef: "Clef du Laboratoire du Tynril",
         composition: "img/compo/55.png",
         placement: "img/places/55.png",
-        succès: [
+        succes: [
             "Intouchable",
             "Zombie",
             "Duo",
@@ -1238,7 +1238,7 @@ $(document).ready(function(){
             "Boble",
             "Bihilète"
                     ],
-        spécificités: "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
+        specificites: "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
         id: "56",
@@ -1252,9 +1252,9 @@ $(document).ready(function(){
         clef: "",
         composition: "img/compo/56.png",
         placement: "img/places/56.png",
-        succès: "",
+        succes: "",
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "57",
@@ -1271,7 +1271,7 @@ $(document).ready(function(){
         clef: "Clef Mansot",
         composition: "img/compo/57.png",
         placement: "img/places/57.png",
-        succès: [
+        succes: [
             "Dernier",
             "Collant",
             "Duo",
@@ -1279,7 +1279,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "58",
@@ -1296,7 +1296,7 @@ $(document).ready(function(){
         clef: "Clef du Grolandais violent",
         composition: "img/compo/58.png",
         placement: "img/places/58png",
-        succès: [
+        succes: [
             "Circulez",
             "Statue",
             "Duo",
@@ -1304,7 +1304,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Nahuatl",
-        spécificités: "Il faut avoir fait le donjon « Excavation du Mansot Royal » pour y accéder"
+        specificites: "Il faut avoir fait le donjon « Excavation du Mansot Royal » pour y accéder"
 },
 {
         id: "59",
@@ -1318,7 +1318,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon des Rats du Château d'Amakna",
         composition: "img/compo/59.png",
         placement: "img/places/59.png",
-        succès: [
+        succes: [
             "Hardi",
             "Dernier",
             "Duo",
@@ -1326,7 +1326,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "60",
@@ -1340,7 +1340,7 @@ $(document).ready(function(){
         clef: "Clef de la Canopée du Kimbo",
         composition: "img/compo/60.png",
         placement: "img/places/60.png",
-        succès: [
+        succes: [
             "Statue",
             "Premier",
             "Duo",
@@ -1348,7 +1348,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Nahuatl",
-        spécificités: "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
+        specificites: "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
         id: "61",
@@ -1362,7 +1362,7 @@ $(document).ready(function(){
         clef: "Clef de la Salle du Minotot",
         composition: "img/compo/61.png",
         placement: "img/places/61.png",
-        succès: [
+        succes: [
             "Circulez",
             "Premier",
             "Duo",
@@ -1370,7 +1370,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "62",
@@ -1387,7 +1387,7 @@ $(document).ready(function(){
         clef: "Clef de l'Hypogée de l'Obsidiantre",
         composition: "img/compo/62.png",
         placement: "img/places/62.png",
-        succès: [
+        succes: [
             "Premier",
             "Statue",
             "Duo",
@@ -1395,7 +1395,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Nahuatl",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Épave du Grolandais Violent »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Épave du Grolandais Violent »"
 },
 {
         id: "63",
@@ -1409,7 +1409,7 @@ $(document).ready(function(){
         clef: "Clef de la Grotte de Kanigroula",
         composition: "img/compo/63.png",
         placement: "img/places/63.png",
-        succès: [
+        succes: [
             "Premier",
             "Hardi",
             "Duo",
@@ -1417,7 +1417,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "64",
@@ -1431,7 +1431,7 @@ $(document).ready(function(){
         clef: "Clef du Plateau de Ush",
         composition: "img/compo/64.png",
         placement: "img/places/64.png",
-        succès: [
+        succes: [
             "Premier",
             "Zombie",
             "Duo",
@@ -1439,7 +1439,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "65",
@@ -1456,7 +1456,7 @@ $(document).ready(function(){
         clef: "Clef de la Tanière Givrefoux",
         composition: "img/compo/65.png",
         placement: "img/places/65.png",
-        succès: [
+        succes: [
             "Premier",
             "Statue",
             "Duo",
@@ -1464,7 +1464,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Hypogée de l'Obsidiantre »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Hypogée de l'Obsidiantre »"
 },
 {
         id: "66",
@@ -1478,7 +1478,7 @@ $(document).ready(function(){
         clef: "Clef du Boyeau du Père Ver",
         composition: "img/compo/66.png",
         placement: "img/places/66.png",
-        succès: [
+        succes: [
             "Premier",
             "Zombie",
             "Duo",
@@ -1486,7 +1486,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Djim",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "67",
@@ -1500,7 +1500,7 @@ $(document).ready(function(){
         clef: "Clef de l'Horlogium de XLII",
         composition: "img/compo/67.png",
         placement: "img/places/67.png",
-        succès: [
+        succes: [
             "Barbare",
             "Collant",
             "Duo",
@@ -1508,7 +1508,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "68",
@@ -1525,7 +1525,7 @@ $(document).ready(function(){
         clef: "Clef de l'Antre du Korriandre",
         composition: "img/compo/68.png",
         placement: "img/places/68.png",
-        succès: [
+        succes: [
             "Mystique",
             "Zombie",
             "Duo",
@@ -1533,7 +1533,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Nyam",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Cavernes Givrefoux »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Cavernes Givrefoux »"
 },
 {
         id: "69",
@@ -1547,7 +1547,7 @@ $(document).ready(function(){
         clef: "Il faut se positionner sur toutes les dalles de l'île",
         composition: "img/compo/69.png",
         placement: "img/places/69.png",
-        succès: [
+        succes: [
             "Nomade",
             "Blitzkrieg",
             "Duo",
@@ -1559,7 +1559,7 @@ $(document).ready(function(){
             "Nékinéko",
             "Dynamo"
                     ],
-        spécificités: "Avoir fait les quêtes « Le nouveau Monde », « L'Île des naufragés » et la quête du « Gardien du Pont de la Mort » pour accéder à la zone"
+        specificites: "Avoir fait les quêtes « Le nouveau Monde », « L'Île des naufragés » et la quête du « Gardien du Pont de la Mort » pour accéder à la zone"
 },
 {
         id: "70",
@@ -1573,7 +1573,7 @@ $(document).ready(function(){
         clef: "Clef de la Grotte du Bworker",
         composition: "img/compo/70.png",
         placement: "img/places/70.png",
-        succès: [
+        succes: [
             "Hardi",
             "Blitzkrieg",
             "Duo",
@@ -1581,7 +1581,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "71",
@@ -1595,7 +1595,7 @@ $(document).ready(function(){
         clef: "Clef du Temple du Grand Ougah",
         composition: "img/compo/71.png",
         placement: "img/places/71.png",
-        succès: [
+        succes: [
             "Collant",
             "Dernier",
             "Duo",
@@ -1603,7 +1603,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "72",
@@ -1617,7 +1617,7 @@ $(document).ready(function(){
         clef: "Clef de la Cave du Toxoliath",
         composition: "img/compo/72.png",
         placement: "img/places/72.png",
-        succès: [
+        succes: [
             "Circulez",
             "Anachorète",
             "Duo",
@@ -1625,7 +1625,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "73",
@@ -1642,7 +1642,7 @@ $(document).ready(function(){
         clef: "Clef des cavernes du Kolosso",
         composition: "img/compo/73.png",
         placement: "img/places/73.png",
-        succès: [
+        succes: [
             "Dernier",
             "Premier",
             "Duo",
@@ -1650,7 +1650,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Pénitent",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antre du Korriandre »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antre du Korriandre »"
 },
 {
         id: "74",
@@ -1667,7 +1667,7 @@ $(document).ready(function(){
         clef: "Clef de la Tanière Givrefoux",
         composition: "img/compo/74.png",
         placement: "img/places/74.png",
-        succès: [
+        succes: [
             "Dernier",
             "Statue",
             "Duo",
@@ -1675,7 +1675,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Hypogée de l'Obsidiantre »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Hypogée de l'Obsidiantre »"
 },
 {
         id: "75",
@@ -1693,7 +1693,7 @@ $(document).ready(function(){
         clef: "Clef de la Mine de Sakaï",
         composition: "img/compo/75.png",
         placement: "img/places/75.png",
-        succès: [
+        succes: [
             "Versatile",
             "Blitzkrieg",
             "Duo",
@@ -1701,7 +1701,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île"
 },
 {
         id: "76",
@@ -1718,7 +1718,7 @@ $(document).ready(function(){
         clef: "Clef de l'Antichambre des Gloursons",
         composition: "img/compo/76.png",
         placement: "img/places/76.png",
-        succès: [
+        succes: [
             "Premier",
             "Collant",
             "Duo",
@@ -1726,7 +1726,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Caverne du Kolosso »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Caverne du Kolosso »"
 },
 {
         id: "77",
@@ -1740,7 +1740,7 @@ $(document).ready(function(){
         clef: "",
         composition: "img/compo/77.png",
         placement: "img/places/77.png",
-        succès: [
+        succes: [
             "Premier",
             "Collant",
             "Duo",
@@ -1748,7 +1748,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "78",
@@ -1762,7 +1762,7 @@ $(document).ready(function(){
         clef: "Clef du Camp du Conte Razof",
         composition: "img/compo/78.png",
         placement: "img/places/78.png",
-        succès: [
+        succes: [
             "Liberté",
             "Premier",
             "Duo",
@@ -1775,7 +1775,7 @@ $(document).ready(function(){
             "Dynamo",
             "Domo"
                     ],
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "79",
@@ -1792,7 +1792,7 @@ $(document).ready(function(){
         clef: "Clef de la Forgefroide de Missiz Frizz",
         composition: "img/compo/79.png",
         placement: "img/places/79.png",
-        succès: [
+        succes: [
             "Nomade",
             "Collant",
             "Duo",
@@ -1800,7 +1800,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Leukide",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
 },
 {
         id: "80",
@@ -1817,7 +1817,7 @@ $(document).ready(function(){
         clef: "Clef du Transporteur de Sylargh",
         composition: "img/compo/80.png",
         placement: "img/places/80.png",
-        succès: [
+        succes: [
             "Anachorète",
             "Barbare",
             "Duo",
@@ -1825,7 +1825,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Nahuatl",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
 },
 {
         id: "81",
@@ -1842,7 +1842,7 @@ $(document).ready(function(){
         clef: "Clef des Salons privés de Klime",
         composition: "img/compo/81.png",
         placement: "img/places/81.png",
-        succès: [
+        succes: [
             "Pusillanime",
             "Nomade",
             "Duo",
@@ -1850,7 +1850,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
 },
 {
         id: "82",
@@ -1867,7 +1867,7 @@ $(document).ready(function(){
         clef: "Clef du Laboratoire de Nileza",
         composition: "img/compo/82.png",
         placement: "img/places/82.png",
-        succès: [
+        succes: [
             "Pusillanime",
             "Dernier",
             "Duo",
@@ -1875,7 +1875,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Hoskar",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
 },
 {
         id: "83",
@@ -1892,7 +1892,7 @@ $(document).ready(function(){
         clef: "Clef du Donjon du Comte Harebourg",
         composition: "img/compo/83.png",
         placement: "img/places/83.png",
-        succès: [
+        succes: [
             "Versatile",
             "Statue",
             "Duo",
@@ -1900,7 +1900,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait les donjons « Forgefroide de Missiz Frizz », « Transporteur de Sylargh », « Salons privés de Klime » et « Laboratoire de Nileza »"
+        specificites: "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait les donjons « Forgefroide de Missiz Frizz », « Transporteur de Sylargh », « Salons privés de Klime » et « Laboratoire de Nileza »"
 },
 {
         id: "84",
@@ -1914,7 +1914,7 @@ $(document).ready(function(){
         clef: "Clef de l'Aquadôme de Merkator",
         composition: "img/compo/84.png",
         placement: "img/places/84.png",
-        succès: [
+        succes: [
             "Dernier",
             "Mystique",
             "Duo",
@@ -1926,7 +1926,7 @@ $(document).ready(function(){
             "Muta",
             "Proxima"
                     ],
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "85",
@@ -1940,7 +1940,7 @@ $(document).ready(function(){
         clef: "Clef du Palais du roi Nidas",
         composition: "img/compo/85.png",
         placement: "img/places/85.png",
-        succès: [
+        succes: [
             "Premier",
             "Statue",
             "Duo",
@@ -1948,7 +1948,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Nahuatl",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "86",
@@ -1962,7 +1962,7 @@ $(document).ready(function(){
         clef: "Clef du Trône de la Cour Sombre",
         composition: "img/compo/86.png",
         placement: "img/places/86.png",
-        succès: [
+        succes: [
             "Premier",
             "Collant",
             "Trio",
@@ -1970,7 +1970,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "87",
@@ -1987,7 +1987,7 @@ $(document).ready(function(){
         clef: "Clef du Ventre de la Baleine",
         composition: "img/compo/87.png",
         placement: "img/places/87.png",
-        succès: [
+        succes: [
             "Barbare",
             "Statue",
             "Duo",
@@ -2001,7 +2001,7 @@ $(document).ready(function(){
             "Nahuatl",
             "Aroumb"
                     ],
-        spécificités: "Être de niveau 50 minimum pour accéder à l'île"
+        specificites: "Être de niveau 50 minimum pour accéder à l'île"
 },
 {
         id: "88",
@@ -2015,7 +2015,7 @@ $(document).ready(function(){
         clef: "Clef de l'Œil de Vortex",
         composition: "img/compo/88.png",
         placement: "img/places/88.png",
-        succès: [
+        succes: [
             "Focus",
             "Hardi",
             "Trio",
@@ -2023,7 +2023,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Nahuatl",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "89",
@@ -2037,7 +2037,7 @@ $(document).ready(function(){
         clef: "Clef du Défi du Chalœil",
         composition: "img/compo/89.png",
         placement: "img/places/89.png",
-        succès: [
+        succes: [
             "Liberté",
             "Pusillanime",
             "Trio",
@@ -2045,7 +2045,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Cafra",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "90",
@@ -2059,7 +2059,7 @@ $(document).ready(function(){
         clef: "Clef du Vaisseau du Capitaine Méno",
         composition: "img/compo/90.png",
         placement: "img/places/90.png",
-        succès: [
+        succes: [
             "Blitzkrieg",
             "Pusillanime",
             "Duo",
@@ -2067,7 +2067,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "91",
@@ -2081,7 +2081,7 @@ $(document).ready(function(){
         clef: "Clef du Temple de Koutoulou",
         composition: "img/compo/91.png",
         placement: "img/places/91.png",
-        succès: [
+        succes: [
             "Pusillanime",
             "Hardi",
             "Duo",
@@ -2089,7 +2089,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Il est impossible d'équiper un montilier ou une dragodinde"
+        specificites: "Il est impossible d'équiper un montilier ou une dragodinde"
 },
 {
         id: "92",
@@ -2103,7 +2103,7 @@ $(document).ready(function(){
         clef: "Clef du Palais de Dantinéa",
         composition: "img/compo/92.png",
         placement: "img/places/92.png",
-        succès: [
+        succes: [
             "Dernier",
             "Statue",
             "Duo",
@@ -2111,7 +2111,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Il est impossible d'équiper un montilier ou une dragodinde"
+        specificites: "Il est impossible d'équiper un montilier ou une dragodinde"
 },
 {
         id: "93",
@@ -2125,7 +2125,7 @@ $(document).ready(function(){
         clef: "Clef de la Chambre de Tal Kasha",
         composition: "img/compo/93.png",
         placement: "img/places/93.png",
-        succès: [
+        succes: [
             "Focus",
             "Statue",
             "Duo",
@@ -2133,7 +2133,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "Nahuatl",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "94",
@@ -2147,7 +2147,7 @@ $(document).ready(function(){
         clef: "Clef du Manoir des Katrepat",
         composition: "img/compo/94.png",
         placement: "img/places/94.png",
-        succès: [
+        succes: [
             "Pusillanime",
             "Premier",
             "Duo",
@@ -2155,7 +2155,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "95",
@@ -2172,7 +2172,7 @@ $(document).ready(function(){
         clef: "Clef du Belvédère d'Ilyzaelle",
         composition: "img/compo/95.png",
         placement: "img/places/95.png",
-        succès: [
+        succes: [
             "Liberté",
             "Focus",
             "Duo",
@@ -2180,7 +2180,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être de niveau 50 minimum pour accéder à l'île et avoir fait le donjon « Antichambre des Gloursons »"
+        specificites: "Être de niveau 50 minimum pour accéder à l'île et avoir fait le donjon « Antichambre des Gloursons »"
 },
 {
         id: "96",
@@ -2194,7 +2194,7 @@ $(document).ready(function(){
         clef: "Clef de la Tour de Solar",
         composition: "img/compo/96.png",
         placement: "img/places/96.png",
-        succès: [
+        succes: [
             "Versatile",
             "Focus",
             "Duo",
@@ -2202,7 +2202,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Avoir accompli la quête « L'arme fatale »"
+        specificites: "Avoir accompli la quête « L'arme fatale »"
 },
 {
         id: "97",
@@ -2216,7 +2216,7 @@ $(document).ready(function(){
         clef: "Clef de la Tour de Bethel",
         composition: "img/compo/97.png",
         placement: "img/places/97.png",
-        succès: [
+        succes: [
             "Mystique",
             "Zombie",
             "Duo",
@@ -2224,7 +2224,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Avoir accompli la quête « L'arme fatale »"
+        specificites: "Avoir accompli la quête « L'arme fatale »"
 },
 {
         id: "98",
@@ -2241,7 +2241,7 @@ $(document).ready(function(){
         clef: "Clef de la Brasserie du roi Dazak",
         composition: "img/compo/98.png",
         placement: "img/places/98.png",
-        succès: [
+        succes: [
             "Premier",
             "Liberté",
             "Duo",
@@ -2249,7 +2249,7 @@ $(document).ready(function(){
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Être de niveau 50 minim pour accéder à l'île et avoir fait le donjon « Tanière Givrefoux »"
+        specificites: "Être de niveau 50 minim pour accéder à l'île et avoir fait le donjon « Tanière Givrefoux »"
 },
 {
         id: "99",
@@ -2263,9 +2263,9 @@ $(document).ready(function(){
         clef: "",
         composition: "img/compo/56.png",
         placement: "img/places/56.png",
-        succès: "",
+        succes: "",
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 },
 {
         id: "100",
@@ -2279,9 +2279,9 @@ $(document).ready(function(){
         clef: "",
         composition: "img/compo/56.png",
         placement: "img/places/56.png",
-        succès: "",
+        succes: "",
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 }
 	];
 
@@ -2294,11 +2294,11 @@ $(document).ready(function(){
 			evt.preventDefault();
 			//obtenir un nouveau nombre aléatoire à attacher à un donjon et fixer une limite
 			var sourceLength = quoteSource.length;
-			var randomNumber= Math.floor(Math.random()*sourceLength);
+			var randomNumber = Math.floor(Math.random()*sourceLength);
 			//sélectionner un nouveau donjon
 			var min=document.getElementById("min").value;
 			var max=document.getElementById("max").value;
-			while(quoteSource[randomNumber].niveau>max || quoteSource[randomNumber].niveau<min){
+			while(quoteSource[randomNumber].niveau>max || quoteSource[randomNumber].niveau<min) {
 				randomNumber= Math.floor(Math.random()*sourceLength);
 			}
 
@@ -2310,9 +2310,9 @@ $(document).ready(function(){
             var newQuoteTextZa = quoteSource[randomNumber].zaap;
             var newQuoteTextNi = quoteSource[randomNumber].niveau;
             var newQuoteTextCl = quoteSource[randomNumber].clef;
-            var newQuoteTextSu = quoteSource[randomNumber].succès;
+            var newQuoteTextSu = quoteSource[randomNumber].succes;
             var newQuoteTextIN = quoteSource[randomNumber].idolesNon;
-            var newQuoteTextSp = quoteSource[randomNumber].spécificités;
+            var newQuoteTextSp = quoteSource[randomNumber].specificites;
       var timeAnimation = 500;
       var quoteContainer = $('#quoteContainer');
       //animation en fondu enchaîné avec rappel
