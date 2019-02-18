@@ -2296,16 +2296,12 @@ $(document).ready(function(){
 			var sourceLength = quoteSource.length;
 			var randomNumber= Math.floor(Math.random()*sourceLength);
 			//sélectionner un nouveau donjon
-
 			var min=document.getElementById("min").value;
 			var max=document.getElementById("max").value;
-			console.log(min);
-			console.log(max);
 			while(quoteSource[randomNumber].niveau>max || quoteSource[randomNumber].niveau<min){
 				randomNumber= Math.floor(Math.random()*sourceLength);
 			}
 
-			console.log(quoteSource[randomNumber].niveau)
 			var newQuoteText = quoteSource[randomNumber].donjon;
 			var newQuoteGenius = quoteSource[randomNumber].boss;
 			var newQuoteImage = quoteSource[randomNumber].imageSource;
@@ -2317,14 +2313,12 @@ $(document).ready(function(){
             var newQuoteTextSu = quoteSource[randomNumber].succès;
             var newQuoteTextIN = quoteSource[randomNumber].idolesNon;
             var newQuoteTextSp = quoteSource[randomNumber].spécificités;
-			console.log(newQuoteText,newQuoteGenius);
       var timeAnimation = 500;
       var quoteContainer = $('#quoteContainer');
       //animation en fondu enchaîné avec rappel
       quoteContainer.fadeOut(timeAnimation, function(){
         quoteContainer.html('');
 				quoteContainer.append('<h4>'+newQuoteText+'</h4>'+'</p>'+'<p id="quoteGenius">'+newQuoteGenius+'<br/><img class="responsive-image" src="'+newQuoteImage+'" alt="'+newQuoteGenius+'"></p>'+'<p>Niveau : <b>'+newQuoteTextNi+'</b></p>'+'<p>'+newQuoteTextCl+'</p>'+'<p>Zone(s) : <b>'+newQuoteTextZo+'</b></p>'+'<p>Position : <b>'+newQuoteTextPo+'</b> | Zaap proche : <b>'+newQuoteTextZa+'</b></p>'+'<p>Succès : <b>'+newQuoteTextSu+'</b></p>'+'<p>Idole(s) interdite(s) : <b>'+newQuoteTextIN+'</b></p>'+'<p>Spécificités : <i>'+newQuoteTextSp+'</i></p>');
-
         //estomper le fondu.
         quoteContainer.fadeIn(timeAnimation);
       });
