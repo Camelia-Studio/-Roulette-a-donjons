@@ -2326,6 +2326,28 @@ $(document).ready(function() {
         idolesNon: "",
         spécificités: "Avoir accompli la quête « Perdu dans le temps »."
 }
+{
+        id: "103",
+        donjon: "Épreuve de Draegnerys",
+        boss: "Draegnerys",
+        imageSource: "img/boss/103.png",
+        niveau:70,
+        zone: "Amakna",
+        position: "-4,29",
+        zaap: "-1,24",
+        clef: "Clef du Sanctuaire de Torkélonia",
+        composition: "img/compo/103.png",
+        placement: "img/places/103.png",
+        succes: [
+            "Focus",
+            "Hardi",
+            "Duo",
+            "Score 53",
+            "Score 200"
+                    ],
+        idolesNon: "",
+        spécificités: "Avoir accompli la quête « Perdu dans le temps »."
+}
     ];
 
 
