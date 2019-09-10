@@ -2281,7 +2281,7 @@ $(document).ready(function() {
             succes: "",
             idolesNon: "",
             specificites: ""
-        }
+        },
         {
         id: "101",
         donjon: "Repaire du Kharnozor",
@@ -2303,8 +2303,8 @@ $(document).ready(function() {
                     ],
         idolesNon: "",
         spécificités: ""
-}
-{
+		},
+		{
         id: "102",
         donjon: "Sanctuaire de Torkélonia",
         boss: "Torkélonia",
@@ -2325,8 +2325,8 @@ $(document).ready(function() {
                     ],
         idolesNon: "",
         spécificités: "Avoir accompli la quête « Perdu dans le temps »."
-}
-{
+		},
+		{
         id: "103",
         donjon: "Épreuve de Draegnerys",
         boss: "Draegnerys",

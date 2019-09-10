@@ -2284,7 +2284,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": "",
         "idolesNon": "",
         "spécificités": ""
-}
+},
 {
         "id": "101",
         "donjon": "Repaire du Kharnozor",
@@ -2306,7 +2306,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
                     ],
         "idolesNon": "",
         "spécificités": ""
-}
+},
 {
         "id": "102",
         "donjon": "Sanctuaire de Torkélonia",
@@ -2328,7 +2328,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
                     ],
         "idolesNon": "",
         "spécificités": "Avoir accompli la quête « Perdu dans le temps »."
-}
+},
 {
         "id": "103",
         "donjon": "Épreuve de Draegnerys",
