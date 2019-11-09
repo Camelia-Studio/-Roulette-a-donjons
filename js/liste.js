@@ -2302,7 +2302,7 @@ $(document).ready(function() {
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        specificites: ""
 		},
 		{
         id: "102",
@@ -2324,7 +2324,7 @@ $(document).ready(function() {
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Avoir accompli la quête « Perdu dans le temps »."
+        specificites: "Avoir accompli la quête « Perdu dans le temps »."
 		},
 		{
         id: "103",
@@ -2346,7 +2346,7 @@ $(document).ready(function() {
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: "Avoir accompli la quête « Perdu dans le temps »."
+        specificites: "Avoir accompli la quête « Perdu dans le temps »."
 }
     ];
 
