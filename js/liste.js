@@ -2347,6 +2347,97 @@ $(document).ready(function() {
                     ],
         idolesNon: "",
         specificites: "Avoir accompli la quête « Perdu dans le temps »."
+		},
+		{
+        id: "104",
+        donjon: "Fers de la Tyrannie",
+        boss: "Servitude",
+        imageSource: "img/boss/104.png",
+        niveau:190,
+        zone: "Éliocalypse",
+        position: "4,-3",
+        zaap: "15,-20",
+        clef: "Clef des Fers de la Tyrannie",
+        composition: "img/compo/104.png",
+        placement: "img/places/104.png",
+        succes: [
+            "Focus",
+            "Versatile",
+            "Duo",
+            "Score 150",
+            "Score 200"
+                    ],
+        idolesNon: "",
+        spécificités: ""
+		},
+		{
+        id: "105",
+        donjon: "Sentence de la Balance",
+        boss: "Misère",
+        imageSource: "img/boss/105.png",
+        niveau:190,
+        zone: "Éliocalypse",
+        position: "1,0",
+        zaap: "15,-20",
+        clef: "Clef de la Sentence de la Balance",
+        composition: "img/compo/105.png",
+        placement: "img/places/105.png",
+        succes: [
+            "Hardi",
+            "Mains Propres",
+            "Duo",
+            "Score 150",
+            "Score 200"
+                    ],
+        idolesNon: "",
+        spécificités: ""
+		},
+		{
+        id: "106",
+        donjon: "Arbre de mort",
+        boss: "Corruption",
+        imageSource: "img/boss/106.png",
+        niveau:190,
+        zone: "Éliocalypse",
+        position: "4,0",
+        zaap: "15,-20",
+        clef: "Clef de l'Arbre de mort",
+        composition: "img/compo/106.png",
+        placement: "img/places/106.png",
+        succes: [
+            "Collant",
+            "Mains Propres",
+            "Duo",
+            "Score 150",
+            "Score 200"
+                    ],
+        idolesNon: [
+        	"Pénitent",
+        	"Critus"
+        			],
+        spécificités: ""
+		},
+		{
+        id: "107",
+        donjon: "Trône de Sang",
+        boss: "Guerre",
+        imageSource: "img/boss/107.png",
+        niveau:190,
+        zone: "Éliocalypse",
+        position: "4,-3",
+        zaap: "15,-20",
+        clef: "Clef du Trône de Sang",
+        composition: "img/compo/107.png",
+        placement: "img/places/107.png",
+        succes: [
+            "Zombie",
+            "Anachorète",
+            "Duo",
+            "Score 150",
+            "Score 200"
+                    ],
+        idolesNon: "",
+        spécificités: ""
 }
     ];
 
