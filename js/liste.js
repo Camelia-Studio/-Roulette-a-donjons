@@ -2368,7 +2368,7 @@ $(document).ready(function() {
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        spécificites: ""
 		},
 		{
         id: "105",
@@ -2390,7 +2390,7 @@ $(document).ready(function() {
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        spécificites: ""
 		},
 		{
         id: "106",
@@ -2415,7 +2415,7 @@ $(document).ready(function() {
         	"Pénitent",
         	"Critus"
         			],
-        spécificités: ""
+        spécificites: ""
 		},
 		{
         id: "107",
@@ -2437,7 +2437,7 @@ $(document).ready(function() {
             "Score 200"
                     ],
         idolesNon: "",
-        spécificités: ""
+        spécificites: ""
 }
     ];
 
