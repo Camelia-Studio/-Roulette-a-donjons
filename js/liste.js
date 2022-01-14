@@ -1916,6 +1916,24 @@ $(document).ready(function() {
                     ],
         "idolesNon": "",
 },
+{
+        "id": "110",
+        "donjon": "Bataille de l'Aurore Pourpre",
+        "boss": "L'Éternel Conflit",
+        "imageSource": "img/boss/110.png",
+        "niveau": 200,
+        "zone": "Cauchemar des Ravageurs",
+        "position": "1,0",
+        "clef": "Clef de la Bataille de l'Aurore Pourpre",
+        "succes": [
+            "Premier",
+            "Zombie",
+            "Duo",
+            "Score 150"
+            "Score 200"
+                    ],
+        "idolesNon": "Nahuatl",
+},
     ];
 
 
