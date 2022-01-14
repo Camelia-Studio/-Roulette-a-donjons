@@ -10,10 +10,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":10,
         "zone": "Incarnam",
         "position": "5,-1",
-        "zaap": "3,0",
         "clef": "Clef de la Crypte de Kardorim",
-        "composition": "img/compo/1.png",
-        "placement": "img/places/1.png",
         "succes": [
             "Zombie",
             "Premier",
@@ -32,10 +29,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":20,
         "zone": "Astrub",
         "position": "7,-24",
-        "zaap": "5,-18",
         "clef": "Clef des Champs",
-        "composition": "img/compo/2.png",
-        "placement": "img/places/2.png",
         "succes": [
             "Collant",
             "Premier",
@@ -54,10 +48,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":20,
         "zone": "Astrub",
         "position": "13,-28",
-        "zaap": "5,-18",
         "clef": "Clef du Château Ensablé",
-        "composition": "img/compo/3.png",
-        "placement": "img/places/3.png",
         "succes": [
             "Anachorète",
             "Versatile",
@@ -76,10 +67,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":30,
         "zone": "Astrub",
         "position": "2,-34",
-        "zaap": "1,-32",
         "clef": "Clef de la Cour du Bouftou Royal",
-        "composition": "img/compo/4.png",
-        "placement": "img/places/4.png",
         "succes": [
             "Pusillanime",
             "Blitzkrieg",
@@ -98,10 +86,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":40,
         "zone": "Amakna",
         "position": "1,26",
-        "zaap": "-1,24",
         "clef": "Clef du Donjon des Scarafeuilles",
-        "composition": "img/compo/5.png",
-        "placement": "img/places/5.png",
         "succes": [
             "Zombie",
             "Mains Propres",
@@ -120,10 +105,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":40,
         "zone": "Amakna",
         "position": "5,6",
-        "zaap": "5,7",
         "clef": "Clef du Donjon des Tofus",
-        "composition": "img/compo/6.png",
-        "placement": "img/places/6.png",
         "succes": [
             "Statue",
             "Versatile",
@@ -142,10 +124,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":40,
         "zone": "Cania",
         "position": "-13,41",
-        "zaap": "-13,-28",
         "clef": "Clef de la Maison Fantôme",
-        "composition": "img/compo/7.png",
-        "placement": "img/places/7.png",
         "succes": [
             "Anachorète",
             "Dernier",
@@ -164,10 +143,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":40,
         "zone": "Amakna",
         "position": "10,15",
-        "zaap": "10,22",
         "clef": "Clef du Donjon des Squelettes",
-        "composition": "img/compo/8.png",
-        "placement": "img/places/8.png",
         "succes": [
             "Nomade",
             "Premier",
@@ -186,10 +162,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":40,
         "zone": "Astrub",
         "position": "3,-17",
-        "zaap": "5,-18",
         "clef": "Clef de la Cache de Kankreblath",
-        "composition": "img/compo/9.png",
-        "placement": "img/places/9.png",
         "succes": [
             "Collant",
             "Dernier",
@@ -208,10 +181,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":50,
         "zone": "Amakna",
         "position": "-5,10",
-        "zaap": "5,7",
         "clef": "Clef du Donjon des Bworks",
-        "composition": "img/compo/10.png",
-        "placement": "img/places/10.png",
         "succes": [
             "Anachorète",
             "Premier",
@@ -230,10 +200,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":50,
         "zone": "Amakna",
         "position": "13,21",
-        "zaap": "10,22",
         "clef": "Clef du Donjon des Forgerons",
-        "composition": "img/compo/11.png",
-        "placement": "img/places/11.png",
         "succes": [
             "Nomade",
             "Premier",
@@ -252,10 +219,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":50,
         "zone": "Amakna",
         "position": "-2,-5",
-        "zaap": "-2,0",
         "clef": "Il faut utiliser un Œuf de Larve Dorée",
-        "composition": "img/compo/12.png",
-        "placement": "img/places/12.png",
         "succes": [
             "Pusillanime",
             "Versatile",
@@ -274,10 +238,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":50,
         "zone": "Île d'Otomaï",
         "position": "-59,15",
-        "zaap": "-46,18",
         "clef": "Clef de la Grotte Hesque",
-        "composition": "img/compo/13.png",
-        "placement": "img/places/13.png",
         "succes": [
             "Hardi",
             "Blitzkrieg",
@@ -296,10 +257,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":50,
         "zone": "Amakna",
         "position": "-4,-7",
-        "zaap": "-5,-8",
         "clef": "Clef du Nid du Kwakwa",
-        "composition": "img/compo/14.png",
-        "placement": "img/places/14.png",
         "succes": [
             "Zombie",
             "Mains Propres",
@@ -318,10 +276,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":50,
         "zone": "Île de Pandala",
         "position": "19,-22",
-        "zaap": "23,-22",
         "clef": "Clef de la caverne des Bulbes",
-        "composition": "img/compo/15.png",
-        "placement": "img/places/15.png",
         "succes": [
             "Anachorète",
             "Mains Propres",
@@ -340,10 +295,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":60,
         "zone": "Île de la Cawotte",
         "position": "24,-13",
-        "zaap": "25,-4",
         "clef": "Clef du Château du Wa Wabbit",
-        "composition": "img/compo/16.png",
-        "placement": "img/places/16.png",
         "succes": [
             "Hardi",
             "Blitzkrieg",
@@ -362,10 +314,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":60,
         "zone": "Île de Moon",
         "position": "29,9",
-        "zaap": "35,12",
         "clef": "Clef du Village Kanniboul",
-        "composition": "img/compo/17.png",
-        "placement": "img/places/17.png",
         "succes": [
             "Zombie",
             "Premier",
@@ -384,10 +333,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":60,
         "zone": "Cania",
         "position": "-7,-43",
-        "zaap": "-3,-42",
         "clef": "Clef du Clos des Blops",
-        "composition": "img/compo/18.png",
-        "placement": "img/places/18.png",
         "succes": [
             "Duel",
             "Pusillanime",
@@ -406,10 +352,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":60,
         "zone": "La Gelaxième Dimension",
         "position": "",
-        "zaap": "",
         "clef": "Il faut manger une « Multigely » ce qui téléporte dedans le donjon",
-        "composition": "img/compo/19.png",
-        "placement": "img/places/19.png",
         "succes": [
             "Duel",
             "Collant",
@@ -428,10 +371,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":70,
         "zone": "Sidimote",
         "position": "-27,17",
-        "zaap": "-25,12",
         "clef": "Clef du Laboratoire de Brumen Tinctorias",
-        "composition": "img/compo/20.png",
-        "placement": "img/places/20.png",
         "succes": [
             "Dernier",
             "Anachorète",
@@ -450,10 +390,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":70,
         "zone": "Île d'Otomaï",
         "position": "-55,-4",
-        "zaap": "-46,18",
         "clef": "Clef de l'Arche d'Otomaï",
-        "composition": "img/compo/21.png",
-        "placement": "img/places/21.png",
         "succes": [
             "Premier",
             "Économe",
@@ -472,10 +409,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":70,
         "zone": "Amakna",
         "position": "-3,-7",
-        "zaap": "-5,-8",
         "clef": "Clef des Pitons Rocheux des Craqueleurs",
-        "composition": "img/compo/22.png",
-        "placement": "img/places/22.png",
         "succes": [
             "Pusillanime",
             "Premier",
@@ -494,10 +428,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":80,
         "zone": "Île de Pandala",
         "position": "32,-31",
-        "zaap": "30,-38",
         "clef": "Clef du Repaire de Daïgoro",
-        "composition": "img/compo/23.png",
-        "placement": "img/places/23.png",
         "succes": [
             "Pusillanime",
             "Premier",
@@ -516,10 +447,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":80,
         "zone": "Île de la Cawotte",
         "position": "28,-12",
-        "zaap": "27,-14",
         "clef": "Clef du Terrier du Wa Wabbit",
-        "composition": "img/compo/24.png",
-        "placement": "img/places/24.png",
         "succes": [
             "Mains Propres",
             "Blitzkrieg",
@@ -538,10 +466,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":80,
         "zone": "Île de Saharach",
         "position": "19,-61",
-        "zaap": "15,-58",
         "clef": "Clef du Cimetière des Mastodontes",
-        "composition": "img/compo/25.png",
-        "placement": "img/places/25.png",
         "succes": [
             "Mains Propres",
             "Zombie",
@@ -560,10 +485,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":90,
         "zone": "Forêt des Abraknydes",
         "position": "-6,-15",
-        "zaap": "-8,-8",
         "clef": "Clef de l'Antre de la Reine Nyée",
-        "composition": "img/compo/26.png",
-        "placement": "img/places/26.png",
         "succes": [
             "Premier",
             "Hardi",
@@ -582,10 +504,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":90,
         "zone": "Forêt des Abraknydes",
         "position": "-9,-14",
-        "zaap": "-5,-8",
         "clef": "Clef du Domaine Ancestral",
-        "composition": "img/compo/27.png",
-        "placement": "img/places/27.png",
         "succes": [
             "Nomade",
             "Premier",
@@ -604,10 +523,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":90,
         "zone": "Île de Moon",
         "position": "33,3",
-        "zaap": "35,12",
         "clef": "Clef du Bateau du Chouque",
-        "composition": "img/compo/28.png",
-        "placement": "img/places/28.png",
         "succes": [
             "Dernier",
             "Nomade",
@@ -626,10 +542,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":90,
         "zone": "Sidimote",
         "position": "-22,12",
-        "zaap": "-25,12",
         "clef": "Clef du Chapiteau des Magik Riktus",
-        "composition": "img/compo/29.png",
-        "placement": "img/places/29.png",
         "succes": [
             "Collant",
             "Hardi",
@@ -651,10 +564,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":100,
         "zone": "Amakna",
         "position": "-1,33",
-        "zaap": "-1,24",
         "clef": "Clef de l'Antre du Dragon Cochon",
-        "composition": "img/compo/30.png",
-        "placement": "img/places/30.png",
         "succes": [
             "Hardi",
             "Versatile",
@@ -673,10 +583,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":100,
         "zone": "Montagne des Koalaks",
         "position": "-17,8",
-        "zaap": "-16,1",
         "clef": "Clef de la Caverne du Koulosse",
-        "composition": "img/compo/31.png",
-        "placement": "img/places/31.png",
         "succes": [
             "Zombie",
             "Mains Propres",
@@ -695,10 +602,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":100,
         "zone": "Sidimote",
         "position": "-23,0",
-        "zaap": "-25,12",
         "clef": "Clef de la Tanière du Meulou",
-        "composition": "img/compo/32.png",
-        "placement": "img/places/32.png",
         "succes": [
             "Premier",
             "Hardi",
@@ -717,10 +621,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":100,
         "zone": "Île de Moon",
         "position": "29,6",
-        "zaap": "35,12",
         "clef": "Clef de l'Arbre de Moon",
-        "composition": "img/compo/33.png",
-        "placement": "img/places/33.png",
         "succes": [
             "Versatile",
             "Statue",
@@ -739,10 +640,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":100,
         "zone": "Amakna",
         "position": "21,7",
-        "zaap": "5,7",
         "clef": "Clef du Théâtre de Dramak",
-        "composition": "img/compo/34.png",
-        "placement": "img/places/34.png",
         "succes": [
             "Statue",
             "Mains Propres",
@@ -764,10 +662,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":100,
         "zone": "Énutrosor",
         "position": "-6,-2",
-        "zaap": "Portail vers la Dimension Énutrosor",
         "clef": "Clef de la Fabrique de Malléfisk",
-        "composition": "img/compo/35.png",
-        "placement": "img/places/35.png",
         "succes": [
             "Circulez",
             "Blitzkrieg",
@@ -786,10 +681,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":110,
         "zone": "Île d'Otomaï",
         "position": "-51,9",
-        "zaap": "-46,18",
         "clef": "Clef du Goulet du Rasboul",
-        "composition": "img/compo/36.png",
-        "placement": "img/places/36.png",
         "succes": [
             "Premier",
             "Temps qui court",
@@ -808,10 +700,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":110,
         "zone": "Cania",
         "position": "-15,-62",
-        "zaap": "-17,-47",
         "clef": "Clef de la Bibliothèque$ du Maître Corbac",
-        "composition": "img/compo/37.png",
-        "placement": "img/places/37.png",
         "succes": [
             "Collant",
             "Premier",
@@ -830,10 +719,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":110,
         "zone": "Bonta",
         "position": "-35,-59",
-        "zaap": "-32,-56",
         "clef": "Clef du Donjon des Rats de Bonta",
-        "composition": "img/compo/38.png",
-        "placement": "img/places/38.png",
         "succes": [
             "Premier",
             "Hardi",
@@ -852,10 +738,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":100,
         "zone": "Brâkmar",
         "position": "-26,31",
-        "zaap": "-26,35",
         "clef": "Clef du Donjon des Rats de Brâkmar",
-        "composition": "img/compo/39.png",
-        "placement": "img/places/39.png",
         "succes": [
             "Hardi",
             "Blitzkrieg",
@@ -874,10 +757,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":110,
         "zone": "Écaflipus",
         "position": "3,-9",
-        "zaap": "Portail vers la Dimension Écaflipus",
         "clef": "Clef du Miausolée du Pounicheur",
-        "composition": "img/compo/40.png",
-        "placement": "img/places/40.png",
         "succes": [
             "Blitzkrieg",
             "Statue",
@@ -896,13 +776,10 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":120,
         "zone": "Cania",
         "position": "-7,-43",
-        "zaap": "-3,-42",
         "clef": [
             "Clef du Donjon des Blops",
             "Clef de l'antre du Blop Multicolore"
                 ],
-        "composition": "img/compo/41.png",
-        "placement": "img/places/41.png",
         "succes": [
             "Hardi",
             "Duel",
@@ -921,10 +798,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":120,
         "zone": "Île du Minotoror",
         "position": "-42,-17",
-        "zaap": "-34,-8",
         "clef": "Clef du Labyrinthe du Minotoror",
-        "composition": "img/compo/42.png",
-        "placement": "img/places/42.png",
         "succes": [
             "Anachorète",
             "Mains Propres",
@@ -946,10 +820,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 1"
                     ],
         "position": "-84,-49",
-        "zaap": "-78,-41",
         "clef": "Clef de la serre du Royalmouth",
-        "composition": "img/compo/43.png",
-        "placement": "img/places/43.png",
         "succes": [
             "Mains Propres",
             "Premier",
@@ -968,10 +839,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":120,
         "zone": "ïle de Pandala",
         "position": "18,-36",
-        "zaap": "17,-31",
         "clef": "Clef des Pandikazes",
-        "composition": "img/compo/44.png",
-        "placement": "img/places/44.png",
         "succes": [
             "Premier",
             "Collant",
@@ -990,10 +858,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":120,
         "zone": "Amakna",
         "position": "5,6",
-        "zaap": "5,7",
         "clef": "Clef Secrète du Tofulailler Royal",
-        "composition": "img/compo/45.png",
-        "placement": "img/places/45.png",
         "succes": [
             "Dernier",
             "Statue",
@@ -1012,13 +877,10 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":120,
         "zone": "Amakna",
         "position": "-3,24",
-        "zaap": "-1,24",
         "clef": [
             "Clef du Sanctuaire des Dragoeufs",
             "Clef du Donjon des Dragoeufs"
                 ],
-        "composition": "img/compo/46.png",
-        "placement": "img/places/46.png",
         "succes": [
             "Collant",
             "Blitzkrieg",
@@ -1037,10 +899,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":120,
         "zone": "Montagne des Koalaks",
         "position": "-20,10",
-        "zaap": "-16,1",
         "clef": "Clef du Repaire de Skeunk",
-        "composition": "img/compo/47.png",
-        "placement": "img/places/47.png",
         "succes": [
             "Statue",
             "Blitzkrieg",
@@ -1059,10 +918,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":120,
         "zone": "Xélorium",
         "position": "7,3",
-        "zaap": "Portail vers la Dimension Xélorium",
         "clef": "Clef du Mégalithe de Fraktale",
-        "composition": "img/compo/48.png",
-        "placement": "img/places/48.png",
         "succes": [
             "Anachorète",
             "Blitzkrieg",
@@ -1081,10 +937,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":130,
         "zone": "île de Pandala",
         "position": "32,-38",
-        "zaap": "30,-38",
         "clef": "Clef du Donjon des Kitsounes",
-        "composition": "img/compo/49.png",
-        "placement": "img/places/49.png",
         "succes": [
             "Focus",
             "Hardi",
@@ -1103,10 +956,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":130,
         "zone": "Cania",
         "position": "-10,-44",
-        "zaap": "-3,-42",
         "clef": "Clef de la Volière de la Haute Truche",
-        "composition": "img/compo/50.png",
-        "placement": "img/places/50.png",
         "succes": [
             "Premier",
             "Barbare",
@@ -1125,10 +975,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":130,
         "zone": "Île de Saharach",
         "position": "15,-65",
-        "zaap": "15,-58",
         "clef": "Clef de la Caverne d'El Piko",
-        "composition": "img/compo/51.png",
-        "placement": "img/places/51.png",
         "succes": [
             "Blitzkrieg",
             "Duel",
@@ -1147,10 +994,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":130,
         "zone": "Srambad",
         "position": "6,3",
-        "zaap": "Portail vers la Dimension Srambad",
         "clef": "Clef du Ring du Capitaine Ekarlatte",
-        "composition": "img/compo/52.png",
-        "placement": "img/places/52.png",
         "succes": [
             "Focus",
             "Statue",
@@ -1169,10 +1013,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":140,
         "zone": "Île de Pandala",
         "position": "26,-45",
-        "zaap": "29,-49",
         "clef": "Clef du Donjon des Firefoux",
-        "composition": "img/compo/53.png",
-        "placement": "img/places/53.png",
         "succes": [
             "Statue",
             "Hardi",
@@ -1196,10 +1037,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":140,
         "zone": "Forêt des Abraknydes",
         "position": "-14,-13",
-        "zaap": "-20,-20",
         "clef": "Clef de la Clairière du Chêne Mou",
-        "composition": "img/compo/54.png",
-        "placement": "img/places/54.png",
         "succes": [
             "Liberté",
             "Premier",
@@ -1218,10 +1056,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":140,
         "zone": "Île d'Otomaï",
         "position": "-53,20",
-        "zaap": "-46,18",
         "clef": "Clef du Laboratoire du Tynril",
-        "composition": "img/compo/55.png",
-        "placement": "img/places/55.png",
         "succes": [
             "Intouchable",
             "Zombie",
@@ -1243,22 +1078,6 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "spécificités": "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
-        "id": "56",
-        "donjon": "Tu ne voudrais pas plutôt aller finir les quêtes que tu as en cours ?",
-        "boss": "Voix de la Raison",
-        "imageSource": "img/boss/56.png",
-        "niveau":50,
-        "zone": "",
-        "position": "",
-        "zaap": "",
-        "clef": "",
-        "composition": "img/compo/56.png",
-        "placement": "img/places/56.png",
-        "succes": "",
-        "idolesNon": "",
-        "spécificités": ""
-},
-{
         "id": "57",
         "donjon": "Excavation du Mansot Royal",
         "boss": "Mansot Royal",
@@ -1269,10 +1088,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 1"
                     ],
         "position": "-64,-55",
-        "zaap": "-78,-41",
         "clef": "Clef Mansot",
-        "composition": "img/compo/57.png",
-        "placement": "img/places/57.png",
         "succes": [
             "Dernier",
             "Collant",
@@ -1294,10 +1110,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 1"
                     ],
         "position": "-60,-84",
-        "zaap": "-78,-41",
         "clef": "Clef du Grolandais violent",
-        "composition": "img/compo/58.png",
-        "placement": "img/places/58png",
         "succes": [
             "Circulez",
             "Statue",
@@ -1316,10 +1129,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":150,
         "zone": "Amakna",
         "position": "5,-8",
-        "zaap": "7,-4",
         "clef": "Clef du Donjon des Rats du Château d'Amakna",
-        "composition": "img/compo/59.png",
-        "placement": "img/places/59.png",
         "succes": [
             "Hardi",
             "Dernier",
@@ -1338,10 +1148,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":160,
         "zone": "Île d'Otomaï",
         "position": "-54,16",
-        "zaap": "-54,16",
         "clef": "Clef de la Canopée du Kimbo",
-        "composition": "img/compo/60.png",
-        "placement": "img/places/60.png",
         "succes": [
             "Statue",
             "Premier",
@@ -1360,10 +1167,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":160,
         "zone": "Île du Minotoror",
         "position": "-42,-17",
-        "zaap": "-34,-8",
         "clef": "Clef de la Salle du Minotot",
-        "composition": "img/compo/61.png",
-        "placement": "img/places/61.png",
         "succes": [
             "Circulez",
             "Premier",
@@ -1385,10 +1189,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 1"
                 ],
         "position": "-71,-83",
-        "zaap": "-78,-41",
         "clef": "Clef de l'Hypogée de l'Obsidiantre",
-        "composition": "img/compo/62.png",
-        "placement": "img/places/62.png",
         "succes": [
             "Premier",
             "Statue",
@@ -1407,10 +1208,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":160,
         "zone": "Cania",
         "position": "-5,-54",
-        "zaap": "0,-56",
         "clef": "Clef de la Grotte de Kanigroula",
-        "composition": "img/compo/63.png",
-        "placement": "img/places/63.png",
         "succes": [
             "Premier",
             "Hardi",
@@ -1429,10 +1227,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":160,
         "zone": "Écaflipus",
         "position": "7,-3",
-        "zaap": "Portail vers la Dimension Écaflipus",
         "clef": "Clef du Plateau de Ush",
-        "composition": "img/compo/64.png",
-        "placement": "img/places/64.png",
         "succes": [
             "Premier",
             "Zombie",
@@ -1454,10 +1249,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 2"
                 ],
         "position": "-80,-75",
-        "zaap": "-78,-40",
         "clef": "Clef de la Tanière Givrefoux",
-        "composition": "img/compo/65.png",
-        "placement": "img/places/65.png",
         "succes": [
             "Premier",
             "Statue",
@@ -1476,10 +1268,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":170,
         "zone": "Île de Saharach",
         "position": "7,-70",
-        "zaap": "15,-58",
         "clef": "Clef du Boyeau du Père Ver",
-        "composition": "img/compo/66.png",
-        "placement": "img/places/66.png",
         "succes": [
             "Premier",
             "Zombie",
@@ -1498,10 +1287,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":170,
         "zone": "Xélorium",
         "position": "7,-2",
-        "zaap": "Portail vers la Dimension Xélorium",
         "clef": "Clef de l'Horlogium de XLII",
-        "composition": "img/compo/67.png",
-        "placement": "img/places/67.png",
         "succes": [
             "Barbare",
             "Collant",
@@ -1523,10 +1309,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 2"
                 ],
         "position": "-73,-69",
-        "zaap": "-77,-73",
         "clef": "Clef de l'Antre du Korriandre",
-        "composition": "img/compo/68.png",
-        "placement": "img/places/68.png",
         "succes": [
             "Mystique",
             "Zombie",
@@ -1545,10 +1328,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":180,
         "zone": "Île d'Otomaï",
         "position": "-60,-8",
-        "zaap": "-46,18",
         "clef": "Il faut se positionner sur toutes les dalles de l'île",
-        "composition": "img/compo/69.png",
-        "placement": "img/places/69.png",
         "succes": [
             "Nomade",
             "Blitzkrieg",
@@ -1571,10 +1351,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":180,
         "zone": "Sidimote",
         "position": "-15,14",
-        "zaap": "-25,12",
         "clef": "Clef de la Grotte du Bworker",
-        "composition": "img/compo/70.png",
-        "placement": "img/places/70.png",
         "succes": [
             "Hardi",
             "Blitzkrieg",
@@ -1593,10 +1370,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":180,
         "zone": "Sidimote",
         "position": "-9,29",
-        "zaap": "-15,25",
         "clef": "Clef du Temple du Grand Ougah",
-        "composition": "img/compo/71.png",
-        "placement": "img/places/71.png",
         "succes": [
             "Collant",
             "Dernier",
@@ -1615,10 +1389,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":180,
         "zone": "Srambad",
         "position": "8,8",
-        "zaap": "Portail vers la Dimension Srambad",
         "clef": "Clef de la Cave du Toxoliath",
-        "composition": "img/compo/72.png",
-        "placement": "img/places/72.png",
         "succes": [
             "Circulez",
             "Anachorète",
@@ -1640,10 +1411,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 2"
                 ],
         "position": "-61,-69",
-        "zaap": "-77,-73",
         "clef": "Clef des cavernes du Kolosso",
-        "composition": "img/compo/73.png",
-        "placement": "img/places/73.png",
         "succes": [
             "Dernier",
             "Premier",
@@ -1665,10 +1433,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 2"
                 ],
         "position": "-80,-75",
-        "zaap": "-78,-41",
         "clef": "Clef de la Tanière Givrefoux",
-        "composition": "img/compo/74.png",
-        "placement": "img/places/74.png",
         "succes": [
             "Dernier",
             "Statue",
@@ -1691,10 +1456,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Île de Sakaï"
                 ],
         "position": "-52,-45",
-        "zaap": "7,-4",
         "clef": "Clef de la Mine de Sakaï",
-        "composition": "img/compo/75.png",
-        "placement": "img/places/75.png",
         "succes": [
             "Versatile",
             "Blitzkrieg",
@@ -1716,10 +1478,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 2"
                 ],
         "position": "-63,-75",
-        "zaap": "-77,-73",
         "clef": "Clef de l'Antichambre des Gloursons",
-        "composition": "img/compo/76.png",
-        "placement": "img/places/76.png",
         "succes": [
             "Premier",
             "Collant",
@@ -1738,10 +1497,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Dimension Obscure",
         "position": "6,13",
-        "zaap": "5,7",
         "clef": "",
-        "composition": "img/compo/77.png",
-        "placement": "img/places/77.png",
         "succes": [
             "Premier",
             "Collant",
@@ -1760,10 +1516,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Île de Nimotopia",
         "position": "-68,30",
-        "zaap": "-27,-36",
         "clef": "Clef du Camp du Conte Razof",
-        "composition": "img/compo/78.png",
-        "placement": "img/places/78.png",
         "succes": [
             "Liberté",
             "Premier",
@@ -1790,10 +1543,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 3"
                 ],
         "position": "-70,-81",
-        "zaap": "-67,-75",
         "clef": "Clef de la Forgefroide de Missiz Frizz",
-        "composition": "img/compo/79.png",
-        "placement": "img/places/79.png",
         "succes": [
             "Nomade",
             "Collant",
@@ -1815,10 +1565,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "Frigost 3"
                 ],
         "position": "-53,-84",
-        "zaap": "-67,-75",
         "clef": "Clef du Transporteur de Sylargh",
-        "composition": "img/compo/80.png",
-        "placement": "img/places/80.png",
         "succes": [
             "Anachorète",
             "Barbare",
@@ -1840,10 +1587,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "Frigost 3"
                 ],
         "position": "-63,-86",
-        "zaap": "-67,-75",
         "clef": "Clef des Salons privés de Klime",
-        "composition": "img/compo/81.png",
-        "placement": "img/places/81.png",
         "succes": [
             "Pusillanime",
             "Nomade",
@@ -1865,10 +1609,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 3"
                 ],
         "position": "-61,-74",
-        "zaap": "-67,-75",
         "clef": "Clef du Laboratoire de Nileza",
-        "composition": "img/compo/82.png",
-        "placement": "img/places/82.png",
         "succes": [
             "Pusillanime",
             "Dernier",
@@ -1890,10 +1631,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 3"
                 ],
         "position": "-61,-79",
-        "zaap": "-67,-75",
         "clef": "Clef du Donjon du Comte Harebourg",
-        "composition": "img/compo/83.png",
-        "placement": "img/places/83.png",
         "succes": [
             "Versatile",
             "Statue",
@@ -1912,10 +1650,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Sufokia",
         "position": "21,18",
-        "zaap": "13,26",
         "clef": "Clef de l'Aquadôme de Merkator",
-        "composition": "img/compo/84.png",
-        "placement": "img/places/84.png",
         "succes": [
             "Dernier",
             "Mystique",
@@ -1938,10 +1673,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Énutrosor",
         "position": "-5,-5",
-        "zaap": "Portail vers la Dimension Énutrosor",
         "clef": "Clef du Palais du roi Nidas",
-        "composition": "img/compo/85.png",
-        "placement": "img/places/85.png",
         "succes": [
             "Premier",
             "Statue",
@@ -1960,10 +1692,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Srambad",
         "position": "8,-4",
-        "zaap": "Portail vers la Dimension Srambad",
         "clef": "Clef du Trône de la Cour Sombre",
-        "composition": "img/compo/86.png",
-        "placement": "img/places/86.png",
         "succes": [
             "Premier",
             "Collant",
@@ -1985,10 +1714,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Roc des Salbatroces"
                 ],
         "position": "-85,-59",
-        "zaap": "-78,-41",
         "clef": "Clef du Ventre de la Baleine",
-        "composition": "img/compo/87.png",
-        "placement": "img/places/87.png",
         "succes": [
             "Barbare",
             "Statue",
@@ -2013,10 +1739,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Xélorium",
         "position": "7,-7",
-        "zaap": "Portail vers la Dimension Xélorium",
         "clef": "Clef de l'Œil de Vortex",
-        "composition": "img/compo/88.png",
-        "placement": "img/places/88.png",
         "succes": [
             "Focus",
             "Hardi",
@@ -2035,10 +1758,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Écaflipus",
         "position": "-9,-22",
-        "zaap": "Portail vers la Dimension Écaflipus",
         "clef": "Clef du Défi du Chalœil",
-        "composition": "img/compo/89.png",
-        "placement": "img/places/89.png",
         "succes": [
             "Liberté",
             "Pusillanime",
@@ -2057,10 +1777,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Sufokia",
         "position": "24,27",
-        "zaap": "13,26",
         "clef": "Clef du Vaisseau du Capitaine Méno",
-        "composition": "img/compo/90.png",
-        "placement": "img/places/90.png",
         "succes": [
             "Blitzkrieg",
             "Pusillanime",
@@ -2079,10 +1796,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Sufokia",
         "position": "27,26",
-        "zaap": "13,26",
         "clef": "Clef du Temple de Koutoulou",
-        "composition": "img/compo/91.png",
-        "placement": "img/places/91.png",
         "succes": [
             "Pusillanime",
             "Hardi",
@@ -2101,10 +1815,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Sufokia",
         "position": "19,26",
-        "zaap": "13,26",
         "clef": "Clef du Palais de Dantinéa",
-        "composition": "img/compo/92.png",
-        "placement": "img/places/92.png",
         "succes": [
             "Dernier",
             "Statue",
@@ -2123,10 +1834,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Île de Saharach",
         "position": "12,-77",
-        "zaap": "15,-58",
         "clef": "Clef de la Chambre de Tal Kasha",
-        "composition": "img/compo/93.png",
-        "placement": "img/places/93.png",
         "succes": [
             "Focus",
             "Statue",
@@ -2145,10 +1853,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Sidimote",
         "position": "-14,25",
-        "zaap": "-15,25",
         "clef": "Clef du Manoir des Katrepat",
-        "composition": "img/compo/94.png",
-        "placement": "img/places/94.png",
         "succes": [
             "Pusillanime",
             "Premier",
@@ -2170,10 +1875,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 3"
                 ],
         "position": "-72,-77",
-        "zaap": "-67,-75",
         "clef": "Clef du Belvédère d'Ilyzaelle",
-        "composition": "img/compo/95.png",
-        "placement": "img/places/95.png",
         "succes": [
             "Liberté",
             "Focus",
@@ -2192,10 +1894,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Sidimote",
         "position": "-31,15",
-        "zaap": "-25,12",
         "clef": "Clef de la Tour de Solar",
-        "composition": "img/compo/96.png",
-        "placement": "img/places/96.png",
         "succes": [
             "Versatile",
             "Focus",
@@ -2214,10 +1913,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Sufokia",
         "position": "-48,-42",
-        "zaap": "13,26",
         "clef": "Clef de la Tour de Bethel",
-        "composition": "img/compo/97.png",
-        "placement": "img/places/97.png",
         "succes": [
             "Mystique",
             "Zombie",
@@ -2239,10 +1935,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Frigost 2"
                 ],
         "position": "-62,-70",
-        "zaap": "-77,-73",
         "clef": "Clef de la Brasserie du roi Dazak",
-        "composition": "img/compo/98.png",
-        "placement": "img/places/98.png",
         "succes": [
             "Premier",
             "Liberté",
@@ -2254,38 +1947,6 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "spécificités": "Être de niveau 50 minim pour accéder à l'île et avoir fait le donjon « Tanière Givrefoux »"
 },
 {
-        "id": "99",
-        "donjon": "Tu mérites un peu de repos non ? Reste glander au zaap aujourd'hui.",
-        "boss": "Voix de la Raison",
-        "imageSource": "img/boss/56.png",
-        "niveau":100,
-        "zone": "",
-        "position": "",
-        "zaap": "",
-        "clef": "",
-        "composition": "img/compo/56.png",
-        "placement": "img/places/56.png",
-        "succes": "",
-        "idolesNon": "",
-        "spécificités": ""
-},
-{
-        "id": "100",
-        "donjon": "Tu devrais aussi t'intéresser au JcJ. Va donc taper un percepteur !",
-        "boss": "Voix de la Raison",
-        "imageSource": "img/boss/56.png",
-        "niveau":150,
-        "zone": "",
-        "position": "",
-        "zaap": "",
-        "clef": "",
-        "composition": "img/compo/56.png",
-        "placement": "img/places/56.png",
-        "succes": "",
-        "idolesNon": "",
-        "spécificités": ""
-},
-{
         "id": "101",
         "donjon": "Repaire du Kharnozor",
         "boss": "Kharnozor",
@@ -2293,10 +1954,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":100,
         "zone": "Amakna",
         "position": "-3,25",
-        "zaap": "-1,24",
         "clef": "Clef du Repaire du Kharnozor",
-        "composition": "img/compo/101.png",
-        "placement": "img/places/101.png",
         "succes": [
             "Dernier",
             "Circulez",
@@ -2315,10 +1973,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Acrhipel des Écailles",
         "position": "-84,-16",
-        "zaap": "-83,-15",
         "clef": "Clef du Sanctuaire de Torkélonia",
-        "composition": "img/compo/102.png",
-        "placement": "img/places/102.png",
         "succes": [
             "Dernier",
             "Statue",
@@ -2337,10 +1992,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":70,
         "zone": "Amakna",
         "position": "-4,29",
-        "zaap": "-1,24",
         "clef": "Clef du Sanctuaire de Torkélonia",
-        "composition": "img/compo/103.png",
-        "placement": "img/places/103.png",
         "succes": [
             "Focus",
             "Hardi",
@@ -2359,10 +2011,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Éliocalypse",
         "position": "4,-3",
-        "zaap": "15,-20",
         "clef": "Clef des Fers de la Tyrannie",
-        "composition": "img/compo/104.png",
-        "placement": "img/places/104.png",
         "succes": [
             "Focus",
             "Versatile",
@@ -2381,10 +2030,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Éliocalypse",
         "position": "1,0",
-        "zaap": "15,-20",
         "clef": "Clef de la Sentence de la Balance",
-        "composition": "img/compo/105.png",
-        "placement": "img/places/105.png",
         "succes": [
             "Hardi",
             "Mains Propres",
@@ -2403,10 +2049,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Éliocalypse",
         "position": "4,0",
-        "zaap": "15,-20",
         "clef": "Clef de l'Arbre de mort",
-        "composition": "img/compo/106.png",
-        "placement": "img/places/106.png",
         "succes": [
             "Collant",
             "Mains Propres",
@@ -2428,10 +2071,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau":190,
         "zone": "Éliocalypse",
         "position": "4,-3",
-        "zaap": "15,-20",
         "clef": "Clef du Trône de Sang",
-        "composition": "img/compo/107.png",
-        "placement": "img/places/107.png",
         "succes": [
             "Zombie",
             "Anachorète",
