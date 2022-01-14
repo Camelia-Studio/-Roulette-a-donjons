@@ -2068,6 +2068,24 @@ $(document).ready(function() {
                     ],
         "idolesNon": ""
 },
+{
+        "id": "118",
+        "donjon": "Vallée de la Dame des Eaux",
+        "boss": "Nagate",
+        "imageSource": "img/boss/118.png",
+        "niveau": 130,
+        "zone": "Akwadala",
+        "position": "22,-24",
+        "clef": "Clef de la Vallée de la Dame des Eaux",
+        "succes": [
+            "Nomade",
+            "Pusillanime",
+            "Duo",
+            "Score 98"
+            "Score 200"
+                    ],
+        "idolesNon": "Djim"
+},
     ];
 
 
