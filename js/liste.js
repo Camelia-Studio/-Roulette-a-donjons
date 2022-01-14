@@ -1955,6 +1955,24 @@ $(document).ready(function() {
             "Leukide",
                     ],
 },
+{
+        "id": "112",
+        "donjon": "Dojo du Vent",
+        "boss": "Hanshi et Shihan",
+        "imageSource": "img/boss/112.png",
+        "niveau": 140,
+        "zone": "Aerdala",
+        "position": "20,-37",
+        "clef": "Clef du Dojo du Vent",
+        "succes": [
+            "Pusillanime",
+            "Dernier",
+            "Duo",
+            "Score 105"
+            "Score 200"
+                    ],
+        "idolesNon": "Nahuatl",
+},
     ];
 
 
