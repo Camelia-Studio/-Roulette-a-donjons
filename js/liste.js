@@ -266,25 +266,6 @@ $(document).ready(function() {
         "specificites": ""
 },
 {
-        "id": "15",
-        "donjon": "Caverne des Bulbes",
-        "boss": "Bulbig Brozeur",
-        "imageSource": "img/boss/15.png",
-        "niveau": 50,
-        "zone": "Île de Pandala",
-        "position": "19,-22",
-        "clef": "Clef de la caverne des Bulbes",
-        "succes": [
-            "Anachorète",
-            "Mains Propres",
-            "Duo",
-            "Score 38",
-            "Score 200"
-                    ],
-        "idolesNon": "",
-        "specificites": "Être au moins 2 personnages et il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
-},
-{
         "id": "16",
         "donjon": "Château du Wa Wabbit",
         "boss": "Wa Wabbit",
@@ -416,25 +397,6 @@ $(document).ready(function() {
                     ],
         "idolesNon": "",
         "specificites": ""
-},
-{
-        "id": "23",
-        "donjon": "Repaire de Daïgoro",
-        "boss": "Daïgoro",
-        "imageSource": "img/boss/23.png",
-        "niveau": 80,
-        "zone": "Île de Pandala",
-        "position": "32,-31",
-        "clef": "Clef du Repaire de Daïgoro",
-        "succes": [
-            "Pusillanime",
-            "Premier",
-            "Duo",
-            "Score 60",
-            "Score 200"
-                    ],
-        "idolesNon": "",
-        "specificites": "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
 },
 {
         "id": "24",
@@ -829,25 +791,6 @@ $(document).ready(function() {
         "specificites": "Être de niveau 50 au minimum pour accéder à la zone"
 },
 {
-        "id": "44",
-        "donjon": "Repaire des Pandikazes",
-        "boss": "Maître Pandore",
-        "imageSource": "img/boss/44.png",
-        "niveau": 120,
-        "zone": "ïle de Pandala",
-        "position": "18,-36",
-        "clef": "Clef des Pandikazes",
-        "succes": [
-            "Premier",
-            "Collant",
-            "Duo",
-            "Score 90",
-            "Score 200"
-                    ],
-        "idolesNon": "",
-        "specificites": "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
-},
-{
         "id": "45",
         "donjon": "Tofulailler Royal",
         "boss": "Tofu Royal",
@@ -927,25 +870,6 @@ $(document).ready(function() {
         "specificites": ""
 },
 {
-        "id": "49",
-        "donjon": "Donjon des Kitsounes",
-        "boss": "Tanukouï San",
-        "imageSource": "img/boss/49.png",
-        "niveau": 130,
-        "zone": "île de Pandala",
-        "position": "32,-38",
-        "clef": "Clef du Donjon des Kitsounes",
-        "succes": [
-            "Focus",
-            "Hardi",
-            "Duo",
-            "Score 98",
-            "Score 200"
-                    ],
-        "idolesNon": "",
-        "specificites": "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
-},
-{
         "id": "50",
         "donjon": "Volière de la Haute Truche",
         "boss": "Haute Truche",
@@ -1001,30 +925,6 @@ $(document).ready(function() {
                     ],
         "idolesNon": "",
         "specificites": ""
-},
-{
-        "id": "53",
-        "donjon": "Donjon des Firefoux",
-        "boss": "Péki Péki",
-        "imageSource": "img/boss/53.png",
-        "niveau": 140,
-        "zone": "Île de Pandala",
-        "position": "26,-45",
-        "clef": "Clef du Donjon des Firefoux",
-        "succes": [
-            "Statue",
-            "Hardi",
-            "Duo",
-            "Score 105",
-            "Score 200"
-                    ],
-        "idolesNon": [
-            "Dynamo",
-            "Hulhu",
-            "Nékinéko",
-            "Domo"
-                    ],
-        "specificites": "Il faut avoir fait les quêtes « Pandavignon » et « Pandala : une île pas comme les autres » pour accéder à la zone"
 },
 {
         "id": "54",
