@@ -674,44 +674,6 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "spécificités": ""
 },
 {
-        "id": "38",
-        "donjon": "Donjon des Rats de Bonta",
-        "boss": "Rat Blanc",
-        "imageSource": "img/boss/38.png",
-        "niveau":110,
-        "zone": "Bonta",
-        "position": "-35,-59",
-        "clef": "Clef du Donjon des Rats de Bonta",
-        "succes": [
-            "Premier",
-            "Hardi",
-            "Duo",
-            "Score 83",
-            "Score 200"
-                    ],
-        "idolesNon": "",
-        "spécificités": ""
-},
-{
-        "id": "39",
-        "donjon": "Donjon des Rats de Brâkmar",
-        "boss": "Rat Noir",
-        "imageSource": "img/boss/39.png",
-        "niveau":100,
-        "zone": "Brâkmar",
-        "position": "-26,31",
-        "clef": "Clef du Donjon des Rats de Brâkmar",
-        "succes": [
-            "Hardi",
-            "Blitzkrieg",
-            "Duo",
-            "Score 82",
-            "Score 200"
-                    ],
-        "idolesNon": "",
-        "spécificités": ""
-},
-{
         "id": "40",
         "donjon": "Miausolée du Pounicheur",
         "boss": "Pounicheur",
@@ -1981,7 +1943,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
                     ],
         "idolesNon": "",
         "spécificités": ""
-}
+},
   ];
   $scope.orderList = "niveau";
 });
