@@ -2052,6 +2052,24 @@ notebooks.controller('NotebookListCtrl', function($scope) {
                     ],
         "idolesNon": ""
 },
+{
+        "id": "117",
+        "donjon": "Souvenir d'Imagiro",
+        "boss": "Reine Amirukam",
+        "imageSource": "img/boss/117.png",
+        "niveau": 200,
+        "zone": "Royaume d'encre",
+        "position": "2,0",
+        "clef": "Clef du Souvenir d'Imagiro",
+        "succes": [
+            "Mains Propres",
+            "Pusillanime",
+            "Duo",
+            "Score 150"
+            "Score 200"
+                    ],
+        "idolesNon": ""
+},
   ];
   $scope.orderList = "niveau";
 });
