@@ -2032,6 +2032,24 @@ $(document).ready(function() {
                     ],
         "idolesNon": ""
 },
+{
+        "id": "116",
+        "donjon": "Mémoire d'Orukam",
+        "boss": "Roi Imagami",
+        "imageSource": "img/boss/116.png",
+        "niveau": 200,
+        "zone": "Royaume d'encre",
+        "position": "-3,-1",
+        "clef": "Clef de la Mémoire d'Orukam",
+        "succes": [
+            "Mains Propres",
+            "Hardi",
+            "Duo",
+            "Score 150"
+            "Score 200"
+                    ],
+        "idolesNon": ""
+},
     ];
 
 
