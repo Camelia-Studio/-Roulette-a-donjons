@@ -1973,6 +1973,29 @@ $(document).ready(function() {
                     ],
         "idolesNon": "Nahuatl",
 },
+{
+        "id": "113",
+        "donjon": "Fabrique de Foux d'artifice",
+        "boss": "Founoroshi",
+        "imageSource": "img/boss/113.png",
+        "niveau": 140,
+        "zone": "Feudala",
+        "position": "14,-32",
+        "clef": "Clef de la Fabrique de Foux d'artifice",
+        "succes": [
+            "Pusillanime",
+            "Collant",
+            "Duo",
+            "Score 105"
+            "Score 200"
+                    ],
+        "idolesNon": [
+            "Pého",
+            "Leukide",
+            "Ultram",
+            "Djim",
+                    ],
+},
     ];
 
 
