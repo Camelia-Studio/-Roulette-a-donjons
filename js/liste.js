@@ -1075,6 +1075,19 @@ $(document).ready(function() {
         "spécificités": "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
+            "id": "56",
+            "donjon": "Tu ne voudrais pas plutôt aller finir les quêtes que tu as en cours ?",
+            "boss": "Voix de la Raison",
+            "imageSource": "img/boss/56.png",
+            "niveau": 50,
+            "zone": "",
+            "position": "",
+            "clef": "",
+            "succes": "",
+            "idolesNon": "",
+            "specificites": ""
+        },
+{
         "id": "57",
         "donjon": "Excavation du Mansot Royal",
         "boss": "Mansot Royal",
@@ -1943,6 +1956,32 @@ $(document).ready(function() {
         "idolesNon": "",
         "spécificités": "Être de niveau 50 minim pour accéder à l'île et avoir fait le donjon « Tanière Givrefoux »"
 },
+{
+            "id": "99",
+            "donjon": "Tu mérites un peu de repos non ? Reste glander au zaap aujourd'hui.",
+            "boss": "Voix de la Raison",
+            "imageSource": "img/boss/56.png",
+            "niveau": 100,
+            "zone": "",
+            "position": "",
+            "clef": "",
+            "succes": "",
+            "idolesNon": "",
+            "specificites": ""
+        },
+        {
+            "id": "100",
+            "donjon": "Tu devrais aussi t'intéresser au JcJ. Va donc taper un percepteur !",
+            "boss": "Voix de la Raison",
+            "imageSource": "img/boss/56.png",
+            "niveau": 150,
+            "zone": "",
+            "position": "",
+            "clef": "",
+            "succes": "",
+            "idolesNon": "",
+            "specificites": ""
+        },
 {
         "id": "101",
         "donjon": "Repaire du Kharnozor",
