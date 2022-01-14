@@ -1996,6 +1996,24 @@ $(document).ready(function() {
             "Djim",
                     ],
 },
+{
+        "id": "114",
+        "donjon": "Garde-manger du Rat Blanc",
+        "boss": "Rat Blanc",
+        "imageSource": "img/boss/114.png",
+        "niveau": 110,
+        "zone": "Canaux méphitiques",
+        "position": "-34,-59",
+        "clef": "Clef du Garde-manger du Rat Blanc",
+        "succes": [
+            "Premier",
+            "Hardi",
+            "Duo",
+            "Score 83"
+            "Score 200"
+                    ],
+        "idolesNon": ""
+},
     ];
 
 
