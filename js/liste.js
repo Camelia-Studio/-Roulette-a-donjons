@@ -1934,6 +1934,27 @@ $(document).ready(function() {
                     ],
         "idolesNon": "Nahuatl",
 },
+{
+        "id": "111",
+        "donjon": "Demeure des Esprits",
+        "boss": "Koumiho",
+        "imageSource": "img/boss/111.png",
+        "niveau": 170,
+        "zone": "Mont des Tombeaux",
+        "position": "27,-27",
+        "clef": "Clef de la Demeure des Esprits",
+        "succes": [
+            "Premier",
+            "Focus",
+            "Duo",
+            "Score 128"
+            "Score 200"
+                    ],
+        "idolesNon": [
+            "Pého",
+            "Leukide",
+                    ],
+},
     ];
 
 
