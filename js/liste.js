@@ -1980,6 +1980,24 @@ $(document).ready(function() {
         "idolesNon": "",
         "specificites": ""
 },
+{
+        "id": "108",
+        "donjon": "Atelier du Tanukouï San",
+        "boss": "Tanukouï San",
+        "imageSource": "img/boss/108.png",
+        "niveau": 130,
+        "zone": "Terrdala",
+        "position": "26,-24",
+        "clef": "Clef de l'Atelier du Tanukouï San",
+        "succes": [
+            "Statue",
+            "Versatile",
+            "Duo",
+            "Score 200"
+                    ],
+        "idolesNon": "Djim",
+        "specificites": ""
+},
     ];
 
 
