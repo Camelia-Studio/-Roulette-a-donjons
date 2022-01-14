@@ -1896,6 +1896,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Statue",
             "Versatile",
             "Duo",
+            "Score 98",
             "Score 200"
                     ],
         "idolesNon": "Djim",
@@ -1913,7 +1914,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Premier",
             "Hardi",
             "Duo",
-            "Score 75"
+            "Score 75",
             "Score 200"
                     ],
         "idolesNon": "",
@@ -1931,7 +1932,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Premier",
             "Zombie",
             "Duo",
-            "Score 150"
+            "Score 150",
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
@@ -1949,7 +1950,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Premier",
             "Focus",
             "Duo",
-            "Score 128"
+            "Score 128",
             "Score 200"
                     ],
         "idolesNon": [
@@ -1970,7 +1971,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Pusillanime",
             "Dernier",
             "Duo",
-            "Score 105"
+            "Score 105",
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
@@ -1988,7 +1989,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Pusillanime",
             "Collant",
             "Duo",
-            "Score 105"
+            "Score 105",
             "Score 200"
                     ],
         "idolesNon": [
@@ -2011,7 +2012,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Premier",
             "Hardi",
             "Duo",
-            "Score 83"
+            "Score 83",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2029,7 +2030,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Blitzkrieg",
             "Hardi",
             "Duo",
-            "Score 83"
+            "Score 83",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2047,7 +2048,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Mains Propres",
             "Hardi",
             "Duo",
-            "Score 150"
+            "Score 150",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2065,7 +2066,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Mains Propres",
             "Pusillanime",
             "Duo",
-            "Score 150"
+            "Score 150",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2083,7 +2084,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Nomade",
             "Pusillanime",
             "Duo",
-            "Score 98"
+            "Score 98",
             "Score 200"
                     ],
         "idolesNon": "Djim"

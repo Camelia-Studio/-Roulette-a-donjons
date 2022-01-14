@@ -1893,7 +1893,7 @@ $(document).ready(function() {
             "Statue",
             "Versatile",
             "Duo",
-            "Score 98"
+            "Score 98",
             "Score 200"
                     ],
         "idolesNon": "Djim",
@@ -1911,7 +1911,7 @@ $(document).ready(function() {
             "Premier",
             "Hardi",
             "Duo",
-            "Score 75"
+            "Score 75",
             "Score 200"
                     ],
         "idolesNon": "",
@@ -1929,7 +1929,7 @@ $(document).ready(function() {
             "Premier",
             "Zombie",
             "Duo",
-            "Score 150"
+            "Score 150",
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
@@ -1947,7 +1947,7 @@ $(document).ready(function() {
             "Premier",
             "Focus",
             "Duo",
-            "Score 128"
+            "Score 128",
             "Score 200"
                     ],
         "idolesNon": [
@@ -1968,7 +1968,7 @@ $(document).ready(function() {
             "Pusillanime",
             "Dernier",
             "Duo",
-            "Score 105"
+            "Score 105",
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
@@ -1986,7 +1986,7 @@ $(document).ready(function() {
             "Pusillanime",
             "Collant",
             "Duo",
-            "Score 105"
+            "Score 105",
             "Score 200"
                     ],
         "idolesNon": [
@@ -2009,7 +2009,7 @@ $(document).ready(function() {
             "Premier",
             "Hardi",
             "Duo",
-            "Score 83"
+            "Score 83",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2027,7 +2027,7 @@ $(document).ready(function() {
             "Blitzkrieg",
             "Hardi",
             "Duo",
-            "Score 83"
+            "Score 83",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2045,7 +2045,7 @@ $(document).ready(function() {
             "Mains Propres",
             "Hardi",
             "Duo",
-            "Score 150"
+            "Score 150",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2063,7 +2063,7 @@ $(document).ready(function() {
             "Mains Propres",
             "Pusillanime",
             "Duo",
-            "Score 150"
+            "Score 150",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2081,7 +2081,7 @@ $(document).ready(function() {
             "Nomade",
             "Pusillanime",
             "Duo",
-            "Score 98"
+            "Score 98",
             "Score 200"
                     ],
         "idolesNon": "Djim"
