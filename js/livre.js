@@ -1916,7 +1916,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Score 75"
             "Score 200"
                     ],
-        "idolesNon": "Djim",
+        "idolesNon": "",
 },
   ];
   $scope.orderList = "niveau";

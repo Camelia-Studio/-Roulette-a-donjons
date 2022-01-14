@@ -1914,7 +1914,7 @@ $(document).ready(function() {
             "Score 75"
             "Score 200"
                     ],
-        "idolesNon": "Djim",
+        "idolesNon": "",
 },
     ];
 
