@@ -2014,6 +2014,24 @@ $(document).ready(function() {
                     ],
         "idolesNon": ""
 },
+{
+        "id": "115",
+        "donjon": "Sousouricière du Rat Noir",
+        "boss": "Rat Noir",
+        "imageSource": "img/boss/115.png",
+        "niveau": 110,
+        "zone": "Entrailles de Brâkmar",
+        "position": "-28,37",
+        "clef": "Clef de la Sousouricière du Rat Noir",
+        "succes": [
+            "Blitzkrieg",
+            "Hardi",
+            "Duo",
+            "Score 83"
+            "Score 200"
+                    ],
+        "idolesNon": ""
+},
     ];
 
 
