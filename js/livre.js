@@ -1900,6 +1900,24 @@ notebooks.controller('NotebookListCtrl', function($scope) {
                     ],
         "idolesNon": "Djim",
 },
+{
+        "id": "109",
+        "donjon": "Bambusaie de Damadrya",
+        "boss": "Dramadrya",
+        "imageSource": "img/boss/109.png",
+        "niveau": 110,
+        "zone": "Plantala",
+        "position": "26,-30",
+        "clef": "Clef de Bambusaie de Damadrya",
+        "succes": [
+            "Premier",
+            "Hardi",
+            "Duo",
+            "Score 75"
+            "Score 200"
+                    ],
+        "idolesNon": "Djim",
+},
   ];
   $scope.orderList = "niveau";
 });
