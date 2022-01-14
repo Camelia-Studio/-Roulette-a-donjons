@@ -16,7 +16,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "2",
@@ -35,7 +34,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "3",
@@ -54,7 +52,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "4",
@@ -73,7 +70,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "5",
@@ -92,7 +88,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "6",
@@ -111,7 +106,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "7",
@@ -130,7 +124,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Djim",
-        "specificites": ""
 },
 {
         "id": "8",
@@ -149,7 +142,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "9",
@@ -168,7 +160,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Posséder la « Baguette Rikiki »"
 },
 {
         "id": "10",
@@ -187,7 +178,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "11",
@@ -206,7 +196,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "12",
@@ -225,7 +214,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Être au moins 2 personnages"
 },
 {
         "id": "13",
@@ -244,7 +232,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
         "id": "14",
@@ -263,7 +250,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "16",
@@ -282,7 +268,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "17",
@@ -301,7 +286,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Posséder 1 « Casque », 1 « Ailes en bois » et 1 « Ticket pour l'Île de Moon » et vous rendre au canon en 11,10 pour débloquer l'accès à l'île"
 },
 {
         "id": "18",
@@ -320,7 +304,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Il y a 4 boss dans 4 salles distinctes ce qui nécessite de faire 4 fois le donjon pour réussir les succès"
 },
 {
         "id": "19",
@@ -339,7 +322,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Pour avoir les 4 boss dans le même combat à la fin, ne combattez pas deux fois un groupe comportant le plus d'une couleur de Gelée"
 },
 {
         "id": "20",
@@ -358,7 +340,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Nécessite d'avoir fini la quête « Où est passée la 7e Compagnie ? » pour y accéder"
 },
 {
         "id": "21",
@@ -377,7 +358,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Avoir fait les quêtes « Le nouveau Monde », « L'Île des naufragés » et la quête du « Gardien du Pont de la Mort » pour accéder à la zone"
 },
 {
         "id": "22",
@@ -396,7 +376,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "24",
@@ -415,7 +394,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "25",
@@ -434,7 +412,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "26",
@@ -453,7 +430,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "27",
@@ -472,7 +448,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "28",
@@ -491,7 +466,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Posséder 1 « Casque », 1 « Ailes en bois » et 1 « Ticket pour l'Île de Moon » et vous rendre au canon en 11,10 pour débloquer l'accès à l'île"
 },
 {
         "id": "29",
@@ -513,7 +487,6 @@ $(document).ready(function() {
             "Pého",
             "Leukide"
                     ],
-        "specificites": ""
 },
 {
         "id": "30",
@@ -532,7 +505,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "31",
@@ -551,7 +523,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "32",
@@ -570,7 +541,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "33",
@@ -589,7 +559,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Posséder 1 « Casque », 1 « Ailes en bois » et 1 « Ticket pour l'Île de Moon » et vous rendre au canon en 11,10 pour débloquer l'accès à l'île"
 },
 {
         "id": "34",
@@ -611,7 +580,6 @@ $(document).ready(function() {
             "Djim",
             "Nahuatl"
                     ],
-        "specificites": ""
 },
 {
         "id": "35",
@@ -630,7 +598,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "36",
@@ -649,7 +616,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
         "id": "37",
@@ -668,7 +634,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "40",
@@ -687,7 +652,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "41",
@@ -709,7 +673,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Il faut faire au préalable le « Donjon des Blops » afin de pouvoir rentrer dans ce donjon"
 },
 {
         "id": "42",
@@ -728,7 +691,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "43",
@@ -750,7 +712,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Djim",
-        "specificites": "Être de niveau 50 au minimum pour accéder à la zone"
 },
 {
         "id": "45",
@@ -769,7 +730,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "46",
@@ -791,7 +751,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "47",
@@ -810,7 +769,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "48",
@@ -829,7 +787,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "50",
@@ -848,7 +805,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "51",
@@ -867,7 +823,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "52",
@@ -886,7 +841,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "54",
@@ -905,7 +859,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "55",
@@ -934,7 +887,6 @@ $(document).ready(function() {
             "Boble",
             "Bihilète"
                     ],
-        "specificites": "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
             "id": "56",
@@ -947,7 +899,6 @@ $(document).ready(function() {
             "clef": "",
             "succes": "",
             "idolesNon": "",
-            "specificites": ""
 },
 {
         "id": "57",
@@ -969,7 +920,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "58",
@@ -991,7 +941,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
-        "specificites": "Il faut avoir fait le donjon « Excavation du Mansot Royal » pour y accéder"
 },
 {
         "id": "59",
@@ -1010,7 +959,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "60",
@@ -1029,7 +977,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
-        "specificites": "Avoir fait les quêtes « Le nouveau Monde » et « L'Île des naufragés » pour accéder à la zone"
 },
 {
         "id": "61",
@@ -1048,7 +995,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "62",
@@ -1070,7 +1016,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Épave du Grolandais Violent »"
 },
 {
         "id": "63",
@@ -1089,7 +1034,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "64",
@@ -1108,7 +1052,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "65",
@@ -1130,7 +1073,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Hypogée de l'Obsidiantre »"
 },
 {
         "id": "66",
@@ -1149,7 +1091,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Djim",
-        "specificites": ""
 },
 {
         "id": "67",
@@ -1168,7 +1109,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "68",
@@ -1190,7 +1130,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Nyam",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Cavernes Givrefoux »"
 },
 {
         "id": "69",
@@ -1213,7 +1152,6 @@ $(document).ready(function() {
             "Nékinéko",
             "Dynamo"
                     ],
-        "specificites": "Avoir fait les quêtes « Le nouveau Monde », « L'Île des naufragés » et la quête du « Gardien du Pont de la Mort » pour accéder à la zone"
 },
 {
         "id": "70",
@@ -1232,7 +1170,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "71",
@@ -1251,7 +1188,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "72",
@@ -1270,7 +1206,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "73",
@@ -1292,7 +1227,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Pénitent",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antre du Korriandre »"
 },
 {
         "id": "74",
@@ -1314,7 +1248,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Hypogée de l'Obsidiantre »"
 },
 {
         "id": "75",
@@ -1337,7 +1270,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île"
 },
 {
         "id": "76",
@@ -1359,7 +1291,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Caverne du Kolosso »"
 },
 {
         "id": "77",
@@ -1378,7 +1309,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "78",
@@ -1402,7 +1332,6 @@ $(document).ready(function() {
             "Dynamo",
             "Domo"
                     ],
-        "specificites": ""
 },
 {
         "id": "79",
@@ -1424,7 +1353,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Leukide",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
 },
 {
         "id": "80",
@@ -1446,7 +1374,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
 },
 {
         "id": "81",
@@ -1468,7 +1395,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
 },
 {
         "id": "82",
@@ -1490,7 +1416,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Hoskar",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait le donjon « Antichambre des Gloursons »"
 },
 {
         "id": "83",
@@ -1512,7 +1437,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Être de niveau 50 au minimum pour accéder à l'île et avoir déjà fait les donjons « Forgefroide de Missiz Frizz », « Transporteur de Sylargh », « Salons privés de Klime » et « Laboratoire de Nileza »"
 },
 {
         "id": "84",
@@ -1535,7 +1459,6 @@ $(document).ready(function() {
             "Muta",
             "Proxima"
                     ],
-        "specificites": ""
 },
 {
         "id": "85",
@@ -1554,7 +1477,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
-        "specificites": ""
 },
 {
         "id": "86",
@@ -1573,7 +1495,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "87",
@@ -1601,7 +1522,6 @@ $(document).ready(function() {
             "Nahuatl",
             "Aroumb"
                     ],
-        "specificites": "Être de niveau 50 minimum pour accéder à l'île"
 },
 {
         "id": "88",
@@ -1620,7 +1540,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
-        "specificites": ""
 },
 {
         "id": "89",
@@ -1639,7 +1558,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Cafra",
-        "specificites": ""
 },
 {
         "id": "90",
@@ -1658,7 +1576,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "91",
@@ -1677,7 +1594,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Il est impossible d'équiper un montilier ou une dragodinde"
 },
 {
         "id": "92",
@@ -1696,7 +1612,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Il est impossible d'équiper un montilier ou une dragodinde"
 },
 {
         "id": "93",
@@ -1715,7 +1630,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Nahuatl",
-        "specificites": ""
 },
 {
         "id": "94",
@@ -1734,7 +1648,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "95",
@@ -1756,7 +1669,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Être de niveau 50 minimum pour accéder à l'île et avoir fait le donjon « Antichambre des Gloursons »"
 },
 {
         "id": "96",
@@ -1775,7 +1687,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Avoir accompli la quête « L'arme fatale »"
 },
 {
         "id": "97",
@@ -1794,7 +1705,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Avoir accompli la quête « L'arme fatale »"
 },
 {
         "id": "98",
@@ -1816,7 +1726,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Être de niveau 50 minim pour accéder à l'île et avoir fait le donjon « Tanière Givrefoux »"
 },
 {
             "id": "99",
@@ -1829,7 +1738,6 @@ $(document).ready(function() {
             "clef": "",
             "succes": "",
             "idolesNon": "",
-            "specificites": ""
 },
 {
             "id": "100",
@@ -1842,7 +1750,6 @@ $(document).ready(function() {
             "clef": "",
             "succes": "",
             "idolesNon": "",
-            "specificites": ""
 },
 {
         "id": "101",
@@ -1861,7 +1768,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "102",
@@ -1880,7 +1786,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Avoir accompli la quête « Perdu dans le temps »."
 },
 {
         "id": "103",
@@ -1899,7 +1804,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": "Avoir accompli la quête « Perdu dans le temps »."
 },
 {
         "id": "104",
@@ -1918,7 +1822,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "105",
@@ -1937,7 +1840,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "106",
@@ -1959,7 +1861,6 @@ $(document).ready(function() {
             "Pénitent",
             "Critus"
                     ],
-        "specificites": ""
 },
 {
         "id": "107",
@@ -1978,7 +1879,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "",
-        "specificites": ""
 },
 {
         "id": "108",
@@ -1996,7 +1896,6 @@ $(document).ready(function() {
             "Score 200"
                     ],
         "idolesNon": "Djim",
-        "specificites": ""
 },
     ];
 
@@ -2031,13 +1930,12 @@ $(document).ready(function() {
         var newQuoteTextCl = quoteSource[randomNumber].clef;
         var newQuoteTextSu = quoteSource[randomNumber].succes;
         var newQuoteTextIN = quoteSource[randomNumber].idolesNon;
-        var newQuoteTextSp = quoteSource[randomNumber].specificites;
         var timeAnimation = 500;
         var quoteContainer = $('#quoteContainer');
         //animation en fondu enchaîné avec rappel
         quoteContainer.fadeOut(timeAnimation, function() {
             quoteContainer.html('');
-            quoteContainer.append('<h4>' + newQuoteText + '</h4>' + '</p>' + '<p id="quoteGenius">' + newQuoteGenius + '<br/><img class="responsive-image" src="' + newQuoteImage + '" alt="' + newQuoteGenius + '"></p>' + '<p>Niveau : <b>' + newQuoteTextNi + '</b></p>' + '<p>' + newQuoteTextCl + '</p>' + '<p>Zone(s) : <b>' + newQuoteTextZo + '</b></p>' + '<p>Position : <b>' + newQuoteTextPo + '</b>' + '<p>Succès : <b>' + newQuoteTextSu + '</b></p>' + '<p>Idole(s) interdite(s) : <b>' + newQuoteTextIN + '</b></p>' + '<p>Spécificités : <i>' + newQuoteTextSp + '</i></p>');
+            quoteContainer.append('<h4>' + newQuoteText + '</h4>' + '</p>' + '<p id="quoteGenius">' + newQuoteGenius + '<br/><img class="responsive-image" src="' + newQuoteImage + '" alt="' + newQuoteGenius + '"></p>' + '<p>Niveau : <b>' + newQuoteTextNi + '</b></p>' + '<p>' + newQuoteTextCl + '</p>' + '<p>Zone(s) : <b>' + newQuoteTextZo + '</b></p>' + '<p>Position : <b>' + newQuoteTextPo + '</b>' + '<p>Succès : <b>' + newQuoteTextSu + '</b></p>' + '<p>Idole(s) interdite(s) : <b>' + newQuoteTextIN + '</b></p>');
             //estomper le fondu.
             quoteContainer.fadeIn(timeAnimation);
         });
