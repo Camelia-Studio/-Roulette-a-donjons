@@ -2089,6 +2089,42 @@ notebooks.controller('NotebookListCtrl', function($scope) {
                     ],
         "idolesNon": "Djim"
 },
+{
+        "id": "119",
+        "donjon": "Akadémie des Gobs",
+        "boss": "Directeur Grunob",
+        "imageSource": "img/boss/119.png",
+        "niveau": 40,
+        "zone": "Campement des Gobelins",
+        "position": "-5,3",
+        "clef": "Clef de l'Akadémie des Gobs",
+        "succes": [
+            "Nomade",
+            "Premier",
+            "Duo",
+            "Score 98",
+            "Score 200"
+                    ],
+        "idolesNon": ""
+},
+{
+        "id": "120",
+        "donjon": "Tertre du long sommeil",
+        "boss": "Hell Mina",
+        "imageSource": "img/boss/120.png",
+        "niveau": 150,
+        "zone": "Dédale du Dark Vlad",
+        "position": "-3,19",
+        "clef": "Clef du Tertre du long sommeil",
+        "succes": [
+            "Dernier",
+            "Statue",
+            "Duo",
+            "Score 98",
+            "Score 200"
+                    ],
+        "idolesNon": ""
+},
   ];
   $scope.orderList = "niveau";
 });
