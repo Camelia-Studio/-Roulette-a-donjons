@@ -2099,7 +2099,7 @@ $(document).ready(function() {
             "Nomade",
             "Premier",
             "Duo",
-            "Score 98",
+            "Score 38",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2117,7 +2117,7 @@ $(document).ready(function() {
             "Dernier",
             "Statue",
             "Duo",
-            "Score 98",
+            "Score 113",
             "Score 200"
                     ],
         "idolesNon": ""

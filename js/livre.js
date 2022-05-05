@@ -2102,7 +2102,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Nomade",
             "Premier",
             "Duo",
-            "Score 98",
+            "Score 38",
             "Score 200"
                     ],
         "idolesNon": ""
@@ -2120,7 +2120,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Dernier",
             "Statue",
             "Duo",
-            "Score 98",
+            "Score 113",
             "Score 200"
                     ],
         "idolesNon": ""
