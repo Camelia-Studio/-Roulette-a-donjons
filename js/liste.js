@@ -2038,7 +2038,6 @@ $(document).ready(function() {
         var newQuoteTextNi = quoteSource[randomNumber].niveau;
         var newQuoteTextCl = quoteSource[randomNumber].clef;
         var newQuoteTextSu = quoteSource[randomNumber].succes;
-        var newQuoteTextIN = quoteSource[randomNumber].idolesNon;
         var timeAnimation = 500;
         var quoteContainer = $('#quoteContainer');
         //animation en fondu enchaîné avec rappel
