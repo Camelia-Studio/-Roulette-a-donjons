@@ -14,11 +14,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Premier",
-            "Duo",
-            "Score 8",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "2",
@@ -32,11 +29,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Premier",
-            "Duo",
-            "Score 15",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "3",
@@ -50,11 +44,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Versatile",
-            "Duo",
-            "Score 15",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "4",
@@ -68,11 +59,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Blitzkrieg",
-            "Duo",
-            "Score 23",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "5",
@@ -86,11 +74,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Mains Propres",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "6",
@@ -104,11 +89,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Versatile",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "7",
@@ -122,9 +104,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Dernier",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim",
 },
@@ -140,11 +120,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "9",
@@ -158,11 +135,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Dernier",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "10",
@@ -176,11 +150,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Premier",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "11",
@@ -194,11 +165,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "12",
@@ -212,11 +180,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Versatile",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "13",
@@ -230,11 +195,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Blitzkrieg",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "14",
@@ -248,11 +210,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Mains Propres",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "16",
@@ -266,11 +225,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Blitzkrieg",
-            "Duo",
-            "Score 45",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "17",
@@ -284,11 +240,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Premier",
-            "Duo",
-            "Score 45",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "18",
@@ -302,11 +255,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Duel",
             "Pusillanime",
-            "Duo",
-            "Score 45",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "19",
@@ -320,11 +270,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Duel",
             "Collant",
-            "Duo",
-            "Score 45",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "20",
@@ -338,11 +285,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Anachorète",
-            "Duo",
-            "Score 53",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "21",
@@ -356,11 +300,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Économe",
-            "Duo",
-            "Score 53",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "22",
@@ -374,11 +315,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Premier",
-            "Duo",
-            "Score 53",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "24",
@@ -392,11 +330,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mains Propres",
             "Blitzkrieg",
-            "Duo",
-            "Score 60",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "25",
@@ -410,11 +345,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mains Propres",
             "Zombie",
-            "Duo",
-            "Score 60",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "26",
@@ -428,11 +360,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 68",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "27",
@@ -446,11 +375,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo",
-            "Score 68",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "28",
@@ -464,11 +390,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Nomade",
-            "Duo",
-            "Score 68",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "29",
@@ -482,9 +405,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Hardi",
-            "Duo",
-            "Score 68",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Pého",
@@ -503,11 +424,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Versatile",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "31",
@@ -521,11 +439,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Mains Propres",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "32",
@@ -539,11 +454,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "33",
@@ -557,11 +469,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Versatile",
             "Statue",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "34",
@@ -575,9 +484,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Mains Propres",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Djim",
@@ -596,11 +503,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Circulez",
             "Blitzkrieg",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "36",
@@ -614,11 +518,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Temps qui court",
-            "Duo",
-            "Score 83",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "37",
@@ -632,11 +533,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Premier",
-            "Duo",
-            "Score 83",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "40",
@@ -650,11 +548,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Blitzkrieg",
             "Statue",
-            "Duo",
-            "Score 83",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "41",
@@ -671,11 +566,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Duel",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "42",
@@ -689,11 +581,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Mains Propres",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "43",
@@ -710,9 +599,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mains Propres",
             "Premier",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim",
 },
@@ -728,11 +615,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "46",
@@ -749,11 +633,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Blitzkrieg",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "47",
@@ -767,11 +648,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Blitzkrieg",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "48",
@@ -785,11 +663,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Blitzkrieg",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "50",
@@ -803,11 +678,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Barbare",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "51",
@@ -821,11 +693,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Blitzkrieg",
             "Duel",
-            "Duo",
-            "Score 98",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "52",
@@ -839,11 +708,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Statue",
-            "Duo",
-            "Score 98",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "54",
@@ -857,11 +723,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Liberté",
             "Premier",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "55",
@@ -875,9 +738,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Intouchable",
             "Zombie",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Butor",
@@ -918,11 +779,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Collant",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "58",
@@ -939,9 +797,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Circulez",
             "Statue",
-            "Duo",
-            "Score 113",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -957,11 +813,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Dernier",
-            "Duo",
-            "Score 113",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "60",
@@ -975,9 +828,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Premier",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -993,11 +844,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Circulez",
             "Premier",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "62",
@@ -1014,9 +862,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Statue",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1032,11 +878,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "64",
@@ -1050,11 +893,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Zombie",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "65",
@@ -1071,11 +911,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Statue",
-            "Duo",
-            "Score 128",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "66",
@@ -1089,9 +926,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Zombie",
-            "Duo",
-            "Score 128",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim",
 },
@@ -1107,11 +942,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Barbare",
             "Collant",
-            "Duo",
-            "Score 128",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "68",
@@ -1128,9 +960,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mystique",
             "Zombie",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nyam",
 },
@@ -1146,9 +976,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Blitzkrieg",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Djim",
@@ -1168,11 +996,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Blitzkrieg",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "71",
@@ -1186,11 +1011,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Dernier",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "72",
@@ -1204,11 +1026,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Circulez",
             "Anachorète",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "73",
@@ -1225,9 +1044,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Premier",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Pénitent",
 },
@@ -1246,11 +1063,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "75",
@@ -1268,11 +1082,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Versatile",
             "Blitzkrieg",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "76",
@@ -1289,11 +1100,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Collant",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "77",
@@ -1307,11 +1115,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Collant",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "78",
@@ -1325,9 +1130,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Liberté",
             "Premier",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Hulhu",
@@ -1351,9 +1154,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Collant",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Leukide",
 },
@@ -1372,9 +1173,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Barbare",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1393,11 +1192,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Nomade",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "82",
@@ -1414,9 +1210,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Dernier",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Hoskar",
 },
@@ -1435,11 +1229,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Versatile",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "84",
@@ -1453,9 +1244,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Mystique",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Ougah",
@@ -1475,9 +1264,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1493,11 +1280,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Collant",
-            "Trio",
-            "Score 150",
-            "Score 200"
+            "Trio"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "87",
@@ -1514,9 +1298,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Barbare",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Kyoub",
@@ -1538,9 +1320,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Hardi",
-            "Trio",
-            "Score 150",
-            "Score 200"
+            "Trio"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1556,9 +1336,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Liberté",
             "Pusillanime",
-            "Trio",
-            "Score 150",
-            "Score 200"
+            "Trio"
                     ],
         "idolesNon": "Cafra",
 },
@@ -1574,11 +1352,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Blitzkrieg",
             "Pusillanime",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "91",
@@ -1592,11 +1367,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Hardi",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "92",
@@ -1610,11 +1382,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "93",
@@ -1628,9 +1397,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1646,11 +1413,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Premier",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "95",
@@ -1667,11 +1431,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Liberté",
             "Focus",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "96",
@@ -1685,11 +1446,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Versatile",
             "Focus",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "97",
@@ -1703,11 +1461,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mystique",
             "Zombie",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "98",
@@ -1724,11 +1479,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Liberté",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
             "id": "99",
@@ -1766,11 +1518,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Circulez",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "102",
@@ -1784,11 +1533,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "103",
@@ -1802,11 +1548,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Hardi",
-            "Duo",
-            "Score 53",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "104",
@@ -1820,11 +1563,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Versatile",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "105",
@@ -1838,11 +1578,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Mains Propres",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "106",
@@ -1856,9 +1593,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Mains Propres",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Pénitent",
@@ -1877,11 +1612,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Anachorète",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "108",
@@ -1895,9 +1627,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Versatile",
-            "Duo",
-            "Score 98",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim",
 },
@@ -1913,11 +1643,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "110",
@@ -1931,9 +1658,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Zombie",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1949,9 +1674,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Focus",
-            "Duo",
-            "Score 128",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Pého",
@@ -1970,9 +1693,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Dernier",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1988,9 +1709,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Collant",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Pého",
@@ -2011,11 +1730,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 83",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "115",
@@ -2029,11 +1745,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Blitzkrieg",
             "Hardi",
-            "Duo",
-            "Score 83",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "116",
@@ -2047,11 +1760,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mains Propres",
             "Hardi",
-            "Duo",
-            "Score 150",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "117",
@@ -2065,11 +1775,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mains Propres",
             "Pusillanime",
-            "Duo",
-            "Score 150",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "118",
@@ -2083,9 +1790,7 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Pusillanime",
-            "Duo",
-            "Score 98",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim"
 },
@@ -2101,11 +1806,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo",
-            "Score 38",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "120",
@@ -2119,11 +1821,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 113",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
   ];
   $scope.orderList = "niveau";

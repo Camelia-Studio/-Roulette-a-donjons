@@ -11,11 +11,8 @@ $(document).ready(function() {
         "succes": [
             "Zombie",
             "Premier",
-            "Duo",
-            "Score 8",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "2",
@@ -29,11 +26,8 @@ $(document).ready(function() {
         "succes": [
             "Collant",
             "Premier",
-            "Duo",
-            "Score 15",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "3",
@@ -47,11 +41,8 @@ $(document).ready(function() {
         "succes": [
             "Anachorète",
             "Versatile",
-            "Duo",
-            "Score 15",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "4",
@@ -65,11 +56,8 @@ $(document).ready(function() {
         "succes": [
             "Pusillanime",
             "Blitzkrieg",
-            "Duo",
-            "Score 23",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "5",
@@ -83,11 +71,8 @@ $(document).ready(function() {
         "succes": [
             "Zombie",
             "Mains Propres",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "6",
@@ -101,11 +86,8 @@ $(document).ready(function() {
         "succes": [
             "Statue",
             "Versatile",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "7",
@@ -119,9 +101,7 @@ $(document).ready(function() {
         "succes": [
             "Anachorète",
             "Dernier",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim",
 },
@@ -137,11 +117,8 @@ $(document).ready(function() {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "9",
@@ -155,11 +132,8 @@ $(document).ready(function() {
         "succes": [
             "Collant",
             "Dernier",
-            "Duo",
-            "Score 30",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "10",
@@ -173,11 +147,8 @@ $(document).ready(function() {
         "succes": [
             "Anachorète",
             "Premier",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "11",
@@ -191,11 +162,8 @@ $(document).ready(function() {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "12",
@@ -209,11 +177,8 @@ $(document).ready(function() {
         "succes": [
             "Pusillanime",
             "Versatile",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "13",
@@ -227,11 +192,8 @@ $(document).ready(function() {
         "succes": [
             "Hardi",
             "Blitzkrieg",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "14",
@@ -245,11 +207,8 @@ $(document).ready(function() {
         "succes": [
             "Zombie",
             "Mains Propres",
-            "Duo",
-            "Score 38",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "16",
@@ -263,11 +222,8 @@ $(document).ready(function() {
         "succes": [
             "Hardi",
             "Blitzkrieg",
-            "Duo",
-            "Score 45",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "17",
@@ -281,11 +237,8 @@ $(document).ready(function() {
         "succes": [
             "Zombie",
             "Premier",
-            "Duo",
-            "Score 45",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "18",
@@ -299,11 +252,8 @@ $(document).ready(function() {
         "succes": [
             "Duel",
             "Pusillanime",
-            "Duo",
-            "Score 45",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "19",
@@ -317,11 +267,8 @@ $(document).ready(function() {
         "succes": [
             "Duel",
             "Collant",
-            "Duo",
-            "Score 45",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "20",
@@ -335,11 +282,8 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Anachorète",
-            "Duo",
-            "Score 53",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "21",
@@ -353,11 +297,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Économe",
-            "Duo",
-            "Score 53",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "22",
@@ -371,11 +312,8 @@ $(document).ready(function() {
         "succes": [
             "Pusillanime",
             "Premier",
-            "Duo",
-            "Score 53",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "24",
@@ -389,11 +327,8 @@ $(document).ready(function() {
         "succes": [
             "Mains Propres",
             "Blitzkrieg",
-            "Duo",
-            "Score 60",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "25",
@@ -407,11 +342,8 @@ $(document).ready(function() {
         "succes": [
             "Mains Propres",
             "Zombie",
-            "Duo",
-            "Score 60",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "26",
@@ -425,11 +357,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 68",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "27",
@@ -443,11 +372,8 @@ $(document).ready(function() {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo",
-            "Score 68",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "28",
@@ -461,11 +387,8 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Nomade",
-            "Duo",
-            "Score 68",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "29",
@@ -479,9 +402,7 @@ $(document).ready(function() {
         "succes": [
             "Collant",
             "Hardi",
-            "Duo",
-            "Score 68",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Pého",
@@ -500,11 +421,8 @@ $(document).ready(function() {
         "succes": [
             "Hardi",
             "Versatile",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "31",
@@ -518,11 +436,8 @@ $(document).ready(function() {
         "succes": [
             "Zombie",
             "Mains Propres",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "32",
@@ -536,11 +451,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "33",
@@ -554,11 +466,8 @@ $(document).ready(function() {
         "succes": [
             "Versatile",
             "Statue",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "34",
@@ -572,9 +481,7 @@ $(document).ready(function() {
         "succes": [
             "Statue",
             "Mains Propres",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Djim",
@@ -593,11 +500,8 @@ $(document).ready(function() {
         "succes": [
             "Circulez",
             "Blitzkrieg",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "36",
@@ -611,11 +515,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Temps qui court",
-            "Duo",
-            "Score 83",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "37",
@@ -629,11 +530,8 @@ $(document).ready(function() {
         "succes": [
             "Collant",
             "Premier",
-            "Duo",
-            "Score 83",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "40",
@@ -647,11 +545,8 @@ $(document).ready(function() {
         "succes": [
             "Blitzkrieg",
             "Statue",
-            "Duo",
-            "Score 83",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "41",
@@ -668,11 +563,8 @@ $(document).ready(function() {
         "succes": [
             "Hardi",
             "Duel",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "42",
@@ -686,11 +578,8 @@ $(document).ready(function() {
         "succes": [
             "Anachorète",
             "Mains Propres",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "43",
@@ -707,9 +596,7 @@ $(document).ready(function() {
         "succes": [
             "Mains Propres",
             "Premier",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim",
 },
@@ -725,11 +612,8 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "46",
@@ -746,11 +630,8 @@ $(document).ready(function() {
         "succes": [
             "Collant",
             "Blitzkrieg",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "47",
@@ -764,11 +645,8 @@ $(document).ready(function() {
         "succes": [
             "Statue",
             "Blitzkrieg",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "48",
@@ -782,11 +660,8 @@ $(document).ready(function() {
         "succes": [
             "Anachorète",
             "Blitzkrieg",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "50",
@@ -800,11 +675,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Barbare",
-            "Duo",
-            "Score 90",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "51",
@@ -818,11 +690,8 @@ $(document).ready(function() {
         "succes": [
             "Blitzkrieg",
             "Duel",
-            "Duo",
-            "Score 98",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "52",
@@ -836,11 +705,8 @@ $(document).ready(function() {
         "succes": [
             "Focus",
             "Statue",
-            "Duo",
-            "Score 98",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "54",
@@ -854,11 +720,8 @@ $(document).ready(function() {
         "succes": [
             "Liberté",
             "Premier",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "55",
@@ -872,9 +735,7 @@ $(document).ready(function() {
         "succes": [
             "Intouchable",
             "Zombie",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Butor",
@@ -915,11 +776,8 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Collant",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "58",
@@ -936,9 +794,7 @@ $(document).ready(function() {
         "succes": [
             "Circulez",
             "Statue",
-            "Duo",
-            "Score 113",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -954,11 +810,8 @@ $(document).ready(function() {
         "succes": [
             "Hardi",
             "Dernier",
-            "Duo",
-            "Score 113",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "60",
@@ -972,9 +825,7 @@ $(document).ready(function() {
         "succes": [
             "Statue",
             "Premier",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -990,11 +841,8 @@ $(document).ready(function() {
         "succes": [
             "Circulez",
             "Premier",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "62",
@@ -1011,9 +859,7 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Statue",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1029,11 +875,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "64",
@@ -1047,11 +890,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Zombie",
-            "Duo",
-            "Score 120",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "65",
@@ -1068,11 +908,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Statue",
-            "Duo",
-            "Score 128",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "66",
@@ -1086,9 +923,7 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Zombie",
-            "Duo",
-            "Score 128",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim",
 },
@@ -1104,11 +939,8 @@ $(document).ready(function() {
         "succes": [
             "Barbare",
             "Collant",
-            "Duo",
-            "Score 128",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "68",
@@ -1125,9 +957,7 @@ $(document).ready(function() {
         "succes": [
             "Mystique",
             "Zombie",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nyam",
 },
@@ -1143,9 +973,7 @@ $(document).ready(function() {
         "succes": [
             "Nomade",
             "Blitzkrieg",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Djim",
@@ -1165,11 +993,8 @@ $(document).ready(function() {
         "succes": [
             "Hardi",
             "Blitzkrieg",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "71",
@@ -1183,11 +1008,8 @@ $(document).ready(function() {
         "succes": [
             "Collant",
             "Dernier",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "72",
@@ -1201,11 +1023,8 @@ $(document).ready(function() {
         "succes": [
             "Circulez",
             "Anachorète",
-            "Duo",
-            "Score 135",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "73",
@@ -1222,9 +1041,7 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Premier",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Pénitent",
 },
@@ -1243,11 +1060,8 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "75",
@@ -1265,11 +1079,8 @@ $(document).ready(function() {
         "succes": [
             "Versatile",
             "Blitzkrieg",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "76",
@@ -1286,11 +1097,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Collant",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "77",
@@ -1304,11 +1112,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Collant",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "78",
@@ -1322,9 +1127,7 @@ $(document).ready(function() {
         "succes": [
             "Liberté",
             "Premier",
-            "Duo",
-            "Score 143",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Hulhu",
@@ -1348,9 +1151,7 @@ $(document).ready(function() {
         "succes": [
             "Nomade",
             "Collant",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Leukide",
 },
@@ -1369,9 +1170,7 @@ $(document).ready(function() {
         "succes": [
             "Anachorète",
             "Barbare",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1390,11 +1189,8 @@ $(document).ready(function() {
         "succes": [
             "Pusillanime",
             "Nomade",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "82",
@@ -1411,9 +1207,7 @@ $(document).ready(function() {
         "succes": [
             "Pusillanime",
             "Dernier",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Hoskar",
 },
@@ -1432,11 +1226,8 @@ $(document).ready(function() {
         "succes": [
             "Versatile",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "84",
@@ -1450,9 +1241,7 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Mystique",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Ougah",
@@ -1472,9 +1261,7 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1490,11 +1277,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Collant",
-            "Trio",
-            "Score 150",
-            "Score 200"
+            "Trio"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "87",
@@ -1511,9 +1295,7 @@ $(document).ready(function() {
         "succes": [
             "Barbare",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Kyoub",
@@ -1535,9 +1317,7 @@ $(document).ready(function() {
         "succes": [
             "Focus",
             "Hardi",
-            "Trio",
-            "Score 150",
-            "Score 200"
+            "Trio"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1553,9 +1333,7 @@ $(document).ready(function() {
         "succes": [
             "Liberté",
             "Pusillanime",
-            "Trio",
-            "Score 150",
-            "Score 200"
+            "Trio"
                     ],
         "idolesNon": "Cafra",
 },
@@ -1571,11 +1349,8 @@ $(document).ready(function() {
         "succes": [
             "Blitzkrieg",
             "Pusillanime",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "91",
@@ -1589,11 +1364,8 @@ $(document).ready(function() {
         "succes": [
             "Pusillanime",
             "Hardi",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "92",
@@ -1607,11 +1379,8 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "93",
@@ -1625,9 +1394,7 @@ $(document).ready(function() {
         "succes": [
             "Focus",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1643,11 +1410,8 @@ $(document).ready(function() {
         "succes": [
             "Pusillanime",
             "Premier",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "95",
@@ -1664,11 +1428,8 @@ $(document).ready(function() {
         "succes": [
             "Liberté",
             "Focus",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "96",
@@ -1682,11 +1443,8 @@ $(document).ready(function() {
         "succes": [
             "Versatile",
             "Focus",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "97",
@@ -1700,11 +1458,8 @@ $(document).ready(function() {
         "succes": [
             "Mystique",
             "Zombie",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "98",
@@ -1721,11 +1476,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Liberté",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
             "id": "99",
@@ -1763,11 +1515,8 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Circulez",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "102",
@@ -1781,11 +1530,8 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "103",
@@ -1799,11 +1545,8 @@ $(document).ready(function() {
         "succes": [
             "Focus",
             "Hardi",
-            "Duo",
-            "Score 53",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "104",
@@ -1817,11 +1560,8 @@ $(document).ready(function() {
         "succes": [
             "Focus",
             "Versatile",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "105",
@@ -1835,11 +1575,8 @@ $(document).ready(function() {
         "succes": [
             "Hardi",
             "Mains Propres",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "106",
@@ -1853,9 +1590,7 @@ $(document).ready(function() {
         "succes": [
             "Collant",
             "Mains Propres",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Pénitent",
@@ -1874,11 +1609,8 @@ $(document).ready(function() {
         "succes": [
             "Zombie",
             "Anachorète",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "108",
@@ -1892,9 +1624,7 @@ $(document).ready(function() {
         "succes": [
             "Statue",
             "Versatile",
-            "Duo",
-            "Score 98",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim",
 },
@@ -1910,11 +1640,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 75",
-            "Score 200"
+            "Duo"
                     ],
-        "idolesNon": "",
 },
 {
         "id": "110",
@@ -1928,9 +1655,7 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Zombie",
-            "Duo",
-            "Score 150",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1946,9 +1671,7 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Focus",
-            "Duo",
-            "Score 128",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Pého",
@@ -1967,9 +1690,7 @@ $(document).ready(function() {
         "succes": [
             "Pusillanime",
             "Dernier",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1985,9 +1706,7 @@ $(document).ready(function() {
         "succes": [
             "Pusillanime",
             "Collant",
-            "Duo",
-            "Score 105",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": [
             "Pého",
@@ -2008,11 +1727,8 @@ $(document).ready(function() {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo",
-            "Score 83",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "115",
@@ -2026,11 +1742,8 @@ $(document).ready(function() {
         "succes": [
             "Blitzkrieg",
             "Hardi",
-            "Duo",
-            "Score 83",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "116",
@@ -2044,11 +1757,8 @@ $(document).ready(function() {
         "succes": [
             "Mains Propres",
             "Hardi",
-            "Duo",
-            "Score 150",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "117",
@@ -2062,11 +1772,8 @@ $(document).ready(function() {
         "succes": [
             "Mains Propres",
             "Pusillanime",
-            "Duo",
-            "Score 150",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "118",
@@ -2080,9 +1787,7 @@ $(document).ready(function() {
         "succes": [
             "Nomade",
             "Pusillanime",
-            "Duo",
-            "Score 98",
-            "Score 200"
+            "Duo"
                     ],
         "idolesNon": "Djim"
 },
@@ -2098,11 +1803,8 @@ $(document).ready(function() {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo",
-            "Score 38",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
 {
         "id": "120",
@@ -2116,11 +1818,8 @@ $(document).ready(function() {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo",
-            "Score 113",
-            "Score 200"
-                    ],
-        "idolesNon": ""
+            "Duo"
+                    ]
 },
     ];
 
