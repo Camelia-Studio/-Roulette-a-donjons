@@ -14,7 +14,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -29,7 +30,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -44,7 +46,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Versatile",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -59,7 +62,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -74,7 +78,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Mains Propres",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -89,7 +94,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Versatile",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -104,7 +110,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Dernier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Djim",
 },
@@ -120,7 +127,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -135,7 +143,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Dernier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -150,7 +159,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -165,7 +175,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -180,7 +191,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Versatile",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -195,7 +207,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -210,7 +223,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Mains Propres",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -225,7 +239,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -240,7 +255,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -255,7 +271,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Duel",
             "Pusillanime",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -270,7 +287,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Duel",
             "Collant",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -285,7 +303,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Anachorète",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -300,7 +319,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Économe",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -315,7 +335,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -330,7 +351,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mains Propres",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -345,7 +367,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mains Propres",
             "Zombie",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -360,7 +383,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -375,7 +399,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -390,7 +415,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Nomade",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -405,11 +431,13 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Pého",
-            "Leukide"
+            "Leukide",
+            "Spécial"
                     ],
 },
 {
@@ -424,7 +452,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Versatile",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -439,7 +468,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Mains Propres",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -454,7 +484,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -469,7 +500,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Versatile",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -484,11 +516,13 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Mains Propres",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Djim",
-            "Nahuatl"
+            "Nahuatl",
+            "Spécial"
                     ],
 },
 {
@@ -503,7 +537,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Circulez",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -518,7 +553,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Temps qui court",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -533,7 +569,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -548,7 +585,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Blitzkrieg",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -566,7 +604,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Duel",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -581,7 +620,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Mains Propres",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -592,14 +632,16 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau": 120,
         "zone": [
             "Île de Frigost",
-            "Frigost 1"
+            "Frigost 1",
+            "Spécial"
                     ],
         "position": "-84,-49",
         "clef": "Clef de la serre du Royalmouth",
         "succes": [
             "Mains Propres",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Djim",
 },
@@ -615,7 +657,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -633,7 +676,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -648,7 +692,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -663,7 +708,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -678,7 +724,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Barbare",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -693,7 +740,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Blitzkrieg",
             "Duel",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -708,7 +756,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -723,7 +772,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Liberté",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -738,7 +788,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Intouchable",
             "Zombie",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Butor",
@@ -749,7 +800,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
             "Corrode",
             "Cafra",
             "Boble",
-            "Bihilète"
+            "Bihilète",
+            "Spécial"
                     ],
 },
 {
@@ -772,14 +824,16 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau": 140,
         "zone": [
             "Île de Frigost",
-            "Frigost 1"
+            "Frigost 1",
+            "Spécial"
                     ],
         "position": "-64,-55",
         "clef": "Clef Mansot",
         "succes": [
             "Dernier",
             "Collant",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -790,14 +844,16 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "niveau": 150,
         "zone": [
             "Île de Frigost",
-            "Frigost 1"
+            "Frigost 1",
+            "Spécial"
                     ],
         "position": "-60,-84",
         "clef": "Clef du Grolandais violent",
         "succes": [
             "Circulez",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -813,7 +869,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Dernier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -828,7 +885,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -844,7 +902,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Circulez",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -862,7 +921,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -878,7 +938,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -893,7 +954,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Zombie",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -911,7 +973,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -926,7 +989,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Zombie",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Djim",
 },
@@ -942,7 +1006,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Barbare",
             "Collant",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -960,7 +1025,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mystique",
             "Zombie",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Nyam",
 },
@@ -976,12 +1042,14 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Djim",
             "Nékinéko",
-            "Dynamo"
+            "Dynamo",
+            "Spécial"
                     ],
 },
 {
@@ -996,7 +1064,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1011,7 +1080,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Dernier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1026,7 +1096,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Circulez",
             "Anachorète",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1044,7 +1115,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Pénitent",
 },
@@ -1063,7 +1135,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1082,7 +1155,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Versatile",
             "Blitzkrieg",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1100,7 +1174,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Collant",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1115,7 +1190,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Collant",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1130,13 +1206,15 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Liberté",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Hulhu",
             "Nékinéko",
             "Dynamo",
-            "Domo"
+            "Domo",
+            "Spécial"
                     ],
 },
 {
@@ -1154,7 +1232,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Collant",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Leukide",
 },
@@ -1173,7 +1252,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Anachorète",
             "Barbare",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1192,7 +1272,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Nomade",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1210,7 +1291,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Dernier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Hoskar",
 },
@@ -1229,7 +1311,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Versatile",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1244,12 +1327,14 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Mystique",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Ougah",
             "Muta",
-            "Proxima"
+            "Proxima",
+            "Spécial"
                     ],
 },
 {
@@ -1264,7 +1349,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1280,7 +1366,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Collant",
-            "Trio"
+            "Trio",
+            "Spécial"
                     ],
 },
 {
@@ -1298,14 +1385,16 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Barbare",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Kyoub",
             "Ultram",
             "Djim",
             "Nahuatl",
-            "Aroumb"
+            "Aroumb",
+            "Spécial"
                     ],
 },
 {
@@ -1320,7 +1409,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Hardi",
-            "Trio"
+            "Trio",
+            "Spécial"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1336,7 +1426,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Liberté",
             "Pusillanime",
-            "Trio"
+            "Trio",
+            "Spécial"
                     ],
         "idolesNon": "Cafra",
 },
@@ -1352,7 +1443,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Blitzkrieg",
             "Pusillanime",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1367,7 +1459,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1382,7 +1475,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1397,7 +1491,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1413,7 +1508,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1431,7 +1527,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Liberté",
             "Focus",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1446,7 +1543,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Versatile",
             "Focus",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1461,7 +1559,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mystique",
             "Zombie",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1479,7 +1578,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Liberté",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1518,7 +1618,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Circulez",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1533,7 +1634,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1548,7 +1650,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1563,7 +1666,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Focus",
             "Versatile",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1578,7 +1682,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Hardi",
             "Mains Propres",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1593,11 +1698,13 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Collant",
             "Mains Propres",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Pénitent",
-            "Critus"
+            "Critus",
+            "Spécial"
                     ],
 },
 {
@@ -1612,7 +1719,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Zombie",
             "Anachorète",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1627,7 +1735,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Statue",
             "Versatile",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Djim",
 },
@@ -1643,7 +1752,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
 },
 {
@@ -1658,7 +1768,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Zombie",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1674,7 +1785,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Focus",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Pého",
@@ -1693,7 +1805,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Dernier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Nahuatl",
 },
@@ -1709,7 +1822,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Pusillanime",
             "Collant",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": [
             "Pého",
@@ -1730,7 +1844,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Premier",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ]
 },
 {
@@ -1745,7 +1860,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Blitzkrieg",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ]
 },
 {
@@ -1760,7 +1876,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mains Propres",
             "Hardi",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ]
 },
 {
@@ -1775,7 +1892,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Mains Propres",
             "Pusillanime",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ]
 },
 {
@@ -1790,7 +1908,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Pusillanime",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ],
         "idolesNon": "Djim"
 },
@@ -1806,7 +1925,8 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Nomade",
             "Premier",
-            "Duo"
+            "Duo",
+            "Spécial"
                     ]
 },
 {
@@ -1821,7 +1941,72 @@ notebooks.controller('NotebookListCtrl', function($scope) {
         "succes": [
             "Dernier",
             "Statue",
-            "Duo"
+            "Duo",
+            "Spécial"
+                    ]
+},
+{
+        "id": "121",
+        "donjon": "Bastion des Marteaux-Aigris",
+        "boss": "Barbéryl Clochecuivre",
+        "imageSource": "img/boss/121.png",
+        "niveau": 190,
+        "zone": "Galeries d'Ereboria",
+        "position": "32,-64",
+        "clef": "Clef du Bastion des Marteaux-Aigris",
+        "succes": [
+            "Dernier",
+            "Versatile",
+            "Duo",
+            "Spécial"
+                    ]
+},
+{
+        "id": "122",
+        "donjon": "Tombe du Shogun Tofugawa",
+        "boss": "Shogun Tofugawa",
+        "imageSource": "img/boss/122.png",
+        "niveau": 160,
+        "zone": "Cimetière de Grobe",
+        "position": "36,-44",
+        "clef": "Clef de la Tombe du Shogun Tofugawa",
+        "succes": [
+            "Premier",
+            "Hardi",
+            "Duo",
+            "Spécial"
+                    ]
+},
+{
+        "id": "123",
+        "donjon": "Chambre des maléfices",
+        "boss": "Belladone",
+        "imageSource": "img/boss/123.png",
+        "niveau": 190,
+        "zone": "Ephedrya",
+        "position": "29,-88",
+        "clef": "Clef de la Chambre des maléfices",
+        "succes": [
+            "Collant",
+            "Mains Propres",
+            "Duo",
+            "Spécial"
+                    ]
+},
+{
+        "id": "124",
+        "donjon": "Refuge sylvestre",
+        "boss": "Rakoopeur",
+        "imageSource": "img/boss/124.png",
+        "niveau": 50,
+        "zone": "Futaie enneigée",
+        "position": "40,-84",
+        "clef": "Clef du Refuge sylvestre",
+        "succes": [
+            "Dernier",
+            "Prudent",
+            "Duo",
+            "Spécial"
                     ]
 },
   ];
