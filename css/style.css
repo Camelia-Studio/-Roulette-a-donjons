@@ -1,7 +1,11 @@
 body{
 	font-family: 'Roboto', sans-serif;
-
 }
+
+.ui-overlay-a, .ui-page-theme-a, .ui-page-theme-a .ui-panel-wrapper,.ui-page, .ui-content {
+	background: #c7bcad !important;
+}
+
 
 a {
 	color: #045;
@@ -35,8 +39,8 @@ div#slider {
 }
 
 @keyframes slidy {
-  0% { left: 0%; }
-  20% { left: 0%; }
+  0% { left: 0; }
+  20% { left: 0; }
   25% { left: -100%; }
   45% { left: -100%; }
   50% { left: -200%; }

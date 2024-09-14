@@ -12,46 +12,43 @@
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/bootstrap.min.js"></script>
-
     <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
     <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
     <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
 </head>
 
 <body>
-<div class="container">
-    <br/>
-    <h1>Vous ne savez pas quel donjon faire en guilde ?</h1>
-    <h2>Laissez Écaflip vous guider dans votre choix.</h2>
-    <h4>Commencez par choisir une tranche de niveau qui vous convient* :</h4>
-    <p><i>* Merci de choisir une fourchette de 10 niveaux minimum</i></p>
-    <div class="row">
-        <form method="post">
-            <div data-role="rangeslider">
-                <input type="range" name="min" id="min" value="1" min="1" max="189">
-                <input type="range" name="max" id="max" value="200" min="11" max="200">
-            </div>
+    <div class="container">
+        <br/>
+        <h1>Vous ne savez pas quel donjon faire en guilde ?</h1>
+        <h2>Laissez Écaflip vous guider dans votre choix.</h2>
+        <h4>Commencez par choisir une tranche de niveau qui vous convient* :</h4>
+        <p><i>* Merci de choisir une fourchette de 10 niveaux minimum</i></p>
+        <div class="row">
+            <form method="post">
+                <div data-role="rangeslider">
+                    <input type="range" name="min" id="min" value="1" min="1" max="189">
+                    <input type="range" name="max" id="max" value="200" min="11" max="200">
+                </div>
 
-            <div class="d-inline-block">
-                <button type="submit" id="quoteButton" class="btn btn-light">M'en remettre à Écaflip.</button>
-            </div>
-        </form>
-    </div>
-    <div>
-        <div id="quoteContainer">
-            <p></p>
-            <p id="quoteGenius"></p>
+                <div class="d-inline-block">
+                    <button type="submit" id="quoteButton" class="btn btn-light">M'en remettre à Écaflip.</button>
+                </div>
+            </form>
         </div>
-        <!--fin de quoteContainer-->
-    </div>
-    <div>
-        <div id="buttonContainer">
-
+        <div>
+            <div id="quoteContainer">
+                <p></p>
+                <p id="quoteGenius"></p>
+            </div>
         </div>
-        <!--fin de buttonContainer-->
-    </div>
+        <div>
+            <div id="buttonContainer">
 
-</div>
+            </div>
+        </div>
+
+    </div>
 <script src="js/liste.js"></script>
 </body>
 </html>
