@@ -1,7 +1,11 @@
 body{
 	font-family: 'Roboto', sans-serif;
-
 }
+
+.ui-overlay-a, .ui-page-theme-a, .ui-page-theme-a .ui-panel-wrapper,.ui-page, .ui-content {
+	background: #c7bcad !important;
+}
+
 
 a {
 	color: #045;
@@ -35,8 +39,8 @@ div#slider {
 }
 
 @keyframes slidy {
-  0% { left: 0%; }
-  20% { left: 0%; }
+  0% { left: 0; }
+  20% { left: 0; }
   25% { left: -100%; }
   45% { left: -100%; }
   50% { left: -200%; }
@@ -79,29 +83,6 @@ div#slider figure {
 	width: 100%;
 	text-align: center;
 }
-#quoteButton{
-
-	margin-top: 10px;
-	border:2px solid #46b8da;
-	color:#045;
-	font-family: inherit;
-	font-weight: bold;
-	padding:5px;
-	text-decoration: none;
-	text-align: center;
-}
-
-#quoteButton:hover{
-	cursor:pointer;
-	background:#09c;
-	color: #fff;
-}
-#quoteButton:active{
-	cursor: pointer;
-}
-#quoteButton{
-	display: inline-block;
-}
 #quoteGenius{
 	font-size: x-large;
 	font-weight: 500;
@@ -116,7 +97,7 @@ div#slider figure {
 
 /*MEDIA QUERIES*/
 @media screen and(max-width:760px){
-	#quoteButton,#addNew{
+	#addNew{
 		display: block;
 	}
 }
