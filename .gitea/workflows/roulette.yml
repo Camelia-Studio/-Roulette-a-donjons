@@ -1,5 +1,8 @@
 name: roulette
-on: [push]
+on:
+  push:
+    branches:
+      - master
 
 jobs:
   deploy:
