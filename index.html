@@ -1,76 +1,319 @@
 <!DOCTYPE html>
-<html lang="fr" >
+<html lang="fr">
 
 <head>
-  <meta charset="UTF-8">
-  <title>Roulette à donjons</title>
-  <meta property="og:title" content="Roulette à donjons">
-  <meta property="og:image" content="https://cila.camelia-studio.org/roulette-donjons/logo_%C3%A9caflip.png">
-  <meta property="og:description" content="Outil permettant de tirer au sort l'un des donjons du jeu Dofus dans la fourchette de niveaux sélectionnée.">
-  <link rel="icon" href="favicon.ico" />
-  <link rel="stylesheet" href="css/bootstrap.min.css" >
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/bootstrap.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roulette à donjons - Accueil</title>
+    
+    <!-- Meta tags pour SEO et réseaux sociaux -->
+    <meta name="description" content="Outil pour tirer au sort un donjon du jeu Dofus dans la fourchette de niveaux sélectionnée. Créé par Camélia Studio pour la guilde La Compagnie de Sufokia.">
+    <meta name="keywords" content="dofus, donjon, roulette, écaflip, hasard, guilde, mmorpg">
+    <meta name="author" content="Camélia Studio - CILA">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cila.camelia-studio.org/roulette-donjons/">
+    <meta property="og:title" content="Roulette à donjons - Laissez Écaflip vous guider !">
+    <meta property="og:description" content="Outil permettant de tirer au sort l'un des donjons du jeu Dofus dans la fourchette de niveaux sélectionnée.">
+    <meta property="og:image" content="img/ui/logo_ecaflip.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://cila.camelia-studio.org/roulette-donjons/">
+    <meta property="twitter:title" content="Roulette à donjons - Laissez Écaflip vous guider !">
+    <meta property="twitter:description" content="Outil permettant de tirer au sort l'un des donjons du jeu Dofus dans la fourchette de niveaux sélectionnée.">
+    <meta property="twitter:image" content="img/ui/logo_ecaflip.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    
+    <!-- Styles -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Roulette à donjons</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" href="index.html">Accueil</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="infos.html">Informations</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank">Contribuer &#8599;</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="soutenir.html">Soutenir</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="livre.html">Infos base</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="faq.html">FAQ</a>
-        </li>
-      </ul>
-    </div>
-  </div>
-</nav>
-<main role="main">
-      <section class="jumbotron text-center">
-        <div class="container">
-          <h1 class="jumbotron-heading">Roulette à donjons</h1>
-          <p><img  width="300px" alt="des" src="logo_écaflip.png"></p>
-          <h2 class="lead text-muted">Ce site vous permet de consulter Écaflip, afin de savoir quel donjon aller faire avec votre guilde !</h2>
-
-      			<p>
-      				<a href="roulette.html" target="_blank"><button id="quoteButton" class="btn btn-light">Tourner la roulette</button></a>
-      		 </p>
-      		<p>Cet outil a été réalisé pour <a href="https://www.dofus.com/fr/forum/1599-guildes/2246631-guilde-compagnie-sufokia-10-ans" target="_blank">La Compagnie de Sufokia</a> (guilde sur le serveur Orukam). Vous pouvez retrouver plus de renseignements sur <a href="./infos.html">la page infos</a>.</p>
-          <p>Sauf mention contraire, toutes les illustrations présentes sur ce site sont la propriété d'<img src="img/logo_ankama.png" alt="Logo Ankama"> <b>Ankama Games ©</b>, tous droits réservés.</p>
-          <p>Cet outil est distribué sous licence <img src="img/cc.png" alt="Creative Common"> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.fr" target="_blank">Creative Commons 4.0</a></p>
+<body data-page="index">
+    <!-- Menu de navigation -->
+    <div id="menu-container"></div>
+    
+    <!-- Section héro -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <h1 class="hero-title fade-in">Roulette à donjons</h1>
+            <p class="hero-subtitle fade-in">Laissez Écaflip vous guider dans le choix de votre prochaine aventure !</p>
+            
+            <div class="fade-in">
+                <img src="logo_écaflip.png" alt="Dé d'Écaflip" class="hero-logo" 
+                     onerror="this.src='img/ui/logo_ecaflip.png'; this.onerror=null;">
+            </div>
+            
+            <div class="fade-in">
+                <a href="roulette.html" class="cta-button">
+                    <i class="fas fa-dice"></i> Lancer la roulette
+                </a>
+            </div>
         </div>
-      </section>
-
-<div id="slider">
-  <figure>
-    <img src="img/carrousel/Gg-Ez.png" alt>
-    <img src="img/carrousel/Hidsad.png" alt>
-    <img src="img/carrousel/Nerf-This-X.png" alt>
-    <img src="img/carrousel/Jmeposesurladalle.png" alt>
-    <img src="img/carrousel/Okita-Souji.png" alt>
-  </figure>
-</div>
-
-    </main>
-
+    </section>
+    
+    <!-- Contenu principal -->
+    <div class="main-container">
+        <div class="container">
+            <!-- Présentation -->
+            <div class="content-card slide-up">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h2 class="text-primary mb-3">
+                            <i class="fas fa-question-circle"></i> 
+                            Ne savez-vous jamais quel donjon faire ?
+                        </h2>
+                        <p class="lead mb-4">
+                            Voici la situation : vous êtes en guilde, tout le monde a envie de faire un donjon, 
+                            mais personne n'arrive à se décider sur lequel choisir. 
+                            Les débats s'éternisent, les idées fusent dans tous les sens...
+                        </p>
+                        <p class="mb-4">
+                            <strong>Mais n'ayez crainte !</strong> Grâce à nos contacts privilégiés au sein de l'Inglorium, 
+                            nous avons obtenu la bénédiction d'<strong>Écaflip</strong> pour vous proposer cet outil exceptionnel.
+                        </p>
+                        <p class="mb-0">
+                            Fini les débats sans fin ! Désormais, l'avis impartial du dieu de la chance 
+                            sera là pour vous départager et choisir votre prochaine aventure.
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-center">
+                        <i class="fas fa-dice-six text-primary" style="font-size: 6rem; opacity: 0.3;"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Fonctionnalités -->
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="content-card text-center h-100 slide-up">
+                        <div class="mb-3">
+                            <i class="fas fa-dice text-primary" style="font-size: 3rem;"></i>
+                        </div>
+                        <h4 class="text-primary">Tirage aléatoire</h4>
+                        <p class="mb-3">
+                            Sélectionnez votre fourchette de niveaux et laissez Écaflip 
+                            choisir le donjon parfait pour votre équipe.
+                        </p>
+                        <a href="roulette.html" class="btn btn-primary">
+                            <i class="fas fa-play"></i> Essayer maintenant
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="content-card text-center h-100 slide-up">
+                        <div class="mb-3">
+                            <i class="fas fa-book text-primary" style="font-size: 3rem;"></i>
+                        </div>
+                        <h4 class="text-primary">Base complète</h4>
+                        <p class="mb-3">
+                            Consultez la liste complète des 120+ donjons avec tous les détails : 
+                            boss, position, clefs, succès...
+                        </p>
+                        <a href="livre.html" class="btn btn-primary">
+                            <i class="fas fa-search"></i> Explorer
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="content-card text-center h-100 slide-up">
+                        <div class="mb-3">
+                            <i class="fas fa-mobile-alt text-primary" style="font-size: 3rem;"></i>
+                        </div>
+                        <h4 class="text-primary">100% Responsive</h4>
+                        <p class="mb-3">
+                            Utilisez l'outil sur votre ordinateur, tablette ou smartphone. 
+                            Interface optimisée pour tous les écrans.
+                        </p>
+                        <a href="#" class="btn btn-outline-primary" onclick="alert('Vous y êtes déjà ! 😊')">
+                            <i class="fas fa-check"></i> Parfait !
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Carrousel des captures d'écran des joueurs -->
+            <div class="content-card">
+                <h3 class="text-center text-primary mb-4">
+                    <i class="fas fa-users"></i> La communauté utilise la roulette
+                </h3>
+                <div class="carousel-container">
+                    <div class="carousel-figure">
+                        <img src="img/ui/carrousel/gg-ez.png" alt="Capture d'écran - Gg-Ez">
+                        <img src="img/ui/carrousel/hidsad.png" alt="Capture d'écran - Hidsad">
+                        <img src="img/ui/carrousel/nerf-this-x.png" alt="Capture d'écran - Nerf-This-X">
+                        <img src="img/ui/carrousel/jmeposesurladalle.png" alt="Capture d'écran - Jmeposesurladalle">
+                        <img src="img/ui/carrousel/okita-souji.png" alt="Capture d'écran - Okita-Souji">
+                    </div>
+                </div>
+                <p class="text-center text-muted mt-3">
+                    <small>Captures d'écran partagées par la communauté</small>
+                </p>
+            </div>
+            
+            <!-- Informations sur le projet -->
+            <div class="content-card">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <h3 class="text-primary mb-3">
+                            <i class="fas fa-info-circle"></i> À propos du projet
+                        </h3>
+                        <p>
+                            Cet outil a été créé originellement pour 
+                            <a href="https://camelia-studio.org/sufokia/" 
+                               target="_blank" rel="noopener">La Compagnie de Sufokia</a>, 
+                            guilde du serveur <strong>Orukam</strong>.
+                        </p>
+                        <p>
+                            Le projet est développé bénévolement par la branche <strong>CILA</strong> 
+                            de l'association <strong>Camélia Studio</strong>. Nous croyons aux valeurs 
+                            du libre et de l'ouverture, c'est pourquoi cet outil est entièrement gratuit 
+                            et son code source est disponible publiquement.
+                        </p>
+                        <p class="mb-0">
+                            <strong>Version actuelle :</strong> 3.0.0 - Mise à jour avec la version 2.68 du jeu
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-center">
+                        <div class="mt-3">
+                            <a href="https://camelia-studio.org" target="_blank" rel="noopener" class="d-block mb-2">
+                                <img src="img/ui/logo_camelia.png" alt="Camélia Studio" class="img-fluid" style="max-height: 60px;">
+                            </a>
+                            <a href="http://cila.camelia-studio.org" target="_blank" rel="noopener" class="d-block mb-2">
+                                <img src="img/ui/logo_cila.png" alt="CILA" class="img-fluid" style="max-height: 60px;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Actions rapides -->
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <div class="content-card text-center">
+                        <h4 class="text-primary">
+                            <i class="fas fa-heart"></i> Soutenir le projet
+                        </h4>
+                        <p class="mb-3">
+                            Si vous appréciez cet outil, vous pouvez soutenir Camélia Studio 
+                            pour l'encourager à développer d'autres projets.
+                        </p>
+                        <a href="soutenir.html" class="btn btn-outline-primary">
+                            <i class="fas fa-donate"></i> En savoir plus
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 mb-3">
+                    <div class="content-card text-center">
+                        <h4 class="text-primary">
+                            <i class="fas fa-question-circle"></i> Besoin d'aide ?
+                        </h4>
+                        <p class="mb-3">
+                            Des questions sur l'utilisation ? Un problème technique ? 
+                            Consultez notre FAQ ou rejoignez-nous sur Discord.
+                        </p>
+                        <a href="faq.html" class="btn btn-outline-primary me-2">
+                            <i class="fas fa-book"></i> FAQ
+                        </a>
+                        <a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener" class="btn btn-outline-primary">
+                            <i class="fab fa-discord"></i> Discord
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-2">
+                        <strong>Roulette à donjons v3.0.0</strong><br>
+                        <small>
+                            Sauf mention contraire, toutes les illustrations présentes sur ce site 
+                            sont la propriété d'<strong>Ankama Games ©</strong>, tous droits réservés.
+                        </small>
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-2">
+                        <small>
+                            Cet outil est distribué sous licence 
+                            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.fr" 
+                               target="_blank" rel="noopener" class="text-light">
+                                <img src="img/ui/cc.png" alt="Creative Commons" width="16" height="16" class="me-1">
+                                Creative Commons 4.0
+                            </a>
+                        </small>
+                    </p>
+                    <div>
+                        <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" 
+                           target="_blank" rel="noopener" class="text-light me-3">
+                            <i class="fab fa-git-alt"></i> Code source
+                        </a>
+                        <a href="https://discord.gg/nBuZ9vJ" 
+                           target="_blank" rel="noopener" class="text-light">
+                            <i class="fab fa-discord"></i> Discord
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/menu-loader.js"></script>
+    
+    <!-- Animation au scroll -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animation des éléments au scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationDelay = '0.1s';
+                        entry.target.classList.add('slide-up');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            
+            // Observer tous les éléments avec la classe slide-up qui ne l'ont pas encore
+            document.querySelectorAll('.slide-up:not(.fade-in)').forEach(el => {
+                observer.observe(el);
+            });
+            
+            // Animation immédiate pour les éléments fade-in
+            setTimeout(() => {
+                document.querySelectorAll('.fade-in').forEach((el, index) => {
+                    setTimeout(() => {
+                        el.style.opacity = '1';
+                        el.style.transform = 'translateY(0)';
+                    }, index * 200);
+                });
+            }, 100);
+        });
+    </script>
 </body>
+
 </html>
