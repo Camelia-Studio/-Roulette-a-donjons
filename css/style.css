@@ -1,5 +1,5 @@
 /**
- * Roulette à donjons v3 - Styles unifiés
+ * Roulette à donjons v3 - Styles unifiés avec grille de cartes améliorée
  * @author : Camélia Studio
  */
 
@@ -17,6 +17,8 @@
     --shadow-hover: 0 4px 20px rgba(0, 0, 0, 0.15);
     --border-radius: 8px;
     --transition: all 0.3s ease;
+    --gradient-primary: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    --gradient-card: linear-gradient(145deg, #ffffff, #f8f9fa);
 }
 
 /* ===== RESET ET BASE ===== */
@@ -92,7 +94,7 @@ body {
 
 /* ===== PAGE D'ACCUEIL ===== */
 .hero-section {
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    background: var(--gradient-primary);
     color: white;
     padding: 4rem 0;
     margin-bottom: 2rem;
@@ -259,7 +261,7 @@ body {
 }
 
 .roulette-button {
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    background: var(--gradient-primary);
     color: white;
     border: none;
     padding: 1rem 2rem;
@@ -321,9 +323,9 @@ body {
     margin: 0.5rem;
 }
 
-/* ===== PAGE LIVRE ===== */
+/* ===== PAGE LIVRE - NOUVELLE GRILLE DE CARTES ===== */
 .livre-container {
-    max-width: 1200px;
+    max-width: 1400px;
     margin: 0 auto;
     padding: 2rem;
 }
@@ -387,6 +389,7 @@ body {
     outline: none;
 }
 
+/* CONTENEUR PRINCIPAL DES DONJONS */
 .donjons-list {
     background: var(--card-background);
     border-radius: var(--border-radius);
@@ -394,82 +397,123 @@ body {
     overflow: hidden;
 }
 
+/* GRILLE DE CARTES - TRANSFORMATION MAJEURE */
 .donjons-grid {
     display: grid;
-    gap: 1rem;
-    padding: 1rem;
-    max-height: 600px;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+    max-height: 70vh;
     overflow-y: auto;
+    list-style: none;
+    margin: 0;
 }
 
-.donjon-card {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    padding: 1rem;
-    background: #f8f9fa;
-    border-radius: var(--border-radius);
+/* CARTES INDIVIDUELLES - NOUVEAU DESIGN */
+.donjons-grid li {
+    background: var(--gradient-card);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
     transition: var(--transition);
     cursor: pointer;
-    border-left: 4px solid var(--primary-color);
-}
-
-.donjon-card:hover {
-    background: #e9ecef;
-    transform: translateY(-2px);
-    box-shadow: var(--shadow);
-}
-
-.donjon-image {
-    flex-shrink: 0;
-    width: 80px;
-    height: 80px;
+    border: 1px solid var(--border-color);
     overflow: hidden;
-    border-radius: var(--border-radius);
-    background: #e9ecef;
+    position: relative;
+    min-height: 280px;
     display: flex;
-    align-items: center;
-    justify-content: center;
+    flex-direction: column;
 }
 
-.donjon-image img {
+.donjons-grid li:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--primary-color);
+}
+
+/* EN-TÊTE DE CARTE AVEC IMAGE ET NIVEAU */
+.donjons-grid li .left {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    background: var(--card-background);
+    border: 2px solid white;
+}
+
+.donjons-grid li .left img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: var(--transition);
 }
 
-.donjon-card:hover .donjon-image img {
+.donjons-grid li:hover .left img {
     transform: scale(1.1);
 }
 
-.donjon-content {
-    flex: 1;
-    line-height: 1.5;
-}
-
-.donjon-name {
-    font-weight: 700;
-    color: var(--primary-color);
-    font-size: 1.1rem;
-    margin-bottom: 0.5rem;
-}
-
-.donjon-details {
-    color: var(--text-muted);
-    font-size: 0.9rem;
-}
-
-.donjon-level {
-    flex-shrink: 0;
-    background: var(--primary-color);
+/* BADGE DE NIVEAU - REPOSITIONNÉ */
+.donjons-grid li .niveau-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: var(--gradient-primary);
     color: white;
-    padding: 0.5rem 1rem;
+    padding: 8px 16px;
     border-radius: 20px;
     font-weight: 700;
     font-size: 1.1rem;
+    box-shadow: 0 3px 10px rgba(51, 136, 204, 0.3);
+    min-width: 50px;
+    text-align: center;
 }
 
+/* CONTENU PRINCIPAL DE LA CARTE */
+.donjons-grid li .donjon-content {
+    padding: 100px 16px 16px 16px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+/* TITRE DU DONJON */
+.donjons-grid li .donjon-content strong:first-of-type {
+    display: block;
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* INFORMATIONS DE LA CARTE */
+.donjons-grid li .donjon-content br {
+    margin-bottom: 6px;
+}
+
+/* STYLE POUR LES LABELS */
+.donjons-grid li .donjon-content {
+    color: var(--text-muted);
+}
+
+.donjons-grid li .donjon-content strong {
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+/* EFFET DE SURVOL SPÉCIAL POUR LE CONTENU */
+.donjons-grid li:hover .donjon-content {
+    color: var(--text-color);
+}
+
+/* FOOTER DE LA LISTE */
 .livre-footer {
     background: var(--primary-color);
     color: white;
@@ -512,7 +556,7 @@ body {
 }
 
 .modal-header-custom {
-    background: var(--primary-color);
+    background: var(--gradient-primary);
     color: white;
     padding: 1.5rem;
     border-radius: var(--border-radius) var(--border-radius) 0 0;
@@ -775,10 +819,22 @@ body {
     to { transform: rotate(360deg); }
 }
 
-/* ===== RESPONSIVE DESIGN ===== */
+/* ===== RESPONSIVE DESIGN - GRILLE ADAPTATIVE ===== */
+@media (max-width: 1400px) {
+    .donjons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+}
+
 @media (max-width: 1200px) {
     .livre-container {
         padding: 1rem;
+    }
+    
+    .donjons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.2rem;
+        padding: 1.5rem;
     }
 }
 
@@ -794,6 +850,11 @@ body {
     .modal-detail-row {
         grid-template-columns: 1fr;
         gap: 0.5rem;
+    }
+    
+    .donjons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 1rem;
     }
 }
 
@@ -830,18 +891,35 @@ body {
         width: 100%;
     }
     
+    /* GRILLE RESPONSIVE MOBILE */
     .donjons-grid {
-        max-height: 500px;
+        grid-template-columns: 1fr;
+        max-height: 60vh;
+        padding: 1rem;
+        gap: 1rem;
     }
     
-    .donjon-card {
-        flex-direction: column;
-        text-align: center;
+    .donjons-grid li {
+        min-height: 240px;
     }
     
-    .donjon-image {
+    .donjons-grid li .left {
         width: 60px;
         height: 60px;
+        top: 10px;
+        left: 10px;
+    }
+    
+    .donjons-grid li .niveau-badge {
+        top: 10px;
+        right: 10px;
+        padding: 6px 12px;
+        font-size: 1rem;
+    }
+    
+    .donjons-grid li .donjon-content {
+        padding: 80px 12px 12px 12px;
+        font-size: 0.85rem;
     }
     
     .modal-content-custom {
@@ -890,6 +968,12 @@ body {
     .livre-title {
         font-size: 1.8rem;
     }
+    
+    /* ULTRA COMPACT POUR TRÈS PETITS ÉCRANS */
+    .donjons-grid li .donjon-content strong:first-of-type {
+        font-size: 1.1rem;
+        margin-bottom: 8px;
+    }
 }
 
 /* ===== ACCESSIBILITÉ ===== */
@@ -915,6 +999,25 @@ body {
     border: 0;
 }
 
+/* ===== SCROLLBAR PERSONNALISÉE POUR LA GRILLE ===== */
+.donjons-grid::-webkit-scrollbar {
+    width: 8px;
+}
+
+.donjons-grid::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.donjons-grid::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+}
+
+.donjons-grid::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-dark);
+}
+
 /* ===== PRINT STYLES ===== */
 @media print {
     .navbar,
@@ -931,5 +1034,11 @@ body {
     .hero-section {
         background: white !important;
         color: black !important;
+    }
+    
+    .donjons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        max-height: none;
+        overflow: visible;
     }
 }
