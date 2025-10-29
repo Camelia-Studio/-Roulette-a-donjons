@@ -362,7 +362,7 @@ const DONJONS_DATA = {
         },
         {
             id: "22",
-            donjon: "Donjon des Craqueleurs",
+            donjon: "Pitons Rocheux des Craqueleurs",
             boss: "Craqueleur Légendaire",
             imageSource: "img/boss/22.png",
             niveau: 70,
@@ -682,13 +682,13 @@ const DONJONS_DATA = {
         },
         {
             id: "46",
-            donjon: "Donjon des Dragoeufs",
+            donjon: "Antre de Crocabulia",
             boss: "Crocabulia",
             imageSource: "img/boss/46.png",
             niveau: 120,
             zone: "Amakna",
             position: "-3,24",
-            clef: "Clef du Donjon des Dragoeufs",
+            clef: "Clef de l'Antre de Crocabulia",
             succes: [
                 "Collant",
                 "Blitzkrieg",
@@ -842,13 +842,13 @@ const DONJONS_DATA = {
         },
         {
             id: "59",
-            donjon: "Donjon des Rats du Château d'Amakna",
+            donjon: "Repaire de Sphincter Cell",
             boss: "Sphincter Cell",
             imageSource: "img/boss/59.png",
             niveau: 150,
             zone: "Amakna",
             position: "5,-8",
-            clef: "Clef du Donjon des Rats du Château d'Amakna",
+            clef: "Clef du Donjon du Repaire de Sphincter Cell",
             succes: [
                 "Hardi",
                 "Dernier",
@@ -938,7 +938,7 @@ const DONJONS_DATA = {
         },
         {
             id: "65",
-            donjon: "Cavernes Givrefoux",
+            donjon: "Tanière Givrefoux",
             boss: "Tengu Givrefoux",
             imageSource: "img/boss/65.png",
             niveau: 170,
@@ -954,7 +954,7 @@ const DONJONS_DATA = {
         },
         {
             id: "66",
-            donjon: "Boyeau du Père Ver",
+            donjon: "Boyau du Père Ver",
             boss: "Père Ver",
             imageSource: "img/boss/66.png",
             niveau: 170,
@@ -970,13 +970,13 @@ const DONJONS_DATA = {
         },
         {
             id: "67",
-            donjon: "Horlogium de XLII",
+            donjon: "Horologium de XLII",
             boss: "XLII",
             imageSource: "img/boss/67.png",
             niveau: 170,
             zone: "Xélorium",
             position: "7,-2",
-            clef: "Clef de l'Horlogium de XLII",
+            clef: "Clef de l'Horologium de XLII",
             succes: [
                 "Barbare",
                 "Collant",
@@ -1114,7 +1114,7 @@ const DONJONS_DATA = {
         },
         {
             id: "76",
-            donjon: "Antichambre du Glourséleste",
+            donjon: "Antichambre des Gloursons",
             boss: "Glourséleste",
             imageSource: "img/boss/76.png",
             niveau: 190,
@@ -1146,13 +1146,13 @@ const DONJONS_DATA = {
         },
         {
             id: "78",
-            donjon: "Camp du Conte Razof",
-            boss: "Conte Razof",
+            donjon: "Camp du Comte Razof",
+            boss: "Comte Razof",
             imageSource: "img/boss/78.png",
             niveau: 190,
             zone: "Île de Nimotopia",
             position: "-68,30",
-            clef: "Clef du Camp du Conte Razof",
+            clef: "Clef du Camp du Comte Razof",
             succes: [
                 "Liberté",
                 "Premier",
@@ -1862,6 +1862,112 @@ const DONJONS_DATA = {
                 "Prudent",
                 "Duo",
                 "Spécial"
+            ]
+        },
+        {
+            id: "125",
+            donjon: "Galerie du Phossile",
+            boss: "Phossile",
+            imageSource: "img/boss/125.png",
+            niveau: 150,
+            zone: "Énutrosor",
+            position: "-2,-3",
+            clef: "Clef de la Galerie du Phossile",
+            succes: [
+                "Hardi",
+                "Liberté",
+                "Duo",
+                "Spécial"
+            ]
+        },
+        {
+            id: "126",
+            donjon: "Rituel de Kabahal",
+            boss: "Kabahal",
+            imageSource: "img/boss/126.png",
+            niveau: 200,
+            zone: "Pandamonium",
+            position: "43,-57",
+            clef: "Clef du Rituel de Kabahal",
+            succes: [
+                "Hardi",
+                "Mains Propres",
+                "Duo",
+                "Spécial"
+            ]
+        },
+        {
+            id: "127",
+            donjon: "Caverne de Cire Momore",
+            boss: "Cire Momore",
+            imageSource: "img/boss/127.png",
+            niveau: 200,
+            zone: "Ereboria",
+            position: "36,-70",
+            clef: "Fleur de Cendrepierre",
+            succes: [
+                "Aucun"
+            ]
+        },
+        {
+            id: "128",
+            donjon: "Breuil du Vénérable",
+            boss: "Vénérable Endormi",
+            imageSource: "img/boss/128.png",
+            niveau: 200,
+            zone: "Osavora",
+            position: "6,9",
+            clef: "Clef du Breuil du Vénérable",
+            succes: [
+                "Hardi",
+                "Premier",
+                "Trio",
+                "Spécial"
+            ]
+        },
+        {
+            id: "129",
+            donjon: "Poste de contrôle du Supervizœuf",
+            boss: "Supervizœuf",
+            imageSource: "img/boss/129.png",
+            niveau: 170,
+            zone: "Osavora",
+            position: "24,23",
+            clef: "Clef du Poste de contrôle du Supervizœuf",
+            succes: [
+                "Conquérant",
+                "Collant",
+                "Duo",
+                "Spécial"
+            ]
+        },
+        {
+            id: "130",
+            donjon: "Autel de la Déchireuse",
+            boss: "Déchireuse",
+            imageSource: "img/boss/130.png",
+            niveau: 200,
+            zone: "Osavora",
+            position: "12,2",
+            clef: "Clef de l'Autel de la Déchireuse",
+            succes: [
+                "Nomade",
+                "En ligne de mire",
+                "Duo",
+                "Spécial"
+            ]
+        },
+        {
+            id: "131",
+            donjon: "Temple de Gargandyas",
+            boss: "Gargandyas",
+            imageSource: "img/boss/131.png",
+            niveau: 200,
+            zone: "Osavora",
+            position: "17,8",
+            clef: "Aucune, il faut faire une offrande d'une ressource qui varie en fonction de la saison en cours.",
+            succes: [
+                "Aucun"
             ]
         }
     ],
