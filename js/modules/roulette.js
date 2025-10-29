@@ -212,13 +212,16 @@ const Roulette = {
         const cleanDonjonName = Common.format.cleanText(donjon.donjon);
         const cleanBossName = Common.format.cleanText(donjon.boss);
 
-        // Texte principal
+        // Texte principal avec image du boss
         if (isEasterEgg) {
             this.elements.resultText.innerHTML = `
                 <strong>${cleanDonjonName}</strong>
             `;
         } else {
             this.elements.resultText.innerHTML = `
+                <div class="text-center mb-3">
+                    <img src="${donjon.imageSource}" alt="${cleanBossName}" class="img-fluid mb-2" style="max-width: 120px;" onerror="this.style.display='none'">
+                </div>
                 <strong>${cleanDonjonName}</strong><br>
                 <span class="text-muted">Boss : ${cleanBossName} (Niveau ${donjon.niveau})</span>
             `;
