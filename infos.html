@@ -3,90 +3,442 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Informations</title>
-    <meta property="og:title" content="Roulette à donjons">
-    <meta property="og:image" content="https://cila.camelia-studio.org/roulette-donjons/logo_%C3%A9caflip.png">
-    <meta property="og:description"
-          content="Outil permettant de tirer au sort l'un des donjons du jeu Dofus dans la fourchette de niveaux sélectionnée.">
-    <link rel="icon" href="favicon.ico"/>
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informations - Roulette à donjons</title>
+    
+    <!-- Meta tags -->
+    <meta name="description" content="Informations sur le projet Roulette à donjons : équipe de développement, technologies utilisées et remerciements.">
+    <meta name="keywords" content="camélia studio, cila, développement, dofus, open source">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    
+    <!-- Styles -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link href='https://fonts.googleapis.com/css?family=Roboto:400,700' rel='stylesheet' type='text/css'>
 </head>
 
-<body>
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="container-fluid">
-        <a class="navbar-brand" href="index.html">Roulette à donjons</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html">Accueil</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link active" href="infos.html">Informations</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank">Contribuer &#8599;</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="soutenir.html">Soutenir</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="livre.html">Infos base</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="faq.html">FAQ</a>
-                </li>
-            </ul>
+<body data-page="infos">
+    <!-- Menu de navigation -->
+    <div id="menu-container"></div>
+    
+    <!-- Contenu principal -->
+    <div class="main-container">
+        <div class="container">
+            <!-- En-tête -->
+            <div class="content-card text-center fade-in">
+                <h1 class="text-primary mb-3">
+                    <i class="fas fa-info-circle"></i> Informations générales
+                </h1>
+                <p class="lead text-muted">
+                    Tout ce que vous devez savoir sur le projet Roulette à donjons
+                </p>
+            </div>
+            
+            <!-- Origine du projet -->
+            <div class="content-card slide-up">
+                <h2 class="text-primary mb-4">
+                    <i class="fas fa-seedling"></i> Origine du projet
+                </h2>
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <p class="mb-3">
+                            Cet outil a été réalisé originellement pour 
+                            <a href="https://www.dofus.com/fr/forum/1599-guildes/2246631-guilde-compagnie-sufokia-10-ans" 
+                               target="_blank" rel="noopener" class="text-primary">
+                                <strong>La Compagnie de Sufokia</strong> <i class="fas fa-external-link-alt"></i>
+                            </a>, 
+                            guilde du serveur <strong>Orukam</strong>, gérée par <strong>Tuturuu-Mayushi-Desu</strong>.
+                        </p>
+                        <p class="mb-3">
+                            Le projet a été développé par la branche <strong>CILA</strong> de l'association 
+                            <strong>Camélia Studio</strong>. La guilde sus-nommée dépendant de la branche 
+                            <strong>Alt+Tab</strong> de cette même association.
+                        </p>
+                        <p class="mb-0">
+                            Face au succès de l'outil au sein de la guilde, nous avons décidé de le rendre 
+                            public pour que toute la communauté Dofus puisse en profiter !
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-center">
+                        <img src="img/ui/logo_sufokia.png" 
+                             alt="La Compagnie de Sufokia" 
+                             class="img-fluid"
+                             style="max-width: 200px;"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Équipe de développement -->
+            <div class="content-card slide-up">
+                <h2 class="text-primary mb-4">
+                    <i class="fas fa-users"></i> Équipe de développement
+                </h2>
+                <div class="row">
+                    <div class="col-lg-4 text-center mb-4">
+                        <div class="bg-light p-4 rounded h-100">
+                            <img src="img/ui/logo_camelia.png" 
+                                 alt="Camélia Studio" 
+                                 class="img-fluid mb-3"
+                                 style="max-height: 80px;"
+                                 onerror="this.style.display='none'">
+                            <h5 class="text-primary">Camélia Studio</h5>
+                            <p class="small text-muted mb-3">
+                                Association française dédiée au développement 
+                                de projets numériques libres et gratuits.
+                            </p>
+                            <a href="http://camelia-studio.org" 
+                               target="_blank" rel="noopener" 
+                               class="btn btn-outline-primary btn-sm">
+                                <i class="fas fa-globe"></i> Site web
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 text-center mb-4">
+                        <div class="bg-light p-4 rounded h-100">
+                            <img src="img/ui/logo_cila.png" 
+                                 alt="CILA" 
+                                 class="img-fluid mb-3"
+                                 style="max-height: 80px;"
+                                 onerror="this.style.display='none'">
+                            <h5 class="text-primary">CILA</h5>
+                            <p class="small text-muted mb-3">
+                                Branche développement de Camélia Studio, 
+                                spécialisée dans les outils web et applications.
+                            </p>
+                            <a href="http://cila.camelia-studio.org" 
+                               target="_blank" rel="noopener" 
+                               class="btn btn-outline-primary btn-sm">
+                                <i class="fas fa-code"></i> Projets
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 text-center mb-4">
+                        <div class="bg-light p-4 rounded h-100">
+                            <img src="img/ui/logo_zaap.png" 
+                                 alt="Alt+Tab" 
+                                 class="img-fluid mb-3"
+                                 style="max-height: 80px;"
+                                 onerror="this.style.display='none'">
+                            <h5 class="text-primary">Alt+Tab</h5>
+                            <p class="small text-muted mb-3">
+                                Branche gaming de Camélia Studio, 
+                                regroupant guildes et communautés de jeu.
+                            </p>
+                            <a href="https://camelia-studio.org/branches/alt+tab/" 
+                               target="_blank" rel="noopener" 
+                               class="btn btn-outline-primary btn-sm">
+                                <i class="fas fa-gamepad"></i> Gaming
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Technologies utilisées -->
+            <div class="content-card slide-up">
+                <h2 class="text-primary mb-4">
+                    <i class="fas fa-laptop-code"></i> Technologies utilisées
+                </h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5 class="mb-3">Frontend</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <i class="fab fa-html5 text-danger me-2"></i>
+                                <strong>HTML5</strong> - Structure et sémantique
+                            </li>
+                            <li class="mb-2">
+                                <i class="fab fa-css3-alt text-primary me-2"></i>
+                                <strong>CSS3</strong> - Styles et animations
+                            </li>
+                            <li class="mb-2">
+                                <i class="fab fa-js-square text-warning me-2"></i>
+                                <strong>JavaScript ES6+</strong> - Logique métier
+                            </li>
+                            <li class="mb-2">
+                                <i class="fab fa-bootstrap text-purple me-2"></i>
+                                <strong>Bootstrap 5</strong> - Framework CSS
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-font text-info me-2"></i>
+                                <strong>Font Awesome</strong> - Icônes
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <h5 class="mb-3">Outils & Méthodes</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <i class="fas fa-mobile-alt text-success me-2"></i>
+                                <strong>Responsive Design</strong> - Mobile-first
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-universal-access text-info me-2"></i>
+                                <strong>Accessibilité</strong> - WCAG 2.1
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-search text-primary me-2"></i>
+                                <strong>SEO</strong> - Optimisation référencement
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-tachometer-alt text-warning me-2"></i>
+                                <strong>Performance</strong> - Optimisation vitesse
+                            </li>
+                            <li class="mb-2">
+                                <i class="fab fa-git-alt text-danger me-2"></i>
+                                <strong>Git</strong> - Gestion de versions
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="mt-4 p-3 bg-light rounded">
+                    <h6 class="text-primary mb-2">
+                        <i class="fas fa-lightbulb"></i> Philosophie de développement
+                    </h6>
+                    <p class="mb-0 small">
+                        Nous privilégions la <strong>simplicité</strong> et l'<strong>efficacité</strong>. 
+                        Pas de frameworks complexes, pas de compilation : du JavaScript vanilla moderne 
+                        qui fonctionne directement dans le navigateur. L'outil doit être 
+                        <strong>rapide</strong>, <strong>léger</strong> et <strong>accessible à tous</strong>.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Mise à jour et versions -->
+            <div class="content-card slide-up">
+                <h2 class="text-primary mb-4">
+                    <i class="fas fa-history"></i> Versions et mises à jour
+                </h2>
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="timeline">
+                            <div class="mb-4">
+                                <div class="d-flex align-items-center mb-2">
+                                    <span class="badge bg-success me-3">v3.0.0</span>
+                                    <strong>Version actuelle</strong>
+                                    <small class="text-muted ms-auto">2024</small>
+                                </div>
+                                <ul class="small text-muted mb-0">
+                                    <li>Refactorisation complète du code JavaScript</li>
+                                    <li>Interface 100% responsive (mobile/tablette)</li>
+                                    <li>Suppression des dépendances obsolètes</li>
+                                    <li>Ajout des easter eggs et modals de détails</li>
+                                    <li>Base de données unifiée (120+ donjons)</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <div class="d-flex align-items-center mb-2">
+                                    <span class="badge bg-secondary me-3">v2.x</span>
+                                    <strong>Versions précédentes</strong>
+                                    <small class="text-muted ms-auto">2020-2023</small>
+                                </div>
+                                <ul class="small text-muted mb-0">
+                                    <li>Interface basée sur jQuery Mobile et AngularJS</li>
+                                    <li>Fonctionnalités de base : roulette et liste</li>
+                                    <li>Problèmes de compatibilité mobile</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4 p-3 border-start border-primary border-3 bg-light">
+                            <h6 class="text-primary mb-2">Mise à jour du contenu</h6>
+                            <p class="mb-0 small">
+                                Projet à jour avec la <strong>version 2.68</strong> du jeu Dofus. 
+                                Les données sont régulièrement mises à jour pour inclure les nouveaux donjons 
+                                et modifications apportées par Ankama Games.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="bg-primary text-white p-4 rounded text-center">
+                            <h5 class="mb-3">Statistiques v3</h5>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="h4">120+</div>
+                                    <small>Donjons</small>
+                                </div>
+                                <div class="col-6">
+                                    <div class="h4">0</div>
+                                    <small>Dépendances</small>
+                                </div>
+                                <div class="col-6 mt-3">
+                                    <div class="h4">100%</div>
+                                    <small>Responsive</small>
+                                </div>
+                                <div class="col-6 mt-3">
+                                    <div class="h4">Libre</div>
+                                    <small>Open Source</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Liens utiles -->
+            <div class="content-card slide-up">
+                <h2 class="text-primary mb-4">
+                    <i class="fas fa-link"></i> Liens utiles
+                </h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5 class="mb-3">Projet</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" 
+                                   target="_blank" rel="noopener" class="text-decoration-none">
+                                    <i class="fab fa-git-alt me-2"></i> Code source sur Gitea
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/activity" 
+                                   target="_blank" rel="noopener" class="text-decoration-none">
+                                    <i class="fas fa-chart-line me-2"></i> Activité du projet
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/issues" 
+                                   target="_blank" rel="noopener" class="text-decoration-none">
+                                    <i class="fas fa-bug me-2"></i> Signaler un problème
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <h5 class="mb-3">Communauté</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="https://discord.gg/nBuZ9vJ" 
+                                   target="_blank" rel="noopener" class="text-decoration-none">
+                                    <i class="fab fa-discord me-2"></i> Discord Camélia Studio
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="http://camelia-studio.org" 
+                                   target="_blank" rel="noopener" class="text-decoration-none">
+                                    <i class="fas fa-home me-2"></i> Site de l'association
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="http://cila.camelia-studio.org" 
+                                   target="_blank" rel="noopener" class="text-decoration-none">
+                                    <i class="fas fa-laptop-code me-2"></i> CILA - Nos projets
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Support et contact -->
+            <div class="content-card slide-up">
+                <h2 class="text-primary mb-4">
+                    <i class="fas fa-headset"></i> Support et contact
+                </h2>
+                <div class="row">
+                    <div class="col-lg-8">
+                        <p class="mb-3">
+                            En cas de soucis avec cet outil, ou si vous avez des améliorations à soumettre, 
+                            merci de nous contacter de préférence 
+                            <a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener" class="text-primary">
+                                <strong>sur le Discord de Camélia Studio</strong> <i class="fab fa-discord"></i>
+                            </a>.
+                        </p>
+                        <p class="mb-3">
+                            Vous pouvez également ouvrir un ticket directement sur 
+                            <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/issues" 
+                               target="_blank" rel="noopener" class="text-primary">
+                                <strong>notre Gitea</strong> <i class="fas fa-external-link-alt"></i>
+                            </a> 
+                            (pensez à bien vérifier qu'un sujet similaire ne soit pas déjà ouvert).
+                        </p>
+                        <div class="alert alert-info">
+                            <i class="fas fa-info-circle me-2"></i>
+                            <strong>Temps de réponse :</strong> Nous sommes bénévoles, donc le temps de réponse 
+                            peut varier, mais nous faisons de notre mieux pour répondre rapidement !
+                        </div>
+                    </div>
+                    <div class="col-lg-4 text-center">
+                        <div class="bg-light p-4 rounded">
+                            <i class="fas fa-heart text-danger fa-3x mb-3"></i>
+                            <h6>Projet bénévole</h6>
+                            <p class="small text-muted mb-3">
+                                Développé avec passion par des bénévoles 
+                                pour la communauté Dofus
+                            </p>
+                            <a href="soutenir.html" class="btn btn-outline-primary btn-sm">
+                                <i class="fas fa-donate"></i> Soutenir
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Navigation -->
+            <div class="text-center mt-4">
+                <div class="btn-group" role="group">
+                    <a href="index.html" class="btn btn-outline-secondary">
+                        <i class="fas fa-home"></i> Accueil
+                    </a>
+                    <a href="roulette.html" class="btn btn-primary">
+                        <i class="fas fa-dice"></i> Essayer la roulette
+                    </a>
+                    <a href="livre.html" class="btn btn-outline-primary">
+                        <i class="fas fa-book"></i> Voir les donjons
+                    </a>
+                </div>
+            </div>
         </div>
     </div>
-</nav>
-
-<div id="container">
-    <h2>Informations générales</h2>
-    <p>Cet outil a été réalisé originellement pour <a
-            href="https://www.dofus.com/fr/forum/1599-guildes/2246631-guilde-compagnie-sufokia-10-ans" target="_blank">La
-        Compagnie de Sufokia</a>, guilde du serveur <b>Orukam</b>, gérée par <b>Tuturuu-Mayushi-Desu</b>.</p>
-    <p>Le projet a été développé par la branche <b>CILA</b> de l'association <b>Camélia Studio</b>. La guilde sus-nommée
-        dépendant de la branche <b>Alt+Tab</b> de cette même association.</p>
-    <p>En cas de soucis avec cet outil, ou si vous avez des améliorations à soumettre, merci de nous contacter de
-        préférence <a href="https://discord.gg/nBuZ9vJ" target="_blank">sur le Discord de Camélia Studio</a>.</p>
-    <p>Liens utiles :
-    <p>
-    <ul>
-        <li><a href="http://camelia-studio.org" target="_blank">Accueil Camélia Studio</a></li>
-        <li><a href="http://cila.camelia-studio.org" target="_blank">Accueil CILA</a></li>
-        <li><a href="https://discord.gg/nBuZ9vJ" target="_blank">Le Discord de l'asso.</a></li>
-        <li><a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank">Le projet sur
-            Gitea</a></li>
-    </ul>
-    <h2>Remerciements</h2>
-    <p class="d-flex justify-content-around">
-        <a href="http://camelia-studio.org" target="_blank">
-            <img src="img/logo_camelia.png" alt="Logo Camelia">
-        </a>
-        <a href="http://cila.camelia-studio.org" target="_blank">
-            <img src="img/logo_cila.png" alt="Logo CILA">
-        </a>
-        <a href="https://camelia-studio.org/branches/alt+tab/" target="_blank">
-            <img src="img/logo_zaap.png" alt="Logo Alt+Tab">
-        </a>
-    </p>
-
-    <h2>Divers</h2>
-    <p>Vous pouvez aussi nous rejoindre pour papoter sur <a href="https://discord.gg/nBuZ9vJ" target="_blank">notre
-        serveur Discord</a>.</p>
-    <p>Le code source du site est entièrement libre, vous pouvez vous le procurer ou aider à l'améliorer à <a
-            href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank">cette adresse</a>.</p>
-    <h2>Activités du projet</h2>
-    <p>Voir sur <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/activity" target="_blank">Gitea</a>.
-    </p>
-    <p>Projet à jour avec la version <b>2.68</b> du jeu.</p>
-</div>
-
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/menu-loader.js"></script>
+    
+    <!-- Script d'animation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animation d'apparition des éléments
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationDelay = '0.1s';
+                        entry.target.classList.add('slide-up');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            
+            // Observer les éléments slide-up
+            document.querySelectorAll('.slide-up:not(.fade-in)').forEach(el => {
+                observer.observe(el);
+            });
+            
+            // Animation immédiate pour fade-in
+            setTimeout(() => {
+                document.querySelectorAll('.fade-in').forEach(el => {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                });
+            }, 100);
+        });
+    </script>
 </body>
+
 </html>
