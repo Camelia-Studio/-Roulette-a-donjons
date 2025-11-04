@@ -1,7 +1,6 @@
 document.addEventListener("readystatechange", () => {
     if (document.readyState === "complete") {
         const uri = new URLSearchParams(window.location.search);
-        console.log(uri)
         const gameInput = document.getElementById('game')
         let game = 'dofus';
         if (gameInput) {
