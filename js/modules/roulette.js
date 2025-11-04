@@ -47,7 +47,7 @@ const Roulette = {
         this.bindElements();
         this.setupEventListeners();
         this.updateSliderConstraints();
-        
+
         console.log('Module Roulette initialisé');
     },
 
@@ -176,7 +176,7 @@ const Roulette = {
         }
 
         // Sélection normale
-        const donjon = DONJONS_DATA.utils.getRandomDonjon(
+        const donjon = dungeon.getRandomDonjon(
             this.state.minLevel, 
             this.state.maxLevel
         );
@@ -193,7 +193,7 @@ const Roulette = {
      * Sélectionne un easter egg aléatoire approprié
      */
     getRandomEasterEgg() {
-        const appropriateEggs = DONJONS_DATA.easterEggs.filter(egg => 
+        const appropriateEggs = dungeon.datas.easterEggs.filter(egg =>
             egg.niveau >= this.state.minLevel && egg.niveau <= this.state.maxLevel
         );
 
@@ -215,7 +215,10 @@ const Roulette = {
         // Texte principal avec image du boss
         if (isEasterEgg) {
             this.elements.resultText.innerHTML = `
-                <strong>${cleanDonjonName}</strong>
+                <div class="text-center mb-3">
+                    <img src="${donjon.imageSource}" alt="${cleanBossName}" class="img-fluid mb-2" style="max-width: 120px;" onerror="this.style.display='none'">
+                </div>
+                <strong>${cleanDonjonName}</strong><br>
             `;
         } else {
             this.elements.resultText.innerHTML = `
@@ -251,7 +254,7 @@ const Roulette = {
                 <button type="button" class="btn btn-info me-2" onclick="Roulette.showDonjonDetails('${donjon.id}')">
                     📋 Détails
                 </button>
-                <a href="livre.html" class="btn btn-outline-primary">
+                <a href="livre" class="btn btn-outline-primary">
                     📚 Voir tous les donjons
                 </a>
             `;
@@ -264,7 +267,7 @@ const Roulette = {
      * Affiche les détails d'un donjon dans une modal simple
      */
     showDonjonDetails(donjonId) {
-        const donjon = DONJONS_DATA.utils.getDonjonById(donjonId);
+        const donjon = dungeon.getDonjonById(donjonId);
         if (!donjon) return;
 
         const cleanData = {
@@ -371,15 +374,15 @@ const Roulette = {
     clearResults() {
         Common.display.clear(this.elements.resultContainer);
         Common.display.clear(this.elements.buttonContainer);
-    }
+    },
 };
 
 // Auto-initialisation quand le DOM est prêt
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => Roulette.init());
-} else {
-    Roulette.init();
-}
+document.addEventListener('readystatechange', () => {
+    if (document.readyState === 'complete') {
+        Roulette.init();
+    }
+})
 
 // Export pour utilisation globale
 if (typeof window !== 'undefined') {

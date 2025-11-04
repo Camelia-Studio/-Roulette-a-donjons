@@ -1,43 +1,51 @@
+<?php
+// On récupère l'url complète
+$uri = $_SERVER['REQUEST_URI'];
+$uri = explode('/', $uri);
+$last = array_pop($uri);
+$url = $last !== "" ? $last : 'home';
+?>
+
 <!-- Menu principal réutilisable -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container-fluid">
-        <a class="navbar-brand d-flex align-items-center" href="index.html">
-            <img src="img/ui/logo_ecaflip_small.png" alt="Écaflip" width="32" height="32" class="me-2" onerror="this.style.display='none'">
+        <a class="navbar-brand d-flex align-items-center" href="home">
+            <img src="img/ui/logo_ecaflip.png" alt="Écaflip" width="32" height="32" class="me-2" onerror="this.style.display='none'">
             Roulette à donjons
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
                 aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                    <a class="nav-link" href="index.html" data-page="index">
+                    <a class="nav-link <?= $url === 'home' ? 'active': '' ?>" href="home">
                         <i class="fas fa-home"></i> Accueil
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="roulette.html" data-page="roulette">
+                    <a class="nav-link <?= $url === 'roulette' ? 'active': '' ?>" href="roulette">
                         <i class="fas fa-dice"></i> Roulette
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="livre.html" data-page="livre">
+                    <a class="nav-link <?= $url === 'livre' ? 'active': '' ?>" href="livre">
                         <i class="fas fa-book"></i> Tous les donjons
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="infos.html" data-page="infos">
+                    <a class="nav-link <?= $url === 'infos' ? 'active': '' ?>" href="infos">
                         <i class="fas fa-info-circle"></i> Informations
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="faq.html" data-page="faq">
+                    <a class="nav-link <?= $url === 'faq' ? 'active': '' ?>" href="faq">
                         <i class="fas fa-question-circle"></i> FAQ
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="soutenir.html" data-page="soutenir">
+                    <a class="nav-link <?= $url === 'soutenir' ? 'active': '' ?>" href="soutenir">
                         <i class="fas fa-heart"></i> Soutenir
                     </a>
                 </li>
@@ -54,15 +62,3 @@
     </div>
 </nav>
 
-<script>
-// Script pour marquer la page active
-document.addEventListener('DOMContentLoaded', function() {
-    const currentPage = document.body.getAttribute('data-page');
-    if (currentPage) {
-        const activeLink = document.querySelector(`[data-page="${currentPage}"]`);
-        if (activeLink) {
-            activeLink.classList.add('active');
-        }
-    }
-});
-</script>

@@ -1,28 +1,16 @@
 <!DOCTYPE html>
 <html lang="fr">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Informations - Roulette à donjons</title>
-    
-    <!-- Meta tags -->
-    <meta name="description" content="Informations sur le projet Roulette à donjons : équipe de développement, technologies utilisées et remerciements.">
-    <meta name="keywords" content="camélia studio, cila, développement, dofus, open source">
-    
-    <!-- Favicon -->
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    
-    <!-- Styles -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
+<?php
+$pageName = 'Informations';
+$description = "Informations sur le projet Roulette à donjons : équipe de développement, technologies utilisées et remerciements.";
+$keywords = "camélia studio, cila, développement, dofus, open source";
+include "partials/head.php";
+?>
 
 <body data-page="infos">
     <!-- Menu de navigation -->
-    <div id="menu-container"></div>
+    <?php include "partials/menu.php"; ?>
     
     <!-- Contenu principal -->
     <div class="main-container">
@@ -63,7 +51,7 @@
                         </p>
                     </div>
                     <div class="col-lg-4 text-center">
-                        <img src="img/ui/logo-sufokia.png" 
+                        <img src="img/ui/logo-sufokia.png"
                              alt="La Compagnie de Sufokia" 
                              class="img-fluid"
                              style="max-width: 200px;"
@@ -80,7 +68,7 @@
                 <div class="row">
                     <div class="col-lg-4 text-center mb-4">
                         <div class="bg-light p-4 rounded h-100">
-                            <img src="img/ui/logo_camelia.png" 
+                            <img src="img/ui/logo_camelia.png"
                                  alt="Camélia Studio" 
                                  class="img-fluid mb-3"
                                  style="max-height: 80px;"
@@ -99,7 +87,7 @@
                     
                     <div class="col-lg-4 text-center mb-4">
                         <div class="bg-light p-4 rounded h-100">
-                            <img src="img/ui/logo_cila.png" 
+                            <img src="img/ui/logo_cila.png"
                                  alt="CILA" 
                                  class="img-fluid mb-3"
                                  style="max-height: 80px;"
@@ -118,7 +106,7 @@
                     
                     <div class="col-lg-4 text-center mb-4">
                         <div class="bg-light p-4 rounded h-100">
-                            <img src="img/ui/logo_zaap.png" 
+                            <img src="img/ui/logo_zaap.png"
                                  alt="Alt+Tab" 
                                  class="img-fluid mb-3"
                                  style="max-height: 80px;"
@@ -246,7 +234,7 @@
                                 Développé avec passion par des bénévoles 
                                 pour la communauté Dofus
                             </p>
-                            <a href="soutenir.html" class="btn btn-outline-primary btn-sm">
+                            <a href="soutenir" class="btn btn-outline-primary btn-sm">
                                 <i class="fas fa-donate"></i> Soutenir
                             </a>
                         </div>
@@ -257,57 +245,27 @@
             <!-- Navigation -->
             <div class="text-center mt-4">
                 <div class="btn-group" role="group">
-                    <a href="index.html" class="btn btn-outline-secondary">
+                    <a href="home" class="btn btn-outline-secondary">
                         <i class="fas fa-home"></i> Accueil
                     </a>
-                    <a href="roulette.html" class="btn btn-primary">
+                    <a href="roulette" class="btn btn-primary">
                         <i class="fas fa-dice"></i> Essayer la roulette
                     </a>
-                    <a href="livre.html" class="btn btn-outline-primary">
+                    <a href="livre" class="btn btn-outline-primary">
                         <i class="fas fa-book"></i> Voir les donjons
                     </a>
                 </div>
             </div>
         </div>
     </div>
-    
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/menu-loader.js"></script>
-    
-    <!-- Script d'animation -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Animation d'apparition des éléments
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-            
-            const observer = new IntersectionObserver(function(entries) {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.animationDelay = '0.1s';
-                        entry.target.classList.add('slide-up');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, observerOptions);
-            
-            // Observer les éléments slide-up
-            document.querySelectorAll('.slide-up:not(.fade-in)').forEach(el => {
-                observer.observe(el);
-            });
-            
-            // Animation immédiate pour fade-in
-            setTimeout(() => {
-                document.querySelectorAll('.fade-in').forEach(el => {
-                    el.style.opacity = '1';
-                    el.style.transform = 'translateY(0)';
-                });
-            }, 100);
-        });
-    </script>
+
+
+    <?php include_once 'partials/footer.php'; ?>
+
+    <?php
+    $scripts = ['js/infos.js'];
+    include_once 'partials/scripts.php';
+    ?>
 </body>
 
 </html>

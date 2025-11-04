@@ -27,7 +27,7 @@
 
 <body data-page="roulette">
     <!-- Menu de navigation -->
-    <div id="menu-container"></div>
+    <?php include "partials/menu.php"; ?>
     
     <!-- Contenu principal -->
     <div class="main-container">
@@ -42,8 +42,18 @@
                         Vous ne savez pas quel donjon faire en guilde ?<br>
                         Laissez <strong>Écaflip</strong> vous guider dans votre choix !
                     </p>
-                    <img src="img/ui/logo_ecaflip.png" alt="Dé d'Écaflip" class="hero-logo" style="max-width: 120px;"
-                         onerror="this.src='img/ui/logo_ecaflip.png'; this.onerror=null;">
+                    <img src="img/ui/logo_ecaflip.png" alt="Dé d'Écaflip" class="hero-logo" style="max-width: 120px;">
+                </div>
+
+                <div class="level-selection text-center slide-up">
+                    <h3>
+                        <i class="fas fa-sliders-h"></i>
+                        Choisissez le jeu pour lequel vous voulez un donjon
+                    </h3>
+                    <div>
+                        <select id="game" class="sort-select form-select" aria-label="Jeux">
+                        </select>
+                    </div>
                 </div>
                 
                 <!-- Sélection des niveaux -->
@@ -196,111 +206,24 @@
                 
                 <!-- Liens rapides -->
                 <div class="text-center mt-4">
-                    <a href="livre.html" class="btn btn-outline-primary me-3">
+                    <a href="livre" class="btn btn-outline-primary me-3">
                         <i class="fas fa-book"></i> Voir tous les donjons
                     </a>
-                    <a href="index.html" class="btn btn-outline-secondary">
+                    <a href="home" class="btn btn-outline-secondary">
                         <i class="fas fa-home"></i> Retour à l'accueil
                     </a>
                 </div>
             </div>
         </div>
     </div>
-    
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/menu-loader.js"></script>
-    <script src="js/data/donjons.js"></script>
-    <script src="js/modules/common.js"></script>
-    <script src="js/modules/roulette.js"></script>
-    
-    <!-- Script pour la gestion des sliders et de l'interface -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Éléments DOM
-            const minSlider = document.getElementById('min');
-            const maxSlider = document.getElementById('max');
-            const minValue = document.getElementById('min-value');
-            const maxValue = document.getElementById('max-value');
-            const rangeMin = document.getElementById('range-min');
-            const rangeMax = document.getElementById('range-max');
-            const rangeGap = document.getElementById('range-gap');
-            const resultContainer = document.getElementById('quoteContainer');
-            
-            // Fonction de mise à jour des valeurs affichées
-            function updateDisplayValues() {
-                const min = parseInt(minSlider.value);
-                const max = parseInt(maxSlider.value);
-                const gap = max - min;
-                
-                minValue.textContent = min;
-                maxValue.textContent = max;
-                rangeMin.textContent = min;
-                rangeMax.textContent = max;
-                rangeGap.textContent = gap;
-                
-                // Changer la couleur de l'écart selon sa validité
-                if (gap < 10) {
-                    rangeGap.className = 'badge bg-danger';
-                } else if (gap < 30) {
-                    rangeGap.className = 'badge bg-warning';
-                } else {
-                    rangeGap.className = 'badge bg-success';
-                }
-            }
-            
-            // Écouteurs d'événements pour les sliders
-            minSlider.addEventListener('input', updateDisplayValues);
-            maxSlider.addEventListener('input', updateDisplayValues);
-            
-            // Initialisation
-            updateDisplayValues();
-            
-            // Animation d'apparition des éléments
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-            
-            const observer = new IntersectionObserver(function(entries) {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.animationDelay = '0.2s';
-                        entry.target.classList.add('slide-up');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, observerOptions);
-            
-            // Observer les éléments slide-up
-            document.querySelectorAll('.slide-up:not(.fade-in)').forEach(el => {
-                observer.observe(el);
-            });
-            
-            // Animation immédiate pour fade-in
-            setTimeout(() => {
-                document.querySelectorAll('.fade-in').forEach(el => {
-                    el.style.opacity = '1';
-                    el.style.transform = 'translateY(0)';
-                });
-            }, 100);
-            
-            // Intercepter les soumissions de formulaire pour le module Roulette
-            const form = document.getElementById('roulette-form');
-            form.addEventListener('submit', function(e) {
-                e.preventDefault();
-                
-                // Afficher le conteneur de résultat s'il est caché
-                if (resultContainer.style.display === 'none') {
-                    resultContainer.style.display = 'block';
-                    resultContainer.scrollIntoView({ 
-                        behavior: 'smooth', 
-                        block: 'center' 
-                    });
-                }
-            });
-        });
-    </script>
+
+    <?php include_once 'partials/footer.php'; ?>
+
+
+    <?php
+    $scripts = ['js/game.js', 'js/data/donjons.js', 'js/modules/common.js', 'js/modules/roulette.js', 'js/roulette.js'];
+    include_once 'partials/scripts.php';
+    ?>
 </body>
 
 </html>

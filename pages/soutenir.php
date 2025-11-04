@@ -22,7 +22,7 @@
 
 <body data-page="soutenir">
     <!-- Menu de navigation -->
-    <div id="menu-container"></div>
+    <?php include 'partials/menu.php' ?>
     
     <!-- Contenu principal -->
     <div class="main-container">
@@ -237,7 +237,7 @@
                            class="btn btn-success btn-lg me-3">
                             <i class="fas fa-heart"></i> Nous soutenir
                         </a>
-                        <a href="roulette.html" class="btn btn-primary btn-lg">
+                        <a href="roulette" class="btn btn-primary btn-lg">
                             <i class="fas fa-dice"></i> Utiliser l'outil
                         </a>
                     </div>
@@ -247,103 +247,26 @@
             <!-- Navigation -->
             <div class="text-center mt-4">
                 <div class="btn-group" role="group">
-                    <a href="index.html" class="btn btn-outline-secondary">
+                    <a href="home" class="btn btn-outline-secondary">
                         <i class="fas fa-home"></i> Accueil
                     </a>
-                    <a href="infos.html" class="btn btn-outline-primary">
+                    <a href="infos" class="btn btn-outline-primary">
                         <i class="fas fa-info-circle"></i> Plus d'infos
                     </a>
-                    <a href="faq.html" class="btn btn-outline-primary">
+                    <a href="faq" class="btn btn-outline-primary">
                         <i class="fas fa-question-circle"></i> FAQ
                     </a>
                 </div>
             </div>
         </div>
     </div>
-    
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/menu-loader.js"></script>
-    
-    <!-- Script pour le partage -->
-    <script>
-        // Fonction de partage
-        function shareProject() {
-            if (navigator.share) {
-                // API Web Share native (mobile)
-                navigator.share({
-                    title: 'Roulette à donjons',
-                    text: 'Découvrez cet outil génial pour choisir vos donjons Dofus au hasard !',
-                    url: window.location.origin
-                }).catch(err => console.log('Erreur de partage:', err));
-            } else {
-                // Fallback : copier l'URL
-                const url = window.location.origin;
-                
-                if (navigator.clipboard) {
-                    navigator.clipboard.writeText(url).then(() => {
-                        alert('Lien copié dans le presse-papiers !\n\n' + url);
-                    }).catch(() => {
-                        fallbackCopyTextToClipboard(url);
-                    });
-                } else {
-                    fallbackCopyTextToClipboard(url);
-                }
-            }
-        }
-        
-        // Fallback pour copier le texte
-        function fallbackCopyTextToClipboard(text) {
-            const textArea = document.createElement("textarea");
-            textArea.value = text;
-            textArea.style.position = "fixed";
-            textArea.style.left = "-999999px";
-            textArea.style.top = "-999999px";
-            document.body.appendChild(textArea);
-            textArea.focus();
-            textArea.select();
-            
-            try {
-                document.execCommand('copy');
-                alert('Lien copié dans le presse-papiers !\n\n' + text);
-            } catch (err) {
-                prompt('Copiez ce lien pour partager l\'outil :', text);
-            }
-            
-            document.body.removeChild(textArea);
-        }
-        
-        document.addEventListener('DOMContentLoaded', function() {
-            // Animation d'apparition des éléments
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-            
-            const observer = new IntersectionObserver(function(entries) {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.animationDelay = '0.1s';
-                        entry.target.classList.add('slide-up');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, observerOptions);
-            
-            // Observer les éléments slide-up
-            document.querySelectorAll('.slide-up:not(.fade-in)').forEach(el => {
-                observer.observe(el);
-            });
-            
-            // Animation immédiate pour fade-in
-            setTimeout(() => {
-                document.querySelectorAll('.fade-in').forEach(el => {
-                    el.style.opacity = '1';
-                    el.style.transform = 'translateY(0)';
-                });
-            }, 100);
-        });
-    </script>
+
+    <?php include_once 'partials/footer.php'; ?>
+
+    <?php
+    $scripts = ['js/soutenir.js'];
+    include_once 'partials/scripts.php';
+    ?>
 </body>
 
 </html>

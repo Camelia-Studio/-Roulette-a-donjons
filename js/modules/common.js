@@ -4,13 +4,17 @@
  * @author : Camélia Studio
  */
 
+let parameters = new URLSearchParams(window.location.search);
+const game = parameters.get("game") ?? 'dofus';
+const dungeon = new Dungeon(game);
+
 const Common = {
     /**
      * Initialise les dépendances communes
      */
     init() {
         // Vérifier que DONJONS_DATA est disponible
-        if (typeof DONJONS_DATA === 'undefined') {
+        if (typeof dungeon.datas === 'undefined') {
             console.error('DONJONS_DATA non trouvé. Assurez-vous que donjons.js est chargé avant ce script.');
             return false;
         }
@@ -109,7 +113,7 @@ const Common = {
                 };
             }
 
-            const config = DONJONS_DATA.config;
+            const config = dungeon.datas.config;
             if (min < config.niveauMin || max > config.niveauMax) {
                 return {
                     valid: false,

@@ -81,7 +81,7 @@ const Livre = {
      * Charge les données depuis DONJONS_DATA
      */
     loadData() {
-        this.state.donjons = [...DONJONS_DATA.donjons];
+        this.state.donjons = [...dungeon.datas.donjons];
         this.state.filteredDonjons = [...this.state.donjons];
         
         // Tri initial
@@ -271,7 +271,7 @@ const Livre = {
         
         this.elements.counter.innerHTML = `
             ${counterText} 
-            <a href="index.html">Revenir à l'accueil</a>
+            <a href="home">Revenir à l'accueil</a>
         `;
     },
 
@@ -279,7 +279,7 @@ const Livre = {
      * Affiche les détails d'un donjon dans une modal
      */
     showDonjonDetails(donjonId) {
-        const donjon = DONJONS_DATA.utils.getDonjonById(donjonId);
+        const donjon = dungeon.getDonjonById(donjonId);
         if (!donjon) return;
 
         const cleanData = {
@@ -536,11 +536,11 @@ if (!document.querySelector('#livre-modal-styles')) {
 }
 
 // Auto-initialisation quand le DOM est prêt
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => Livre.init());
-} else {
-    Livre.init();
-}
+document.addEventListener('readystatechange', () => {
+    if (document.readyState === 'complete') {
+        Livre.init();
+    }
+})
 
 // Export pour utilisation globale
 if (typeof window !== 'undefined') {
