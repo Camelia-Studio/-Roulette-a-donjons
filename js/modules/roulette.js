@@ -380,7 +380,16 @@ const Roulette = {
 // Auto-initialisation quand le DOM est prêt
 document.addEventListener('readystatechange', () => {
     if (document.readyState === 'complete') {
-        Roulette.init();
+        // On attend que window.Common soit dispo avant d'initialiser
+        if (typeof window.Common !== 'undefined') {
+            Roulette.init();
+        } else {
+            setTimeout(() => {
+                if (typeof window.Common !== 'undefined') {
+                    Roulette.init();
+                }
+            }, 1000); // Attendre 1 seconde avant de réessayer
+        }
     }
 })
 

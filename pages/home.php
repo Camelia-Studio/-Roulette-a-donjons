@@ -148,7 +148,7 @@
                         et son code source est disponible publiquement.
                     </p>
                     <p class="mb-0">
-                        À jour avec la version 3.3 du jeu.
+                        Projet à jour avec <span class="games-with-version"></span>.
                     </p>
                 </div>
                 <div class="col-lg-4 text-center">
@@ -202,7 +202,7 @@
 <?php include_once 'partials/footer.php'; ?>
 
 <?php
-$scripts = ['js/scroll.js'];
+$scripts = ['js/scroll.js', 'js/game.js'];
 include_once 'partials/scripts.php';
 ?>
 </body>

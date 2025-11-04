@@ -32,4 +32,3 @@ if (file_exists($pagePath) && is_file($pagePath) &&
     http_response_code(404);
     require BASE_DIR . '404.php';
 }
-?>

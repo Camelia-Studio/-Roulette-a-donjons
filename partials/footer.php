@@ -4,7 +4,7 @@
         <div class="row">
             <div class="col-md-6">
                 <p class="mb-2">
-                    <strong>Roulette à donjons v3.0.0</strong><br>
+                    <strong>Roulette à donjons v3.0.1</strong><br>
                     <small>
                         Sauf mention contraire, toutes les illustrations présentes sur ce site
                         sont la propriété d'<strong>Ankama Games ©</strong>, tous droits réservés.

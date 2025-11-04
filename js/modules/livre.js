@@ -538,7 +538,15 @@ if (!document.querySelector('#livre-modal-styles')) {
 // Auto-initialisation quand le DOM est prêt
 document.addEventListener('readystatechange', () => {
     if (document.readyState === 'complete') {
-        Livre.init();
+        if (typeof window.Common !== 'undefined') {
+            Livre.init();
+        } else {
+            setTimeout(() => {
+                if (typeof window.Common !== 'undefined') {
+                    Livre.init();
+                }
+            }, 1000); // Attendre 1 seconde avant de réessayer
+        }
     }
 })
 

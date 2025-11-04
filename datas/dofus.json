@@ -2,8 +2,9 @@
   "config": {
     "niveauMin": 1,
     "niveauMax": 200,
-    "version": "3.0.0",
-    "displayName": "Dofus"
+    "version": "3.2",
+    "displayName": "Dofus",
+    "editor": "Ankama Games"
   },
   "easterEggs": [
     {

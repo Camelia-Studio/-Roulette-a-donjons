@@ -47,7 +47,7 @@ include "partials/head.php";
                         </p>
                         <p class="mb-0">
                             Face au succès de l'outil au sein de la guilde, nous avons décidé de le rendre 
-                            public pour que toute la communauté Dofus puisse en profiter !
+                            public pour que toute la communauté <span class="games-to-show"></span> puisse en profiter !
                         </p>
                     </div>
                     <div class="col-lg-4 text-center">
@@ -134,9 +134,9 @@ include "partials/head.php";
                     <div class="mt-4 p-3 border-start border-primary border-3 bg-light">
                             <h6 class="text-primary mb-2">Mise à jour du contenu</h6>
                             <p class="mb-0 small">
-                                Projet à jour avec la <strong>version 3.2</strong> du jeu Dofus. 
+                                Projet à jour avec la <span class="games-with-version"></span>.
                                 Les données sont régulièrement mises à jour pour inclure les nouveaux donjons 
-                                et modifications apportées par Ankama Games.
+                                et modifications apportées par <span class="editors-list"></span>.
                             </p>
                         </div>
                 </div>
@@ -232,7 +232,7 @@ include "partials/head.php";
                             <h6>Projet bénévole</h6>
                             <p class="small text-muted mb-3">
                                 Développé avec passion par des bénévoles 
-                                pour la communauté Dofus
+                                pour la communauté <span class="games-to-show"></span>
                             </p>
                             <a href="soutenir" class="btn btn-outline-primary btn-sm">
                                 <i class="fas fa-donate"></i> Soutenir
@@ -263,7 +263,7 @@ include "partials/head.php";
     <?php include_once 'partials/footer.php'; ?>
 
     <?php
-    $scripts = ['js/scroll.js'];
+    $scripts = ['js/scroll.js', 'js/game.js'];
     include_once 'partials/scripts.php';
     ?>
 </body>
