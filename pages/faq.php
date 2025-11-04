@@ -404,7 +404,7 @@ include "partials/head.php";
             <!-- Navigation -->
             <div class="text-center mt-4">
                 <div class="btn-group" role="group">
-                    <a href="home" class="btn btn-outline-secondary">
+                    <a href="index" class="btn btn-outline-secondary">
                         <i class="fas fa-home"></i> Accueil
                     </a>
                     <a href="roulette" class="btn btn-primary">
@@ -422,7 +422,7 @@ include "partials/head.php";
     <?php include_once 'partials/footer.php'; ?>
 
     <?php
-    $scripts = ['js/infos.js'];
+    $scripts = ['js/faq.js', 'js/scroll.js'];
     include_once 'partials/scripts.php';
     ?>
 </body>

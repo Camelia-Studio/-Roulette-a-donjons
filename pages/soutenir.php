@@ -264,7 +264,7 @@
     <?php include_once 'partials/footer.php'; ?>
 
     <?php
-    $scripts = ['js/soutenir.js'];
+    $scripts = ['js/soutenir.js', 'js/scroll.js'];
     include_once 'partials/scripts.php';
     ?>
 </body>

@@ -127,7 +127,7 @@ include "partials/head.php";
         <?php include_once 'partials/footer.php'; ?>
 
         <?php
-        $scripts = ['js/game.js', 'js/data/donjons.js', 'js/modules/common.js', 'js/modules/livre.js', 'js/livre.js'];
+        $scripts = ['js/game.js', 'js/data/donjons.js', 'js/modules/common.js', 'js/modules/livre.js', 'js/livre.js', 'js/scroll.js'];
         include_once 'partials/scripts.php';
         ?>
 </body>

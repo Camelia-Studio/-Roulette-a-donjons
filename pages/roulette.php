@@ -221,7 +221,7 @@
 
 
     <?php
-    $scripts = ['js/game.js', 'js/data/donjons.js', 'js/modules/common.js', 'js/modules/roulette.js', 'js/roulette.js'];
+    $scripts = ['js/game.js', 'js/data/donjons.js', 'js/modules/common.js', 'js/modules/roulette.js', 'js/roulette.js', 'js/scroll.js'];
     include_once 'partials/scripts.php';
     ?>
 </body>
