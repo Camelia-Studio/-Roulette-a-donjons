@@ -11,8 +11,12 @@
 //
 // tests/pwa.test.mjs vérifie que PRECACHE couvre chaque script et feuille de style.
 
-const CACHE = 'roulette-donjons-v1';
-const ASSETS = 'roulette-donjons-assets-v1';
+// Le stockage des caches est partagé par tout le domaine (Moisson Rouge et les
+// autres outils de cila.camelia-studio.org) : on ne touche qu'aux caches
+// portant ce préfixe.
+const PREFIX = 'roulette-donjons-';
+const CACHE = `${PREFIX}v1`;
+const ASSETS = `${PREFIX}assets-v1`;
 
 /** Pages et fichiers chargés au démarrage, mis en cache dès l'installation. */
 const PRECACHE = [
@@ -65,7 +69,9 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
     event.waitUntil(
         caches.keys()
-            .then((keys) => Promise.all(keys.filter((key) => key !== CACHE && key !== ASSETS).map((key) => caches.delete(key))))
+            .then((keys) => Promise.all(keys
+                .filter((key) => key.startsWith(PREFIX) && key !== CACHE && key !== ASSETS)
+                .map((key) => caches.delete(key))))
             .then(() => self.clients.claim()),
     );
 });
@@ -109,7 +115,7 @@ async function networkFirst(request) {
 
 /** Cache d'abord, réseau sinon (la réponse est alors gardée). */
 async function cacheFirst(request) {
-    const precached = await caches.match(request, { cacheName: CACHE });
+    const precached = await (await caches.open(CACHE)).match(request);
     if (precached) return precached;
 
     const cache = await caches.open(ASSETS);

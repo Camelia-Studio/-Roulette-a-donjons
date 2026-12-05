@@ -67,4 +67,20 @@ describe('mode hors ligne', () => {
         assert.equal(manifest.theme_color, head.match(/<meta name="theme-color" content="([^"]+)">/)[1]);
         assert.match(head, /<link rel="manifest" href="manifest\.webmanifest">/);
     });
+
+    it('a une identité propre à son dossier, pas au domaine partagé avec Moisson Rouge', () => {
+        // L'id se résout par rapport à l'origine : « ./ » vaudrait la racine du domaine,
+        // et toutes les PWA de cila.camelia-studio.org seraient la même application.
+        const sitePath = new URL(head.match(/\$siteUrl = '([^']+)'/)[1]).pathname;
+        assert.equal(manifest.id, sitePath);
+    });
+
+    it('ne supprime que ses propres caches (le stockage est partagé par le domaine)', async () => {
+        const sw = await read('sw.js');
+        const prefix = sw.match(/const PREFIX = '([^']+)'/)?.[1];
+        assert.ok(prefix, 'PREFIX introuvable dans sw.js');
+        assert.match(sw, /const CACHE = `\$\{PREFIX\}/);
+        assert.match(sw, /const ASSETS = `\$\{PREFIX\}/);
+        assert.match(sw, /\.filter\(\(key\) => key\.startsWith\(PREFIX\)/);
+    });
 });
