@@ -2,13 +2,19 @@
  * Module Roulette - Logique de la page roulette
  * Roulette à donjons v3
  * @author : Camélia Studio
+ *
+ * La fourchette et l'option « écarter les donjons faits » sont retenues (Store).
+ * L'URL du résultat (?min=…&max=…&donjon=…) se partage telle quelle :
+ * l'ouvrir affiche directement le même donjon.
  */
 
 const Roulette = {
     config: {
         minLevelGap: 10, // Écart minimum entre min et max
         easterEggChance: 0.02, // 2% de chance d'easter egg
-        suspense: 700 // Durée de « réflexion » d'Écaflip (ms)
+        suspense: 700, // Durée de « réflexion » d'Écaflip (ms)
+        historySize: 5, // Derniers tirages affichés
+        avoidRecent: 3 // Derniers tirages évités au tirage suivant
     },
 
     elements: {
@@ -18,7 +24,12 @@ const Roulette = {
         button: null,
         resultContainer: null,
         resultText: null,
-        buttonContainer: null
+        buttonContainer: null,
+        poolCount: null,
+        excludeDone: null,
+        doneCount: null,
+        history: null,
+        historyList: null
     },
 
     state: {
@@ -37,9 +48,11 @@ const Roulette = {
         }
 
         if (!this.bindElements()) return;
+        this.restoreSettings();
         this.setupEventListeners();
-        this.updateLevels();
-        this.updateSliderConstraints();
+        this.updatePool();
+        this.renderHistory();
+        this.restoreSharedResult();
     },
 
     bindElements() {
@@ -52,6 +65,11 @@ const Roulette = {
         this.elements.resultContainer = dom.$('#quoteContainer');
         this.elements.resultText = dom.$('#quoteGenius');
         this.elements.buttonContainer = dom.$('#buttonContainer');
+        this.elements.poolCount = dom.$('#pool-count');
+        this.elements.excludeDone = dom.$('#exclude-done');
+        this.elements.doneCount = dom.$('#done-count');
+        this.elements.history = dom.$('#history');
+        this.elements.historyList = dom.$('#history-list');
 
         const requiredElements = ['minSlider', 'maxSlider', 'form', 'resultContainer', 'resultText', 'buttonContainer'];
         const missingElements = requiredElements.filter(key => !this.elements[key]);
@@ -62,6 +80,40 @@ const Roulette = {
         }
 
         return true;
+    },
+
+    /** Bornes de niveaux du jeu chargé. */
+    bounds() {
+        const config = dungeon.datas.config || {};
+        return { lo: config.niveauMin ?? 1, hi: config.niveauMax ?? 200, gap: this.config.minLevelGap };
+    },
+
+    /**
+     * Fourchette de départ : celle de l'URL (lien partagé), sinon la dernière utilisée.
+     */
+    restoreSettings() {
+        const params = new URLSearchParams(window.location.search);
+        const saved = Store.getRange(game);
+        const fromUrl = params.has('min') || params.has('max');
+        const range = RouletteCore.parseRange(
+            fromUrl ? params.get('min') : saved?.min,
+            fromUrl ? params.get('max') : saved?.max,
+            this.bounds()
+        );
+
+        const { lo, hi, gap } = this.bounds();
+        this.elements.minSlider.min = lo;
+        this.elements.minSlider.max = hi - gap;
+        this.elements.maxSlider.max = hi;
+        this.elements.minSlider.value = range.min;
+        this.updateSliderConstraints();
+        this.elements.maxSlider.value = range.max;
+        this.updateSliderConstraints();
+        this.updateLevels();
+
+        if (this.elements.excludeDone) {
+            this.elements.excludeDone.checked = Store.getExcludeDone();
+        }
     },
 
     setupEventListeners() {
@@ -75,20 +127,64 @@ const Roulette = {
         const onSlide = () => {
             this.updateSliderConstraints();
             this.updateLevels();
+            Store.setRange(game, { min: this.state.minLevel, max: this.state.maxLevel });
+            this.updatePool();
         };
 
         dom.on(this.elements.minSlider, 'input', onSlide);
         dom.on(this.elements.maxSlider, 'input', onSlide);
 
+        dom.on(this.elements.excludeDone, 'change', () => {
+            Store.setExcludeDone(this.elements.excludeDone.checked);
+            this.updatePool();
+        });
+
         // Boutons d'action du résultat (délégation)
         dom.on(this.elements.buttonContainer, 'click', (e) => {
             const action = e.target.closest('[data-action]')?.dataset.action;
+            const donjon = this.state.lastDonjon;
 
             if (action === 'reroll') {
                 this.generateRandomDonjon();
-            } else if (action === 'details' && this.state.lastDonjon) {
-                Common.details.show(this.state.lastDonjon);
+            } else if (action === 'details' && donjon) {
+                Common.details.show(donjon);
+            } else if (action === 'travel' && donjon) {
+                Common.clipboard.travel(donjon);
+            } else if (action === 'done' && donjon) {
+                Common.done.toggle(donjon.id);
+            } else if (action === 'share') {
+                this.share();
             }
+        });
+
+        dom.on(this.elements.history, 'click', (e) => {
+            const item = e.target.closest('[data-donjon-id]');
+            if (item) {
+                Common.details.show(dungeon.getDonjonById(item.dataset.donjonId));
+            } else if (e.target.closest('[data-action="clear-history"]')) {
+                Store.setHistory(game, []);
+                this.renderHistory();
+            }
+        });
+
+        // Un donjon marqué fait (ici, dans la fiche ou dans un autre onglet) : compteurs et bouton à jour.
+        document.addEventListener('store:done', () => {
+            this.updatePool();
+            this.renderDoneButton();
+        });
+        window.addEventListener('storage', (e) => {
+            if (e.key === `rd-done-${game}`) {
+                this.updatePool();
+                this.renderDoneButton();
+            }
+        });
+
+        // R : relancer, hors saisie et hors fiche ouverte.
+        document.addEventListener('keydown', (e) => {
+            if (e.key.toLowerCase() !== 'r' || e.ctrlKey || e.metaKey || e.altKey) return;
+            if (dom.isTyping(e) || document.querySelector('dialog[open]')) return;
+            e.preventDefault();
+            this.generateRandomDonjon();
         });
     },
 
@@ -110,6 +206,35 @@ const Roulette = {
 
         this.elements.maxSlider.min = min + this.config.minLevelGap;
         this.elements.maxSlider.dispatchEvent(new CustomEvent('range:sync'));
+    },
+
+    /** Donjons tirables : dans la fourchette, moins les donjons faits si l'option est cochée. */
+    getPool() {
+        const inRange = RouletteCore.inRange(dungeon.datas.donjons, this.state.minLevel, this.state.maxLevel);
+        const done = new Set(Store.getDone(game));
+        const excludeDone = this.elements.excludeDone?.checked;
+        const pool = excludeDone ? inRange.filter((donjon) => !done.has(donjon.id)) : inRange;
+        return { pool, inRange, doneInRange: inRange.filter((donjon) => done.has(donjon.id)).length, totalDone: done.size };
+    },
+
+    /** Nombre de donjons possibles, mis à jour à chaque réglage. */
+    updatePool() {
+        const { pool, doneInRange, totalDone } = this.getPool();
+        const excludeDone = this.elements.excludeDone?.checked;
+        const count = pool.length;
+
+        if (this.elements.poolCount) {
+            const label = count > 1 ? 'donjons possibles' : 'donjon possible';
+            const skipped = excludeDone && doneInRange ? ` (${doneInRange} déjà fait${doneInRange > 1 ? 's' : ''} écarté${doneInRange > 1 ? 's' : ''})` : '';
+            this.elements.poolCount.innerHTML = `<strong>${count}</strong> ${label}${skipped}`;
+            this.elements.poolCount.classList.toggle('pool-count--empty', count === 0);
+        }
+
+        if (this.elements.doneCount) {
+            this.elements.doneCount.textContent = totalDone
+                ? `· ${totalDone} marqué${totalDone > 1 ? 's' : ''} comme fait${totalDone > 1 ? 's' : ''}`
+                : '· à marquer depuis un tirage ou le livre';
+        }
     },
 
     generateRandomDonjon() {
@@ -143,14 +268,23 @@ const Roulette = {
             }
         }
 
-        const donjon = dungeon.getRandomDonjon(this.state.minLevel, this.state.maxLevel);
+        const { pool, inRange } = this.getPool();
 
-        if (!donjon) {
-            this.showError('Aucun donjon trouvé dans cette fourchette de niveaux.');
+        if (pool.length === 0) {
+            this.showError(inRange.length
+                ? 'Vous avez déjà fait tous les donjons de cette fourchette. Élargissez-la, ou décochez « Écarter les donjons déjà faits ».'
+                : 'Aucun donjon trouvé dans cette fourchette de niveaux.');
             return;
         }
 
+        // Pas le même donjon deux fois de suite, ni (si possible) un des tout derniers.
+        const recent = Store.getHistory(game).slice(0, Math.min(this.config.avoidRecent, Math.floor(pool.length / 2)));
+        const avoid = this.state.lastDonjon ? [this.state.lastDonjon.id, ...recent] : recent;
+        const donjon = RouletteCore.pickRandom(pool, avoid);
+
+        Store.setHistory(game, RouletteCore.pushHistory(Store.getHistory(game), donjon.id, this.config.historySize));
         this.displayResult(donjon);
+        this.renderHistory();
     },
 
     getRandomEasterEgg() {
@@ -163,6 +297,13 @@ const Roulette = {
         return appropriateEggs[Math.floor(Math.random() * appropriateEggs.length)];
     },
 
+    /** Lien partagé (?donjon=…) : le résultat s'affiche directement, sans tirage. */
+    restoreSharedResult() {
+        const id = new URLSearchParams(window.location.search).get('donjon');
+        const donjon = id ? dungeon.getDonjonById(id) : null;
+        if (donjon) this.displayResult(donjon);
+    },
+
     displayResult(donjon, isEasterEgg = false) {
         if (!donjon) return;
 
@@ -171,6 +312,7 @@ const Roulette = {
         const bossName = escape(Common.format.cleanText(donjon.boss));
 
         this.state.lastDonjon = isEasterEgg ? null : donjon;
+        this.updateUrl();
 
         this.elements.resultText.innerHTML = `
             <div class="result-main">
@@ -184,6 +326,7 @@ const Roulette = {
                         <span class="chip chip--ink">Niveau ${escape(donjon.niveau)}</span>
                         <span class="chip chip--gold">${icon('crown')}${bossName}</span>
                         ${donjon.zone ? `<span class="chip">${icon('pin')}${escape(Common.format.cleanText(donjon.zone))}</span>` : ''}
+                        ${donjon.position ? `<span class="chip">[${escape(donjon.position)}]</span>` : ''}
                     </div>
                 `}
             </div>
@@ -195,19 +338,87 @@ const Roulette = {
 
     createActionButtons(isEasterEgg = false) {
         const { icon } = Common.dom;
+        const donjon = this.state.lastDonjon;
 
         let buttonsHTML = `
             <button type="button" class="btn btn--rose" data-action="reroll">${icon('dice')}Relancer</button>
         `;
 
-        if (!isEasterEgg) {
+        if (!isEasterEgg && donjon) {
             buttonsHTML += `
                 <button type="button" class="btn btn--dark" data-action="details">${icon('info')}Détails</button>
-                <a href="livre" class="btn btn--ghost">${icon('book')}Tous les donjons</a>
+                ${RouletteCore.travelCommand(donjon.position) ? `<button type="button" class="btn btn--ghost" data-action="travel" title="Copier la commande de voyage à coller dans le chat du jeu">${icon('pin')}Copier /travel</button>` : ''}
+                <button type="button" class="btn btn--ghost" data-action="done" aria-pressed="false"></button>
+                <button type="button" class="btn btn--ghost" data-action="share">${icon('share')}Partager</button>
             `;
         }
 
         this.elements.buttonContainer.innerHTML = buttonsHTML;
+        this.renderDoneButton();
+    },
+
+    renderDoneButton() {
+        const button = this.elements.buttonContainer?.querySelector('[data-action="done"]');
+        const donjon = this.state.lastDonjon;
+        if (!button || !donjon) return;
+
+        const isDone = Common.done.has(donjon.id);
+        button.setAttribute('aria-pressed', String(isDone));
+        button.classList.toggle('is-done', isDone);
+        button.innerHTML = `${Common.dom.icon('check')}${isDone ? 'Fait' : 'Marquer fait'}`;
+    },
+
+    /** L'URL reflète le dernier résultat : un rechargement ou un lien copié montre le même donjon. */
+    updateUrl() {
+        const url = new URL(window.location.href);
+        url.searchParams.set('min', this.state.minLevel);
+        url.searchParams.set('max', this.state.maxLevel);
+        if (this.state.lastDonjon) {
+            url.searchParams.set('donjon', this.state.lastDonjon.id);
+        } else {
+            url.searchParams.delete('donjon');
+        }
+        history.replaceState(null, '', url);
+    },
+
+    /** Partage natif sur mobile, copie du lien ailleurs. */
+    async share() {
+        const donjon = this.state.lastDonjon;
+        const url = window.location.href;
+        const text = donjon
+            ? `Écaflip a choisi : ${Common.format.cleanText(donjon.donjon)} (niveau ${donjon.niveau})`
+            : 'Roulette à donjons';
+
+        if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
+            try {
+                await navigator.share({ title: 'Roulette à donjons', text, url });
+                return;
+            } catch (e) {
+                if (e.name === 'AbortError') return;
+            }
+        }
+
+        Common.clipboard.copy(`${text} ${url}`, 'Lien du tirage copié');
+    },
+
+    renderHistory() {
+        if (!this.elements.history || !this.elements.historyList) return;
+
+        const { escape } = Common.dom;
+        const donjons = Store.getHistory(game)
+            .map((id) => dungeon.getDonjonById(id))
+            .filter(Boolean);
+
+        this.elements.history.hidden = donjons.length === 0;
+        this.elements.historyList.innerHTML = donjons.map((donjon) => `
+            <li>
+                <button type="button" class="history-item" data-donjon-id="${escape(donjon.id)}" aria-haspopup="dialog">
+                    <span class="dungeon-img"><img src="${escape(donjon.imageSource)}" alt="" loading="lazy" onerror="this.remove()"></span>
+                    <span class="history-name">${escape(Common.format.cleanText(donjon.donjon))}</span>
+                    <span class="level">${escape(donjon.niveau)}</span>
+                </button>
+            </li>
+        `).join('');
     },
 
     showLoadingState() {

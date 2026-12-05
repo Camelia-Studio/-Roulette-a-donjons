@@ -2,3 +2,8 @@
 .fleet/
 .idea/
 *.iml
+.claude/launch.json
+.impeccable/
+
+# Généré : site construit pour une release (npm run build).
+dist/

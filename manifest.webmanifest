@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Roulette à donjons",
+  "short_name": "Roulette",
+  "description": "Tirez au sort un donjon de Dofus selon la fourchette de niveaux de votre groupe.",
+  "lang": "fr",
+  "start_url": "./roulette",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf3ea",
+  "theme_color": "#fbf3ea",
+  "categories": ["games", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Lancer la roulette", "url": "./roulette", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Livre des donjons", "url": "./livre", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

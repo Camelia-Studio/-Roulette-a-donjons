@@ -46,7 +46,7 @@ include "partials/head.php";
                     <span class="field-label">Niveau minimum</span>
                     <span id="min-value" class="range-value">1</span>
                 </label>
-                <input type="range" name="min" id="min" class="range" value="1" min="1" max="189">
+                <input type="range" name="min" id="min" class="range" value="1" min="1" max="190">
             </div>
             <div class="range-row">
                 <label for="max">
@@ -72,14 +72,25 @@ include "partials/head.php";
             </div>
         </div>
 
-        <div class="notice">
-            <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
-            <p>Gardez au moins <strong>10 niveaux</strong> d'écart pour qu'Écaflip ait de quoi choisir.</p>
+        <div class="roller-options">
+            <p class="pool-count" id="pool-count" aria-live="polite">&nbsp;</p>
+            <label class="check">
+                <input type="checkbox" id="exclude-done">
+                <span>Écarter les donjons déjà faits <small id="done-count" class="muted"></small></span>
+            </label>
         </div>
 
-        <button type="submit" id="quoteButton" class="btn btn--rose btn--lg roller-submit">
-            <svg class="icon" aria-hidden="true"><use href="#i-dice"/></svg>M'en remettre à Écaflip
-        </button>
+        <div class="notice">
+            <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+            <p>Gardez au moins <strong>10 niveaux</strong> d'écart pour qu'Écaflip ait de quoi choisir. Vos réglages sont retenus pour la prochaine fois.</p>
+        </div>
+
+        <div class="roller-submit">
+            <button type="submit" id="quoteButton" class="btn btn--rose btn--lg">
+                <svg class="icon" aria-hidden="true"><use href="#i-dice"/></svg>M'en remettre à Écaflip
+            </button>
+            <p class="shortcut-hint">ou appuyez sur <kbd>R</kbd></p>
+        </div>
     </form>
 
     <!-- Résultat -->
@@ -88,6 +99,15 @@ include "partials/head.php";
             <div id="quoteGenius"></div>
             <div id="buttonContainer" class="result-actions"></div>
         </div>
+    </section>
+
+    <!-- Derniers tirages -->
+    <section id="history" class="section history" aria-labelledby="history-title" hidden>
+        <div class="history-head">
+            <h2 id="history-title" class="field-label">Derniers tirages</h2>
+            <button type="button" class="btn btn--ghost btn--sm" data-action="clear-history">Effacer</button>
+        </div>
+        <ol class="history-list" id="history-list"></ol>
     </section>
 
     <!-- Conseils -->
@@ -115,7 +135,7 @@ include "partials/head.php";
                 <span class="card-icon card-icon--leaf"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg></span>
                 <div>
                     <h3>Tous les détails</h3>
-                    <p>Ouvrez « Détails » pour voir la zone, la position, la clef et les succès.</p>
+                    <p>Ouvrez « Détails » pour la clef et les succès, ou copiez la commande <code>/travel</code> pour y aller.</p>
                 </div>
             </div>
         </div>
@@ -125,7 +145,7 @@ include "partials/head.php";
 <?php include 'partials/footer.php'; ?>
 
 <?php
-$scripts = ['js/game.js', 'js/data/donjons.js', 'js/modules/common.js', 'js/modules/roulette.js', 'js/roulette.js'];
+$scripts = ['js/game.js', 'js/data/donjons.js', 'js/modules/core.js', 'js/modules/store.js', 'js/modules/common.js', 'js/modules/roulette.js', 'js/roulette.js'];
 include 'partials/scripts.php';
 ?>
 </body>

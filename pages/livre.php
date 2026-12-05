@@ -16,7 +16,7 @@ include "partials/head.php";
         <div>
             <p class="eyebrow">Base de données</p>
             <h1>Livre <em>des donjons</em></h1>
-            <p class="lead">Tous les donjons du jeu, avec leur boss, leur zone, leur clef et leurs succès. Cherchez par nom, boss, zone ou même succès.</p>
+            <p class="lead">Tous les donjons du jeu, avec leur boss, leur zone, leur clef et leurs succès. Cherchez par nom, boss, zone ou même succès, et cochez ceux que vous avez déjà faits.</p>
         </div>
     </section>
 
@@ -36,6 +36,20 @@ include "partials/head.php";
             <option value="zone">Zone</option>
         </select>
 
+        <fieldset class="level-filter">
+            <legend class="sr-only">Niveaux</legend>
+            <span aria-hidden="true">Niv.</span>
+            <input type="number" id="level-min" min="1" max="200" inputmode="numeric" placeholder="1" aria-label="Niveau minimum">
+            <span aria-hidden="true">à</span>
+            <input type="number" id="level-max" min="1" max="200" inputmode="numeric" placeholder="200" aria-label="Niveau maximum">
+        </fieldset>
+
+        <select id="status-select" class="select" aria-label="Filtrer par progression">
+            <option value="all">Tous</option>
+            <option value="todo">À faire</option>
+            <option value="done">Faits</option>
+        </select>
+
         <select id="game" class="select" aria-label="Jeu"></select>
 
         <button type="button" class="btn btn--ghost" data-action="export" title="Exporter les donjons affichés au format JSON">
@@ -45,10 +59,10 @@ include "partials/head.php";
 
     <p class="counter" id="counter-text" aria-live="polite"></p>
 
-    <!-- Liste des donjons -->
-    <ul class="dungeons" id="notebook_ul">
-        <li class="empty">Chargement des donjons…</li>
-    </ul>
+    <!-- Liste des donjons, regroupée par tranche de niveaux ou par zone selon le tri -->
+    <div id="notebook" class="notebook">
+        <p class="empty">Chargement des donjons…</p>
+    </div>
 
     <img src="img/ui/aisling.png" alt="" class="mascot">
 </main>
@@ -56,7 +70,7 @@ include "partials/head.php";
 <?php include 'partials/footer.php'; ?>
 
 <?php
-$scripts = ['js/game.js', 'js/data/donjons.js', 'js/modules/common.js', 'js/modules/livre.js', 'js/livre.js'];
+$scripts = ['js/game.js', 'js/data/donjons.js', 'js/modules/core.js', 'js/modules/store.js', 'js/modules/common.js', 'js/modules/livre.js', 'js/livre.js'];
 include 'partials/scripts.php';
 ?>
 </body>

@@ -1,0 +1,17 @@
+{
+  "name": "roulette-a-donjons",
+  "private": true,
+  "description": "Tirage au sort d'un donjon de Dofus selon une fourchette de niveaux.",
+  "license": "CC-BY-NC-SA-4.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "fonts": "node scripts/fonts.mjs",
+    "build": "node scripts/build.mjs",
+    "sync": "node scripts/sync-dofusdb.mjs",
+    "sync:check": "node scripts/sync-dofusdb.mjs --check"
+  }
+}

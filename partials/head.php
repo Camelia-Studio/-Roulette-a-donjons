@@ -3,8 +3,15 @@ $pageName = $pageName ?? 'Accueil';
 $description = $description ?? 'Outil pour tirer au sort un donjon du jeu Dofus dans la fourchette de niveaux sélectionnée. Créé par Camélia Studio pour la guilde La Compagnie de Sufokia.';
 $keywords = $keywords ?? 'dofus, donjon, roulette, écaflip, hasard, guilde, mmorpg';
 $author = $author ?? 'Camélia Studio - CILA';
-$url = ($_SERVER['REQUEST_SCHEME'] ?? 'https') . '://' . ($_SERVER['HTTP_HOST'] ?? '') . ($_SERVER['REQUEST_URI'] ?? '');
 $title = $title ?? 'Roulette à donjons - Laissez Écaflip vous guider !';
+
+// Adresse publique du site : URL canonique et images des aperçus de partage doivent être absolues.
+$siteUrl = 'https://cila.camelia-studio.org/roulette-donjons/';
+$slug = trim(preg_replace('#[^a-zA-Z0-9/\-_]#', '', $_GET['p'] ?? ''), '/');
+$isHome = $slug === '' || $slug === 'home';
+$isNotFound = http_response_code() === 404;
+$canonical = $siteUrl . ($isHome ? '' : $slug);
+$shareImage = $siteUrl . 'icons/icon-512.png';
 ?>
 <head>
     <meta charset="UTF-8">
@@ -16,24 +23,55 @@ $title = $title ?? 'Roulette à donjons - Laissez Écaflip vous guider !';
     <meta name="description" content="<?= htmlspecialchars($description) ?>">
     <meta name="keywords" content="<?= htmlspecialchars($keywords) ?>">
     <meta name="author" content="<?= htmlspecialchars($author) ?>">
+<?php if ($isNotFound): ?>
+    <meta name="robots" content="noindex">
+<?php else: ?>
+    <link rel="canonical" href="<?= htmlspecialchars($canonical) ?>">
+<?php endif; ?>
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Camélia Studio">
     <meta property="og:locale" content="fr_FR">
-    <meta property="og:url" content="<?= htmlspecialchars($url) ?>">
+    <meta property="og:url" content="<?= htmlspecialchars($canonical) ?>">
     <meta property="og:title" content="<?= htmlspecialchars($title) ?>">
     <meta property="og:description" content="<?= htmlspecialchars($description) ?>">
-    <meta property="og:image" content="img/ui/logo_ecaflip.png">
+    <meta property="og:image" content="<?= htmlspecialchars($shareImage) ?>">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="Écaflip, le dieu de la chance">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="<?= htmlspecialchars($title) ?>">
     <meta name="twitter:description" content="<?= htmlspecialchars($description) ?>">
-    <meta name="twitter:image" content="img/ui/logo_ecaflip.png">
+    <meta name="twitter:image" content="<?= htmlspecialchars($shareImage) ?>">
 
-    <!-- Favicon -->
+<?php if ($isHome): ?>
+    <!-- Données structurées : l'outil vu par les moteurs de recherche -->
+    <script type="application/ld+json">
+    <?= json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'WebApplication',
+        'name' => 'Roulette à donjons',
+        'url' => $siteUrl,
+        'description' => $description,
+        'applicationCategory' => 'GameApplication',
+        'operatingSystem' => 'Tous',
+        'inLanguage' => 'fr',
+        'isAccessibleForFree' => true,
+        'image' => $shareImage,
+        'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'EUR'],
+        'publisher' => ['@type' => 'Organization', 'name' => 'Camélia Studio'],
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) ?>
+
+    </script>
+<?php endif; ?>
+
+    <!-- Favicon et installation (PWA) -->
     <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
 
     <!-- Thème posé avant le premier rendu : localStorage -> préférence navigateur -> clair. -->
     <script>
@@ -49,9 +87,8 @@ $title = $title ?? 'Roulette à donjons - Laissez Écaflip vous guider !';
         }());
     </script>
 
-    <!-- Polices de la charte Camélia Studio -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..900&family=Fraunces:opsz,wght@9..144,600..800&display=swap" rel="stylesheet">
+    <!-- Polices de la charte Camélia Studio, servies par le site (voir scripts/fonts.mjs) -->
+    <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
 </head>
