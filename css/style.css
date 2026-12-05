@@ -1478,10 +1478,11 @@ kbd {
     place-items: center;
     width: 2.25rem;
     height: 2.25rem;
-    border: 1px dashed var(--line-strong);
+    /* Icône et bord en --muted : contraste d'au moins 3:1 pour un bouton (WCAG 1.4.11). */
+    border: 1px dashed var(--muted);
     border-radius: 50%;
     background: var(--surface);
-    color: var(--line-strong);
+    color: var(--muted);
     transition: background-color 0.15s, color 0.15s, border-color 0.15s;
 }
 

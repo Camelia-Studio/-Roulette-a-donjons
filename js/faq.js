@@ -8,15 +8,18 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (!searchInput) return;
 
+    /** Comme dans le livre : sans accents ni majuscules (« echap » trouve « Échap »). */
+    const normalize = (text) => text.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
     function searchFAQ() {
-        const searchTerm = searchInput.value.trim().toLowerCase();
+        const searchTerm = normalize(searchInput.value.trim());
         let hasVisibleItems = false;
 
         categories.forEach((category) => {
             let categoryHasVisible = false;
 
             category.querySelectorAll('.faq-item').forEach((item) => {
-                const searchText = ((item.dataset.keywords || '') + ' ' + item.textContent).toLowerCase();
+                const searchText = normalize((item.dataset.keywords || '') + ' ' + item.textContent);
                 const isVisible = searchTerm === '' || searchText.includes(searchTerm);
 
                 item.hidden = !isVisible;

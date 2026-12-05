@@ -11,7 +11,39 @@ $slug = trim(preg_replace('#[^a-zA-Z0-9/\-_]#', '', $_GET['p'] ?? ''), '/');
 $isHome = $slug === '' || $slug === 'home';
 $isNotFound = http_response_code() === 404;
 $canonical = $siteUrl . ($isHome ? '' : $slug);
+$shareUrl = $canonical;
 $shareImage = $siteUrl . 'icons/icon-512.png';
+$shareImageSize = [512, 512];
+$shareImageAlt = 'Écaflip, le dieu de la chance';
+
+// Lien de tirage partagé (roulette?donjon=…) : l'aperçu (Discord, réseaux…) montre le donjon tiré.
+$shared = null;
+if ($slug === 'roulette' && is_string($_GET['donjon'] ?? null)) {
+    $sharedGame = preg_replace('/[^a-z0-9_-]/', '', strtolower(is_string($_GET['game'] ?? null) ? $_GET['game'] : '')) ?: 'dofus';
+    $dataFile = __DIR__ . '/../datas/' . $sharedGame . '.json';
+    $gameData = is_file($dataFile) ? json_decode(file_get_contents($dataFile), true) : null;
+    foreach ($gameData['donjons'] ?? [] as $candidate) {
+        if ((string) ($candidate['id'] ?? '') === $_GET['donjon']) {
+            $shared = $candidate;
+            break;
+        }
+    }
+}
+
+if ($shared) {
+    $title = 'Écaflip a choisi : ' . $shared['donjon'];
+    $description = 'Niveau ' . $shared['niveau'] . ' · Boss : ' . $shared['boss']
+        . (!empty($shared['zone']) ? ' · ' . $shared['zone'] : '')
+        . '. Laissez Écaflip tirer au sort votre prochain donjon de Dofus.';
+    $shareUrl = $canonical . '?' . http_build_query(array_intersect_key($_GET, array_flip(['game', 'min', 'max', 'donjon'])));
+    $shareImageAlt = $shared['boss'];
+
+    $imageFile = __DIR__ . '/../' . ($shared['imageSource'] ?? '');
+    if (!empty($shared['imageSource']) && is_file($imageFile)) {
+        $shareImage = $siteUrl . $shared['imageSource'];
+        $shareImageSize = array_slice(getimagesize($imageFile) ?: [512, 512], 0, 2);
+    }
+}
 ?>
 <head>
     <meta charset="UTF-8">
@@ -33,13 +65,13 @@ $shareImage = $siteUrl . 'icons/icon-512.png';
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Camélia Studio">
     <meta property="og:locale" content="fr_FR">
-    <meta property="og:url" content="<?= htmlspecialchars($canonical) ?>">
+    <meta property="og:url" content="<?= htmlspecialchars($shareUrl) ?>">
     <meta property="og:title" content="<?= htmlspecialchars($title) ?>">
     <meta property="og:description" content="<?= htmlspecialchars($description) ?>">
     <meta property="og:image" content="<?= htmlspecialchars($shareImage) ?>">
-    <meta property="og:image:width" content="512">
-    <meta property="og:image:height" content="512">
-    <meta property="og:image:alt" content="Écaflip, le dieu de la chance">
+    <meta property="og:image:width" content="<?= (int) $shareImageSize[0] ?>">
+    <meta property="og:image:height" content="<?= (int) $shareImageSize[1] ?>">
+    <meta property="og:image:alt" content="<?= htmlspecialchars($shareImageAlt) ?>">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary">
