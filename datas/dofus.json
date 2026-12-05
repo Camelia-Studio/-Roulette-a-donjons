@@ -2,7 +2,7 @@
   "config": {
     "niveauMin": 1,
     "niveauMax": 200,
-    "version": "3.2",
+    "version": "3.7",
     "displayName": "Dofus",
     "editor": "Ankama Games"
   },
@@ -29,9 +29,10 @@
       "niveau": 150
     }
   ],
-  "donjons":  [
+  "donjons": [
     {
       "id": "1",
+      "dofusdbId": 90,
       "donjon": "Crypte de Kardorim",
       "boss": "Kardorim",
       "imageSource": "img/boss/dofus/1.png",
@@ -48,6 +49,7 @@
     },
     {
       "id": "2",
+      "dofusdbId": 8,
       "donjon": "Grange du Tournesol Affamé",
       "boss": "Tournesol Affamé",
       "imageSource": "img/boss/dofus/2.png",
@@ -64,15 +66,16 @@
     },
     {
       "id": "3",
+      "dofusdbId": 19,
       "donjon": "Château Ensablé",
-      "boss": "Mob l'Eponge",
+      "boss": "Mob l'Éponge",
       "imageSource": "img/boss/dofus/3.png",
       "niveau": 20,
       "zone": "Astrub",
       "position": "13,-28",
       "clef": "Clef du Château Ensablé",
       "succes": [
-        "Anachorète",
+        "Misanthrope",
         "Versatile",
         "Duo",
         "Spécial"
@@ -80,6 +83,7 @@
     },
     {
       "id": "4",
+      "dofusdbId": 1,
       "donjon": "Cour du Bouftou Royal",
       "boss": "Bouftou Royal",
       "imageSource": "img/boss/dofus/4.png",
@@ -88,7 +92,7 @@
       "position": "2,-34",
       "clef": "Clef de la Cour du Bouftou Royal",
       "succes": [
-        "Pusillanime",
+        "Prudent",
         "Blitzkrieg",
         "Duo",
         "Spécial"
@@ -96,6 +100,7 @@
     },
     {
       "id": "5",
+      "dofusdbId": 45,
       "donjon": "Donjon des Scarafeuilles",
       "boss": "Scarabosse Doré",
       "imageSource": "img/boss/dofus/5.png",
@@ -105,13 +110,14 @@
       "clef": "Clef du Donjon des Scarafeuilles",
       "succes": [
         "Zombie",
-        "Mains Propres",
+        "Mains propres",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "6",
+      "dofusdbId": 48,
       "donjon": "Donjon des Tofus",
       "boss": "Batofu",
       "imageSource": "img/boss/dofus/6.png",
@@ -123,27 +129,31 @@
         "Statue",
         "Versatile",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "7",
+      "dofusdbId": 34,
       "donjon": "Maison Fantôme",
       "boss": "Boostache",
       "imageSource": "img/boss/dofus/7.png",
       "niveau": 40,
-      "zone": "Cania",
-      "position": "-13,41",
+      "zone": "Foire du Trool",
+      "position": "-13,-41",
       "clef": "Clef de la Maison Fantôme",
       "succes": [
-        "Anachorète",
         "Dernier",
+        "Misanthrope",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "8",
+      "dofusdbId": 47,
       "donjon": "Donjon des Squelettes",
       "boss": "Chafer Rōnin",
       "imageSource": "img/boss/dofus/8.png",
@@ -152,14 +162,16 @@
       "position": "10,15",
       "clef": "Clef du Donjon des Squelettes",
       "succes": [
-        "Nomade",
         "Premier",
+        "Nomade",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "9",
+      "dofusdbId": 88,
       "donjon": "Cache de Kankreblath",
       "boss": "Kankreblath",
       "imageSource": "img/boss/dofus/9.png",
@@ -171,11 +183,13 @@
         "Collant",
         "Dernier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "10",
+      "dofusdbId": 13,
       "donjon": "Donjon des Bworks",
       "boss": "Bworkette",
       "imageSource": "img/boss/dofus/10.png",
@@ -184,14 +198,16 @@
       "position": "-5,10",
       "clef": "Clef du Donjon des Bworks",
       "succes": [
-        "Anachorète",
+        "Misanthrope",
         "Premier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "11",
+      "dofusdbId": 21,
       "donjon": "Donjon des Forgerons",
       "boss": "Coffre des Forgerons",
       "imageSource": "img/boss/dofus/11.png",
@@ -200,14 +216,16 @@
       "position": "13,21",
       "clef": "Clef du Donjon des Forgerons",
       "succes": [
-        "Nomade",
         "Premier",
+        "Nomade",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "12",
+      "dofusdbId": 33,
       "donjon": "Donjon des Larves",
       "boss": "Shin Larve",
       "imageSource": "img/boss/dofus/12.png",
@@ -216,7 +234,7 @@
       "position": "-2,-5",
       "clef": "Il faut utiliser un Œuf de Larve Dorée",
       "succes": [
-        "Pusillanime",
+        "Prudent",
         "Versatile",
         "Duo",
         "Spécial"
@@ -224,6 +242,7 @@
     },
     {
       "id": "13",
+      "dofusdbId": 25,
       "donjon": "Grotte Hesque",
       "boss": "Corailleur Magistral",
       "imageSource": "img/boss/dofus/13.png",
@@ -235,11 +254,13 @@
         "Hardi",
         "Blitzkrieg",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "14",
+      "dofusdbId": 32,
       "donjon": "Nid du Kwakwa",
       "boss": "Kwakwa",
       "imageSource": "img/boss/dofus/14.png",
@@ -249,18 +270,20 @@
       "clef": "Clef du Nid du Kwakwa",
       "succes": [
         "Zombie",
-        "Mains Propres",
+        "Mains propres",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "16",
+      "dofusdbId": 52,
       "donjon": "Château du Wa Wabbit",
       "boss": "Wa Wabbit",
       "imageSource": "img/boss/dofus/16.png",
       "niveau": 60,
-      "zone": "Île de la Cawotte",
+      "zone": "Île des Wabbits",
       "position": "24,-13",
       "clef": "Clef du Château du Wa Wabbit",
       "succes": [
@@ -272,6 +295,7 @@
     },
     {
       "id": "17",
+      "dofusdbId": 27,
       "donjon": "Village Kanniboul",
       "boss": "Kanniboul Ebil",
       "imageSource": "img/boss/dofus/17.png",
@@ -280,62 +304,67 @@
       "position": "29,9",
       "clef": "Clef du Village Kanniboul",
       "succes": [
-        "Zombie",
         "Premier",
+        "Zombie",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "18",
+      "dofusdbId": 11,
       "donjon": "Clos des Blops",
       "boss": "Blops Royaux",
       "imageSource": "img/boss/dofus/18.png",
       "niveau": 60,
-      "zone": "Cania",
+      "zone": "Plaines de Cania",
       "position": "-7,-43",
       "clef": "Clef du Clos des Blops",
       "succes": [
+        "Prudent",
         "Duel",
-        "Pusillanime",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "19",
+      "dofusdbId": 24,
       "donjon": "Gelaxième Dimension",
       "boss": "Gelées Royales",
       "imageSource": "img/boss/dofus/19.png",
       "niveau": 60,
-      "zone": "La Gelaxième Dimension",
-      "position": "",
+      "zone": "Gelaxième dimension",
+      "position": "10,28",
       "clef": "Il faut manger une « Multigely » ce qui téléporte dedans le donjon",
       "succes": [
-        "Duel",
         "Collant",
+        "Duel",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "20",
+      "dofusdbId": 35,
       "donjon": "Laboratoire de Brumen Tinctorias",
-      "boss": "Brumen Tinctorias",
+      "boss": "Nelween",
       "imageSource": "img/boss/dofus/20.png",
       "niveau": 70,
-      "zone": "Sidimote",
+      "zone": "Landes de Sidimote",
       "position": "-27,17",
       "clef": "Clef du Laboratoire de Brumen Tinctorias",
       "succes": [
+        "Misanthrope",
         "Dernier",
-        "Anachorète",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "21",
+      "dofusdbId": 39,
       "donjon": "Cale de l'Arche d'Otomaï",
       "boss": "Gourlo le Terrible",
       "imageSource": "img/boss/dofus/21.png",
@@ -344,14 +373,16 @@
       "position": "-55,-4",
       "clef": "Clef de l'Arche d'Otomaï",
       "succes": [
-        "Premier",
         "Économe",
+        "Premier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "22",
+      "dofusdbId": 18,
       "donjon": "Pitons Rocheux des Craqueleurs",
       "boss": "Craqueleur Légendaire",
       "imageSource": "img/boss/dofus/22.png",
@@ -360,7 +391,7 @@
       "position": "-3,-7",
       "clef": "Clef des Pitons Rocheux des Craqueleurs",
       "succes": [
-        "Pusillanime",
+        "Prudent",
         "Premier",
         "Duo",
         "Spécial"
@@ -368,11 +399,12 @@
     },
     {
       "id": "24",
+      "dofusdbId": 17,
       "donjon": "Terrier du Wa Wabbit",
-      "boss": "Wa Wobbot",
+      "boss": "Wa Wobot",
       "imageSource": "img/boss/dofus/24.png",
       "niveau": 80,
-      "zone": "Île de la Cawotte",
+      "zone": "Île des Wabbits",
       "position": "28,-12",
       "clef": "Clef du Terrier du Wa Wabbit",
       "succes": [
@@ -384,22 +416,24 @@
     },
     {
       "id": "25",
+      "dofusdbId": 100,
       "donjon": "Cimetière des Mastodontes",
       "boss": "Mantiscore",
       "imageSource": "img/boss/dofus/25.png",
       "niveau": 80,
-      "zone": "Île de Saharach",
+      "zone": "Saharach",
       "position": "19,-61",
-      "clef": "Clef du Cimetière des Mastodontes",
+      "clef": "Clef du Cimetière des mastodontes",
       "succes": [
-        "Mains Propres",
         "Zombie",
+        "Mains Propres",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "26",
+      "dofusdbId": 89,
       "donjon": "Antre de la Reine Nyée",
       "boss": "Reine Nyée",
       "imageSource": "img/boss/dofus/26.png",
@@ -408,14 +442,16 @@
       "position": "-6,-15",
       "clef": "Clef de l'Antre de la Reine Nyée",
       "succes": [
-        "Premier",
         "Hardi",
+        "Premier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "27",
+      "dofusdbId": 9,
       "donjon": "Domaine Ancestral",
       "boss": "Abraknyde Ancestral",
       "imageSource": "img/boss/dofus/27.png",
@@ -424,14 +460,15 @@
       "position": "-9,-14",
       "clef": "Clef du Domaine Ancestral",
       "succes": [
-        "Nomade",
         "Premier",
+        "Nomade",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "28",
+      "dofusdbId": 91,
       "donjon": "Bateau du Chouque",
       "boss": "Le Chouque",
       "imageSource": "img/boss/dofus/28.png",
@@ -448,38 +485,43 @@
     },
     {
       "id": "29",
+      "dofusdbId": 105,
       "donjon": "Chapiteau des Magik Riktus",
       "boss": "Choudini",
       "imageSource": "img/boss/dofus/29.png",
       "niveau": 90,
-      "zone": "Sidimote",
+      "zone": "Landes de Sidimote",
       "position": "-22,12",
       "clef": "Clef du Chapiteau des Magik Riktus",
       "succes": [
         "Collant",
         "Hardi",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "30",
+      "dofusdbId": 6,
       "donjon": "Antre du Dragon Cochon",
       "boss": "Dragon Cochon",
       "imageSource": "img/boss/dofus/30.png",
       "niveau": 100,
-      "zone": "Amakna",
-      "position": "-1,33",
-      "clef": "Clef de l'Antre du Dragon Cochon",
+      "zone": "Labyrinthe du Dragon Cochon",
+      "position": "5,32",
+      "clef": "Clef du labyrinthe du Dragon Cochon",
       "succes": [
         "Hardi",
         "Versatile",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "31",
+      "dofusdbId": 30,
       "donjon": "Caverne du Koulosse",
       "boss": "Koulosse",
       "imageSource": "img/boss/dofus/31.png",
@@ -488,30 +530,33 @@
       "position": "-17,8",
       "clef": "Clef de la Caverne du Koulosse",
       "succes": [
+        "Mains propres",
         "Zombie",
-        "Mains Propres",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "32",
+      "dofusdbId": 15,
       "donjon": "Tanière du Meulou",
       "boss": "Meulou",
       "imageSource": "img/boss/dofus/32.png",
       "niveau": 100,
-      "zone": "Sidimote",
+      "zone": "Landes de Sidimote",
       "position": "-23,0",
       "clef": "Clef de la Tanière du Meulou",
       "succes": [
-        "Premier",
         "Hardi",
+        "Premier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "33",
+      "dofusdbId": 92,
       "donjon": "Arbre de Moon",
       "boss": "Moon",
       "imageSource": "img/boss/dofus/33.png",
@@ -520,46 +565,52 @@
       "position": "29,6",
       "clef": "Clef de l'Arbre de Moon",
       "succes": [
-        "Versatile",
         "Statue",
+        "Versatile",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "34",
+      "dofusdbId": 72,
       "donjon": "Théâtre de Dramak",
       "boss": "Maître des Pantins",
       "imageSource": "img/boss/dofus/34.png",
       "niveau": 100,
-      "zone": "Amakna",
+      "zone": "Îlots de la mer d'Asse",
       "position": "21,7",
       "clef": "Clef du Théâtre de Dramak",
       "succes": [
         "Statue",
-        "Mains Propres",
+        "Mains propres",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "35",
+      "dofusdbId": 77,
       "donjon": "Fabrique de Malléfisk",
       "boss": "Malléfisk",
       "imageSource": "img/boss/dofus/35.png",
       "niveau": 100,
-      "zone": "Énutrosor",
+      "zone": "Enutrosor",
       "position": "-6,-2",
       "clef": "Clef de la Fabrique de Malléfisk",
       "succes": [
         "Circulez",
         "Blitzkrieg",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "36",
+      "dofusdbId": 41,
       "donjon": "Goulet du Rasboul",
       "boss": "Silf le Rasboul Majeur",
       "imageSource": "img/boss/dofus/36.png",
@@ -576,13 +627,14 @@
     },
     {
       "id": "37",
+      "dofusdbId": 3,
       "donjon": "Bibliothèque du Maître Corbac",
       "boss": "Maître Corbac",
       "imageSource": "img/boss/dofus/37.png",
       "niveau": 110,
-      "zone": "Cania",
+      "zone": "Plaines de Cania",
       "position": "-15,-62",
-      "clef": "Clef de la Bibliothèque$ du Maître Corbac",
+      "clef": "Clef de la Bibliothèque du Maître Corbac",
       "succes": [
         "Collant",
         "Premier",
@@ -592,54 +644,59 @@
     },
     {
       "id": "40",
+      "dofusdbId": 93,
       "donjon": "Miausolée du Pounicheur",
       "boss": "Pounicheur",
       "imageSource": "img/boss/dofus/40.png",
       "niveau": 110,
-      "zone": "Écaflipus",
+      "zone": "Ecaflipus",
       "position": "3,-9",
       "clef": "Clef du Miausolée du Pounicheur",
       "succes": [
-        "Blitzkrieg",
         "Statue",
+        "Blitzkrieg",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "41",
+      "dofusdbId": 49,
       "donjon": "Antre du Blop Multicolore Royal",
       "boss": "Blop Multicolore Royal",
       "imageSource": "img/boss/dofus/41.png",
       "niveau": 120,
-      "zone": "Cania",
+      "zone": "Plaines de Cania",
       "position": "-7,-43",
       "clef": "Clef de l'antre du Blop Multicolore",
       "succes": [
         "Hardi",
         "Duel",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "42",
+      "dofusdbId": 4,
       "donjon": "Centre du Labyrinthe du Minotoror",
       "boss": "Minotoror",
       "imageSource": "img/boss/dofus/42.png",
       "niveau": 120,
       "zone": "Île du Minotoror",
-      "position": "-42,-17",
+      "position": "-38,-15",
       "clef": "Clef du Labyrinthe du Minotoror",
       "succes": [
-        "Anachorète",
-        "Mains Propres",
+        "Misanthrope",
+        "Mains propres",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "43",
+      "dofusdbId": 54,
       "donjon": "Serre du Royalmouth",
       "boss": "Royalmouth",
       "imageSource": "img/boss/dofus/43.png",
@@ -648,14 +705,15 @@
       "position": "-84,-49",
       "clef": "Clef de la serre du Royalmouth",
       "succes": [
-        "Mains Propres",
         "Premier",
+        "Mains propres",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "45",
+      "dofusdbId": 50,
       "donjon": "Tofulailler Royal",
       "boss": "Tofu Royal",
       "imageSource": "img/boss/dofus/45.png",
@@ -664,30 +722,33 @@
       "position": "5,6",
       "clef": "Clef Secrète du Tofulailler Royal",
       "succes": [
-        "Dernier",
         "Statue",
+        "Dernier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "46",
+      "dofusdbId": 7,
       "donjon": "Antre de Crocabulia",
       "boss": "Crocabulia",
       "imageSource": "img/boss/dofus/46.png",
       "niveau": 120,
       "zone": "Amakna",
-      "position": "-3,24",
+      "position": "-2,25",
       "clef": "Clef de l'Antre de Crocabulia",
       "succes": [
-        "Collant",
-        "Blitzkrieg",
+        "Statue",
+        "Versatile",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "47",
+      "dofusdbId": 46,
       "donjon": "Repaire de Skeunk",
       "boss": "Skeunk",
       "imageSource": "img/boss/dofus/47.png",
@@ -704,6 +765,7 @@
     },
     {
       "id": "48",
+      "dofusdbId": 85,
       "donjon": "Mégalithe de Fraktale",
       "boss": "Fraktale",
       "imageSource": "img/boss/dofus/48.png",
@@ -712,7 +774,7 @@
       "position": "7,3",
       "clef": "Clef du Mégalithe de Fraktale",
       "succes": [
-        "Anachorète",
+        "Misanthrope",
         "Blitzkrieg",
         "Duo",
         "Spécial"
@@ -720,38 +782,41 @@
     },
     {
       "id": "50",
+      "dofusdbId": 80,
       "donjon": "Volière de la Haute Truche",
       "boss": "Haute Truche",
       "imageSource": "img/boss/dofus/50.png",
       "niveau": 130,
-      "zone": "Cania",
+      "zone": "Plaines de Cania",
       "position": "-10,-44",
       "clef": "Clef de la Volière de la Haute Truche",
       "succes": [
-        "Premier",
         "Barbare",
+        "Premier",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "51",
+      "dofusdbId": 101,
       "donjon": "Caverne d'El Piko",
       "boss": "El Piko",
       "imageSource": "img/boss/dofus/51.png",
       "niveau": 130,
-      "zone": "Île de Saharach",
+      "zone": "Saharach",
       "position": "15,-65",
       "clef": "Clef de la Caverne d'El Piko",
       "succes": [
-        "Blitzkrieg",
         "Duel",
+        "Blitzkrieg",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "52",
+      "dofusdbId": 81,
       "donjon": "Ring du Capitaine Ekarlatte",
       "boss": "Capitaine Ekarlatte",
       "imageSource": "img/boss/dofus/52.png",
@@ -760,14 +825,16 @@
       "position": "6,3",
       "clef": "Clef du Ring du Capitaine Ekarlatte",
       "succes": [
-        "Focus",
         "Statue",
+        "Focus",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "54",
+      "dofusdbId": 10,
       "donjon": "Clairière du Chêne Mou",
       "boss": "Chêne Mou",
       "imageSource": "img/boss/dofus/54.png",
@@ -784,6 +851,7 @@
     },
     {
       "id": "55",
+      "dofusdbId": 51,
       "donjon": "Laboratoire du Tynril",
       "boss": "Tynrils",
       "imageSource": "img/boss/dofus/55.png",
@@ -792,14 +860,15 @@
       "position": "-53,20",
       "clef": "Clef du Laboratoire du Tynril",
       "succes": [
-        "Intouchable",
         "Zombie",
+        "Intouchable",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "57",
+      "dofusdbId": 55,
       "donjon": "Excavation du Mansot Royal",
       "boss": "Mansot Royal",
       "imageSource": "img/boss/dofus/57.png",
@@ -808,14 +877,16 @@
       "position": "-64,-55",
       "clef": "Clef Mansot",
       "succes": [
-        "Dernier",
         "Collant",
+        "Dernier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "58",
+      "dofusdbId": 56,
       "donjon": "Épave du Grolandais violent",
       "boss": "Ben le Ripate",
       "imageSource": "img/boss/dofus/58.png",
@@ -824,21 +895,23 @@
       "position": "-60,-84",
       "clef": "Clef du Grolandais violent",
       "succes": [
-        "Circulez",
         "Statue",
+        "Circulez",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "59",
+      "dofusdbId": 44,
       "donjon": "Repaire de Sphincter Cell",
       "boss": "Sphincter Cell",
       "imageSource": "img/boss/dofus/59.png",
       "niveau": 150,
       "zone": "Amakna",
-      "position": "5,-8",
-      "clef": "Clef du Donjon du Repaire de Sphincter Cell",
+      "position": "3,-6",
+      "clef": "Clef du Repaire de Sphincter Cell",
       "succes": [
         "Hardi",
         "Dernier",
@@ -848,6 +921,7 @@
     },
     {
       "id": "60",
+      "dofusdbId": 28,
       "donjon": "Canopée du Kimbo",
       "boss": "Kimbo",
       "imageSource": "img/boss/dofus/60.png",
@@ -856,21 +930,22 @@
       "position": "-54,16",
       "clef": "Clef de la Canopée du Kimbo",
       "succes": [
-        "Statue",
         "Premier",
+        "Statue",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "61",
+      "dofusdbId": 53,
       "donjon": "Salle du Minotot",
       "boss": "Minotot",
       "imageSource": "img/boss/dofus/61.png",
       "niveau": 160,
       "zone": "Île du Minotoror",
-      "position": "-42,-17",
-      "clef": "Clef de la Salle du Minotot",
+      "position": "-39,-11",
+      "clef": "Clef de la salle du Minotot",
       "succes": [
         "Circulez",
         "Premier",
@@ -880,13 +955,14 @@
     },
     {
       "id": "62",
+      "dofusdbId": 57,
       "donjon": "Hypogée de l'Obsidiantre",
       "boss": "Obsidiantre",
       "imageSource": "img/boss/dofus/62.png",
       "niveau": 160,
       "zone": "Île de Frigost",
       "position": "-71,-83",
-      "clef": "Clef de l'Hypogée de l'Obsidiantre",
+      "clef": "Clef de l'hypogée de l'Obsidiantre",
       "succes": [
         "Premier",
         "Statue",
@@ -896,70 +972,81 @@
     },
     {
       "id": "63",
+      "dofusdbId": 75,
       "donjon": "Grotte de Kanigroula",
       "boss": "Kanigroula",
       "imageSource": "img/boss/dofus/63.png",
       "niveau": 160,
-      "zone": "Cania",
+      "zone": "Plaines de Cania",
       "position": "-5,-54",
       "clef": "Clef de la Grotte de Kanigroula",
       "succes": [
-        "Premier",
         "Hardi",
+        "Premier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "64",
+      "dofusdbId": 94,
       "donjon": "Plateau de Ush",
       "boss": "Ush Galesh",
       "imageSource": "img/boss/dofus/64.png",
       "niveau": 160,
-      "zone": "Écaflipus",
+      "zone": "Ecaflipus",
       "position": "7,-3",
       "clef": "Clef du Plateau de Ush",
       "succes": [
-        "Premier",
         "Zombie",
+        "Premier",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "65",
+      "dofusdbId": 58,
       "donjon": "Tanière Givrefoux",
       "boss": "Tengu Givrefoux",
       "imageSource": "img/boss/dofus/65.png",
       "niveau": 170,
       "zone": "Île de Frigost",
-      "position": "-80,-75",
+      "position": "-76,-75",
       "clef": "Clef de la Tanière Givrefoux",
       "succes": [
         "Premier",
         "Statue",
+        "Statue",
+        "Dernier",
         "Duo",
-        "Spécial"
+        "Duo",
+        "Spécial",
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "66",
+      "dofusdbId": 102,
       "donjon": "Boyau du Père Ver",
       "boss": "Père Ver",
       "imageSource": "img/boss/dofus/66.png",
       "niveau": 170,
-      "zone": "Île de Saharach",
+      "zone": "Saharach",
       "position": "7,-70",
-      "clef": "Clef du Boyeau du Père Ver",
+      "clef": "Clef du Boyau du Père Ver",
       "succes": [
-        "Premier",
         "Zombie",
+        "Premier",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "67",
+      "dofusdbId": 86,
       "donjon": "Horologium de XLII",
       "boss": "XLII",
       "imageSource": "img/boss/dofus/67.png",
@@ -968,14 +1055,15 @@
       "position": "7,-2",
       "clef": "Clef de l'Horologium de XLII",
       "succes": [
-        "Barbare",
         "Collant",
+        "Barbare",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "68",
+      "dofusdbId": 59,
       "donjon": "Antre du Korriandre",
       "boss": "Korriandre",
       "imageSource": "img/boss/dofus/68.png",
@@ -993,8 +1081,8 @@
     {
       "id": "69",
       "dofusdbId": 31,
-      "donjon": "Antre du Kralamour Géant",
-      "boss": "Kralamour Géant",
+      "donjon": "Antre du Kralamoure Géant",
+      "boss": "Kralamoure Géant",
       "imageSource": "img/boss/dofus/69.png",
       "niveau": 180,
       "zone": "Île d'Otomaï",
@@ -1004,16 +1092,18 @@
         "Nomade",
         "Blitzkrieg",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "70",
+      "dofusdbId": 14,
       "donjon": "Grotte du Bworker",
       "boss": "Bworker",
       "imageSource": "img/boss/dofus/70.png",
       "niveau": 180,
-      "zone": "Sidimote",
+      "zone": "Landes de Sidimote",
       "position": "-15,14",
       "clef": "Clef de la Grotte du Bworker",
       "succes": [
@@ -1025,22 +1115,25 @@
     },
     {
       "id": "71",
+      "dofusdbId": 22,
       "donjon": "Temple du Grand Ougah",
       "boss": "Ougah",
       "imageSource": "img/boss/dofus/71.png",
       "niveau": 180,
-      "zone": "Sidimote",
+      "zone": "Landes de Sidimote",
       "position": "-9,29",
       "clef": "Clef du Temple du Grand Ougah",
       "succes": [
         "Collant",
         "Dernier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "72",
+      "dofusdbId": 82,
       "donjon": "Cave du Toxoliath",
       "boss": "Toxoliath",
       "imageSource": "img/boss/dofus/72.png",
@@ -1049,14 +1142,15 @@
       "position": "8,8",
       "clef": "Clef de la Cave du Toxoliath",
       "succes": [
+        "Misanthrope",
         "Circulez",
-        "Anachorète",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "73",
+      "dofusdbId": 60,
       "donjon": "Cavernes du Kolosso",
       "boss": "Kolosso",
       "imageSource": "img/boss/dofus/73.png",
@@ -1065,7 +1159,6 @@
       "position": "-61,-69",
       "clef": "Clef des cavernes du Kolosso",
       "succes": [
-        "Dernier",
         "Premier",
         "Duo",
         "Spécial"
@@ -1090,22 +1183,24 @@
     {
       "id": "75",
       "dofusdbId": 62,
-      "donjon": "Mine de Sakaï",
-      "boss": "N (dans nos cœurs ça reste N, nique Grollum)",
+      "donjon": "Donjon de la mine de Sakaï",
+      "boss": "Grolloum",
       "imageSource": "img/boss/dofus/75.png",
       "niveau": 190,
-      "zone": "Île de Frigost",
+      "zone": "Île de Sakaï",
       "position": "-52,-45",
-      "clef": "Clef de la Mine de Sakaï",
+      "clef": "Clef de la mine de Sakaï",
       "succes": [
         "Versatile",
         "Blitzkrieg",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "76",
+      "dofusdbId": 61,
       "donjon": "Antichambre des Gloursons",
       "boss": "Glourséleste",
       "imageSource": "img/boss/dofus/76.png",
@@ -1117,32 +1212,36 @@
         "Premier",
         "Collant",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "77",
+      "dofusdbId": 74,
       "donjon": "Pyramide d'Ombre",
       "boss": "Ombre",
       "imageSource": "img/boss/dofus/77.png",
       "niveau": 190,
       "zone": "Dimension Obscure",
-      "position": "6,13",
-      "clef": "",
+      "position": "5,9",
+      "clef": "Clef de la Pyramide d'Ombre",
       "succes": [
-        "Premier",
         "Collant",
+        "Premier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "78",
+      "dofusdbId": 104,
       "donjon": "Camp du Comte Razof",
       "boss": "Comte Razof",
       "imageSource": "img/boss/dofus/78.png",
       "niveau": 190,
-      "zone": "Île de Nimotopia",
+      "zone": "Nimotopia",
       "position": "-68,30",
       "clef": "Clef du Camp du Comte Razof",
       "succes": [
@@ -1154,138 +1253,155 @@
     },
     {
       "id": "79",
+      "dofusdbId": 69,
       "donjon": "Forgefroide de Missiz Frizz",
       "boss": "Missiz Frizz",
       "imageSource": "img/boss/dofus/79.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Île de Frigost",
-      "position": "-70,-81",
+      "position": "-71,-88",
       "clef": "Clef de la Forgefroide de Missiz Frizz",
       "succes": [
-        "Nomade",
         "Collant",
+        "Nomade",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "80",
+      "dofusdbId": 67,
       "donjon": "Transporteur de Sylargh",
       "boss": "Sylargh",
       "imageSource": "img/boss/dofus/80.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Île de Frigost",
-      "position": "-53,-84",
+      "position": "-52,-87",
       "clef": "Clef du Transporteur de Sylargh",
       "succes": [
-        "Anachorète",
+        "Misanthrope",
         "Barbare",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "81",
+      "dofusdbId": 68,
       "donjon": "Salons privés de Klime",
       "boss": "Klime",
       "imageSource": "img/boss/dofus/81.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Île de Frigost",
-      "position": "-63,-86",
+      "position": "-63,-93",
       "clef": "Clef des Salons privés de Klime",
       "succes": [
-        "Pusillanime",
+        "Prudent",
         "Nomade",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "82",
+      "dofusdbId": 70,
       "donjon": "Laboratoire de Nileza",
       "boss": "Nileza",
       "imageSource": "img/boss/dofus/82.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Île de Frigost",
-      "position": "-61,-74",
+      "position": "-59,-74",
       "clef": "Clef du Laboratoire de Nileza",
       "succes": [
-        "Pusillanime",
+        "Prudent",
         "Dernier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "83",
-      "donjon": "Donjon du Comte",
+      "dofusdbId": 71,
+      "donjon": "Donjon du Comte Harebourg",
       "boss": "Comte Harebourg",
       "imageSource": "img/boss/dofus/83.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Île de Frigost",
-      "position": "-61,-79",
+      "position": "-59,-89",
       "clef": "Clef du Donjon du Comte Harebourg",
       "succes": [
-        "Versatile",
         "Statue",
+        "Versatile",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "84",
+      "dofusdbId": 73,
       "donjon": "Aquadôme de Merkator",
       "boss": "Merkator",
       "imageSource": "img/boss/dofus/84.png",
-      "niveau": 190,
-      "zone": "Sufokia",
-      "position": "21,18",
+      "niveau": 200,
+      "zone": "Baie de Sufokia",
+      "position": "22,30",
       "clef": "Clef de l'Aquadôme de Merkator",
       "succes": [
-        "Dernier",
         "Mystique",
+        "Dernier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "85",
+      "dofusdbId": 76,
       "donjon": "Palais du roi Nidas",
-      "boss": "roi Nidas",
+      "boss": "Roi Nidas",
       "imageSource": "img/boss/dofus/85.png",
-      "niveau": 190,
-      "zone": "Énutrosor",
+      "niveau": 200,
+      "zone": "Enutrosor",
       "position": "-5,-5",
       "clef": "Clef du Palais du roi Nidas",
       "succes": [
-        "Premier",
+        "Trio",
         "Statue",
-        "Duo",
-        "Spécial"
+        "Premier",
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "86",
+      "dofusdbId": 83,
       "donjon": "Trône de la Cour Sombre",
       "boss": "Reine des Voleurs",
       "imageSource": "img/boss/dofus/86.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Srambad",
       "position": "8,-4",
       "clef": "Clef du Trône de la Cour Sombre",
       "succes": [
-        "Premier",
-        "Collant",
         "Trio",
-        "Spécial"
+        "Collant",
+        "Premier",
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "87",
+      "dofusdbId": 84,
       "donjon": "Ventre de la Baleine",
       "boss": "Protozorreur",
       "imageSource": "img/boss/dofus/87.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Île de Frigost",
       "position": "-85,-59",
       "clef": "Clef du Ventre de la Baleine",
@@ -1298,182 +1414,203 @@
     },
     {
       "id": "88",
+      "dofusdbId": 87,
       "donjon": "Œil de Vortex",
       "boss": "Vortex",
       "imageSource": "img/boss/dofus/88.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Xélorium",
       "position": "7,-7",
       "clef": "Clef de l'Œil de Vortex",
       "succes": [
-        "Focus",
-        "Hardi",
         "Trio",
+        "Hardi",
+        "Focus",
         "Spécial"
       ]
     },
     {
       "id": "89",
+      "dofusdbId": 95,
       "donjon": "Défi du Chalœil",
       "boss": "Chalœil",
       "imageSource": "img/boss/dofus/89.png",
-      "niveau": 190,
-      "zone": "Écaflipus",
+      "niveau": 200,
+      "zone": "Ecaflipus",
       "position": "-9,-22",
       "clef": "Clef du Défi du Chalœil",
       "succes": [
         "Liberté",
-        "Pusillanime",
+        "Prudent",
         "Trio",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "90",
-      "donjon": "Vaisseau du Capitaine Méno",
-      "boss": "Capitaine Méno",
+      "dofusdbId": 97,
+      "donjon": "Vaisseau du Capitaine Meno",
+      "boss": "Capitaine Meno",
       "imageSource": "img/boss/dofus/90.png",
-      "niveau": 190,
-      "zone": "Sufokia",
+      "niveau": 200,
+      "zone": "Profondeurs de Sufokia",
       "position": "24,27",
-      "clef": "Clef du Vaisseau du Capitaine Méno",
+      "clef": "Clef du Vaisseau du Capitaine Meno",
       "succes": [
         "Blitzkrieg",
-        "Pusillanime",
+        "Prudent",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "91",
+      "dofusdbId": 98,
       "donjon": "Temple de Koutoulou",
-      "boss": "Koutoulou",
+      "boss": "Larve de Koutoulou",
       "imageSource": "img/boss/dofus/91.png",
-      "niveau": 190,
-      "zone": "Sufokia",
+      "niveau": 200,
+      "zone": "Profondeurs de Sufokia",
       "position": "27,26",
       "clef": "Clef du Temple de Koutoulou",
       "succes": [
-        "Pusillanime",
+        "Prudent",
         "Hardi",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "92",
+      "dofusdbId": 99,
       "donjon": "Palais de Dantinéa",
       "boss": "Dantinéa",
       "imageSource": "img/boss/dofus/92.png",
-      "niveau": 190,
-      "zone": "Sufokia",
+      "niveau": 200,
+      "zone": "Profondeurs de Sufokia",
       "position": "19,26",
       "clef": "Clef du Palais de Dantinéa",
       "succes": [
-        "Dernier",
         "Statue",
+        "Dernier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "93",
-      "donjon": "Chambre de tal Kasha",
+      "dofusdbId": 103,
+      "donjon": "Chambre de Tal Kasha",
       "boss": "Tal Kasha",
       "imageSource": "img/boss/dofus/93.png",
-      "niveau": 190,
-      "zone": "Île de Saharach",
+      "niveau": 200,
+      "zone": "Saharach",
       "position": "12,-77",
       "clef": "Clef de la Chambre de Tal Kasha",
       "succes": [
-        "Focus",
         "Statue",
+        "Focus",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "94",
+      "dofusdbId": 106,
       "donjon": "Manoir des Katrepat",
       "boss": "Anerice la Shushess",
       "imageSource": "img/boss/dofus/94.png",
-      "niveau": 190,
-      "zone": "Sidimote",
+      "niveau": 200,
+      "zone": "Landes de Sidimote",
       "position": "-14,25",
       "clef": "Clef du Manoir des Katrepat",
       "succes": [
-        "Pusillanime",
+        "Prudent",
         "Premier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "95",
+      "dofusdbId": 107,
       "donjon": "Belvédère d'Ilyzaelle",
       "boss": "Ilyzaelle",
       "imageSource": "img/boss/dofus/95.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Île de Frigost",
-      "position": "-72,-77",
+      "position": "-73,-76",
       "clef": "Clef du Belvédère d'Ilyzaelle",
       "succes": [
-        "Liberté",
         "Focus",
+        "Liberté",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "96",
+      "dofusdbId": 109,
       "donjon": "Tour de Solar",
       "boss": "Solar",
       "imageSource": "img/boss/dofus/96.png",
-      "niveau": 190,
-      "zone": "Sidimote",
+      "niveau": 200,
+      "zone": "Landes de Sidimote",
       "position": "-31,15",
       "clef": "Clef de la Tour de Solar",
       "succes": [
         "Versatile",
         "Focus",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "97",
+      "dofusdbId": 108,
       "donjon": "Tour de Bethel",
       "boss": "Bethel Akarna",
       "imageSource": "img/boss/dofus/97.png",
-      "niveau": 190,
-      "zone": "Sufokia",
-      "position": "-48,-42",
+      "niveau": 200,
+      "zone": "Île de Frigost",
+      "position": "-48,-82",
       "clef": "Clef de la Tour de Bethel",
       "succes": [
-        "Mystique",
         "Zombie",
+        "Mystique",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "98",
+      "dofusdbId": 110,
       "donjon": "Brasserie du roi Dazak",
       "boss": "Dazak Martegel",
       "imageSource": "img/boss/dofus/98.png",
-      "niveau": 190,
+      "niveau": 200,
       "zone": "Île de Frigost",
       "position": "-62,-70",
       "clef": "Clef de la Brasserie du roi Dazak",
       "succes": [
-        "Premier",
         "Liberté",
+        "Premier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "101",
+      "dofusdbId": 115,
       "donjon": "Repaire du Kharnozor",
       "boss": "Kharnozor",
       "imageSource": "img/boss/dofus/101.png",
@@ -1490,59 +1627,65 @@
     },
     {
       "id": "102",
+      "dofusdbId": 114,
       "donjon": "Sanctuaire de Torkélonia",
       "boss": "Torkélonia",
       "imageSource": "img/boss/dofus/102.png",
-      "niveau": 190,
-      "zone": "Acrhipel des Écailles",
+      "niveau": 200,
+      "zone": "Archipel des Écailles",
       "position": "-84,-16",
       "clef": "Clef du Sanctuaire de Torkélonia",
       "succes": [
-        "Dernier",
         "Statue",
+        "Dernier",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "103",
+      "dofusdbId": 116,
       "donjon": "Épreuve de Draegnerys",
       "boss": "Draegnerys",
       "imageSource": "img/boss/dofus/103.png",
       "niveau": 70,
       "zone": "Amakna",
       "position": "-4,29",
-      "clef": "Clef du Sanctuaire de Torkélonia",
+      "clef": "Clef de l'Épreuve de Draegnerys",
       "succes": [
-        "Focus",
         "Hardi",
+        "Focus",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "104",
+      "dofusdbId": 118,
       "donjon": "Fers de la Tyrannie",
       "boss": "Servitude",
       "imageSource": "img/boss/dofus/104.png",
-      "niveau": 190,
-      "zone": "Éliocalypse",
+      "niveau": 200,
+      "zone": "Dimensions des Cavaliers",
       "position": "4,-3",
       "clef": "Clef des Fers de la Tyrannie",
       "succes": [
-        "Focus",
         "Versatile",
+        "Focus",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "105",
+      "dofusdbId": 119,
       "donjon": "Sentence de la Balance",
       "boss": "Misère",
       "imageSource": "img/boss/dofus/105.png",
-      "niveau": 190,
-      "zone": "Éliocalypse",
+      "niveau": 200,
+      "zone": "Dimensions des Cavaliers",
       "position": "1,0",
       "clef": "Clef de la Sentence de la Balance",
       "succes": [
@@ -1554,13 +1697,14 @@
     },
     {
       "id": "106",
-      "donjon": "Arbre de mort",
+      "dofusdbId": 117,
+      "donjon": "Arbre de Mort",
       "boss": "Corruption",
       "imageSource": "img/boss/dofus/106.png",
-      "niveau": 190,
-      "zone": "Éliocalypse",
+      "niveau": 200,
+      "zone": "Dimensions des Cavaliers",
       "position": "4,0",
-      "clef": "Clef de l'Arbre de mort",
+      "clef": "Clef de l'Arbre de Mort",
       "succes": [
         "Collant",
         "Mains Propres",
@@ -1570,54 +1714,59 @@
     },
     {
       "id": "107",
+      "dofusdbId": 120,
       "donjon": "Trône de Sang",
       "boss": "Guerre",
       "imageSource": "img/boss/dofus/107.png",
-      "niveau": 190,
-      "zone": "Éliocalypse",
+      "niveau": 200,
+      "zone": "Dimensions des Cavaliers",
       "position": "4,-3",
       "clef": "Clef du Trône de Sang",
       "succes": [
         "Zombie",
-        "Anachorète",
+        "Misanthrope",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "108",
+      "dofusdbId": 126,
       "donjon": "Atelier du Tanukouï San",
       "boss": "Tanukouï San",
       "imageSource": "img/boss/dofus/108.png",
       "niveau": 130,
-      "zone": "Terrdala",
+      "zone": "Île de Pandala",
       "position": "26,-24",
       "clef": "Clef de l'Atelier du Tanukouï San",
       "succes": [
         "Statue",
         "Versatile",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "109",
+      "dofusdbId": 125,
       "donjon": "Bambusaie de Damadrya",
-      "boss": "Dramadrya",
+      "boss": "Damadrya",
       "imageSource": "img/boss/dofus/109.png",
       "niveau": 110,
-      "zone": "Plantala",
+      "zone": "Île de Pandala",
       "position": "26,-30",
-      "clef": "Clef de Bambusaie de Damadrya",
+      "clef": "Clef de la Bambusaie de Damadrya",
       "succes": [
-        "Premier",
         "Hardi",
+        "Premier",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "110",
+      "dofusdbId": 136,
       "donjon": "Bataille de l'Aurore Pourpre",
       "boss": "L'Éternel Conflit",
       "imageSource": "img/boss/dofus/110.png",
@@ -1634,251 +1783,278 @@
     },
     {
       "id": "111",
+      "dofusdbId": 131,
       "donjon": "Demeure des Esprits",
       "boss": "Koumiho",
       "imageSource": "img/boss/dofus/111.png",
       "niveau": 170,
-      "zone": "Mont des Tombeaux",
-      "position": "27,-27",
+      "zone": "Île de Grobe",
+      "position": "39,-44",
       "clef": "Clef de la Demeure des Esprits",
       "succes": [
         "Premier",
         "Focus",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "112",
+      "dofusdbId": 122,
       "donjon": "Dojo du Vent",
       "boss": "Hanshi et Shihan",
       "imageSource": "img/boss/dofus/112.png",
       "niveau": 140,
-      "zone": "Aerdala",
+      "zone": "Île de Pandala",
       "position": "20,-37",
-      "clef": "Clef du Dojo du Vent",
+      "clef": "Clef du Dojo du vent",
       "succes": [
-        "Pusillanime",
         "Dernier",
+        "Prudent",
         "Duo",
-        "Spécial"
+        "Spécial",
+        "Compagnon"
       ]
     },
     {
       "id": "113",
-      "donjon": "Fabrique de Foux d'artifice",
+      "dofusdbId": 124,
+      "donjon": "Fabrique de foux d'artifice",
       "boss": "Founoroshi",
       "imageSource": "img/boss/dofus/113.png",
       "niveau": 140,
-      "zone": "Feudala",
+      "zone": "Île de Pandala",
       "position": "14,-32",
-      "clef": "Clef de la Fabrique de Foux d'artifice",
-      "succes": [
-        "Pusillanime",
-        "Collant",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "114",
-      "donjon": "Garde-manger du Rat Blanc",
-      "boss": "Rat Blanc",
-      "imageSource": "img/boss/dofus/114.png",
-      "niveau": 110,
-      "zone": "Canaux méphitiques",
-      "position": "-34,-59",
-      "clef": "Clef du Garde-manger du Rat Blanc",
-      "succes": [
-        "Premier",
-        "Hardi",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "115",
-      "donjon": "Sousouricière du Rat Noir",
-      "boss": "Rat Noir",
-      "imageSource": "img/boss/dofus/115.png",
-      "niveau": 110,
-      "zone": "Entrailles de Brâkmar",
-      "position": "-28,37",
-      "clef": "Clef de la Sousouricière du Rat Noir",
-      "succes": [
-        "Blitzkrieg",
-        "Hardi",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "116",
-      "donjon": "Mémoire d'Orukam",
-      "boss": "Roi Imagami",
-      "imageSource": "img/boss/dofus/116.png",
-      "niveau": 200,
-      "zone": "Royaume d'encre",
-      "position": "-3,-1",
-      "clef": "Clef de la Mémoire d'Orukam",
-      "succes": [
-        "Mains Propres",
-        "Hardi",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "117",
-      "donjon": "Souvenir d'Imagiro",
-      "boss": "Reine Amirukam",
-      "imageSource": "img/boss/dofus/117.png",
-      "niveau": 200,
-      "zone": "Royaume d'encre",
-      "position": "2,0",
-      "clef": "Clef du Souvenir d'Imagiro",
-      "succes": [
-        "Mains Propres",
-        "Pusillanime",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "118",
-      "donjon": "Vallée de la Dame des Eaux",
-      "boss": "Nagate",
-      "imageSource": "img/boss/dofus/118.png",
-      "niveau": 130,
-      "zone": "Akwadala",
-      "position": "22,-24",
-      "clef": "Clef de la Vallée de la Dame des Eaux",
-      "succes": [
-        "Nomade",
-        "Pusillanime",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "119",
-      "donjon": "Akadémie des Gobs",
-      "boss": "Directeur Grunob",
-      "imageSource": "img/boss/dofus/119.png",
-      "niveau": 40,
-      "zone": "Campement des Gobelins",
-      "position": "-5,3",
-      "clef": "Clef de l'Akadémie des Gobs",
-      "succes": [
-        "Nomade",
-        "Premier",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "120",
-      "donjon": "Tertre du long sommeil",
-      "boss": "Hell Mina",
-      "imageSource": "img/boss/dofus/120.png",
-      "niveau": 150,
-      "zone": "Dédale du Dark Vlad",
-      "position": "-3,19",
-      "clef": "Clef du Tertre du long sommeil",
-      "succes": [
-        "Dernier",
-        "Statue",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "121",
-      "donjon": "Bastion des Marteaux-Aigris",
-      "boss": "Barbéryl Clochecuivre",
-      "imageSource": "img/boss/dofus/121.png",
-      "niveau": 190,
-      "zone": "Galeries d'Ereboria",
-      "position": "32,-64",
-      "clef": "Clef du Bastion des Marteaux-Aigris",
-      "succes": [
-        "Dernier",
-        "Versatile",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "122",
-      "donjon": "Tombe du Shogun Tofugawa",
-      "boss": "Shogun Tofugawa",
-      "imageSource": "img/boss/dofus/122.png",
-      "niveau": 160,
-      "zone": "Cimetière de Grobe",
-      "position": "36,-44",
-      "clef": "Clef de la Tombe du Shogun Tofugawa",
-      "succes": [
-        "Premier",
-        "Hardi",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "123",
-      "donjon": "Chambre des maléfices",
-      "boss": "Belladone",
-      "imageSource": "img/boss/dofus/123.png",
-      "niveau": 190,
-      "zone": "Ephedrya",
-      "position": "29,-88",
-      "clef": "Clef de la Chambre des maléfices",
+      "clef": "Clef de la Fabrique de foux d'artifice",
       "succes": [
         "Collant",
-        "Mains Propres",
-        "Duo",
-        "Spécial"
-      ]
-    },
-    {
-      "id": "124",
-      "donjon": "Refuge sylvestre",
-      "boss": "Rakoopeur",
-      "imageSource": "img/boss/dofus/124.png",
-      "niveau": 50,
-      "zone": "Futaie enneigée",
-      "position": "40,-84",
-      "clef": "Clef du Refuge sylvestre",
-      "succes": [
-        "Dernier",
         "Prudent",
         "Duo",
         "Spécial"
       ]
     },
     {
+      "id": "114",
+      "dofusdbId": 42,
+      "donjon": "Garde-manger du Rat Blanc",
+      "boss": "Rat Blanc",
+      "imageSource": "img/boss/dofus/114.png",
+      "niveau": 110,
+      "zone": "Bonta",
+      "position": "-34,-59",
+      "clef": "Clef du Garde-manger du Rat Blanc",
+      "succes": [
+        "Hardi",
+        "Premier",
+        "Duo",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "115",
+      "dofusdbId": 43,
+      "donjon": "Sousouricière du Rat Noir",
+      "boss": "Rat Noir",
+      "imageSource": "img/boss/dofus/115.png",
+      "niveau": 110,
+      "zone": "Brâkmar",
+      "position": "-28,37",
+      "clef": "Clef de la Sousouricière du Rat Noir",
+      "succes": [
+        "Hardi",
+        "Blitzkrieg",
+        "Duo",
+        "Spécial",
+        "Compagnon"
+      ]
+    },
+    {
+      "id": "116",
+      "dofusdbId": 133,
+      "donjon": "Mémoire d'Orukam",
+      "boss": "Roi Imagami",
+      "imageSource": "img/boss/dofus/116.png",
+      "niveau": 200,
+      "zone": "Wukin et Wukang",
+      "position": "-3,-1",
+      "clef": "Clef de la Mémoire d'Orukam",
+      "succes": [
+        "Hardi",
+        "Trio",
+        "Mains propres",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "117",
+      "dofusdbId": 134,
+      "donjon": "Souvenir d'Imagiro",
+      "boss": "Reine Amirukam",
+      "imageSource": "img/boss/dofus/117.png",
+      "niveau": 200,
+      "zone": "Wukin et Wukang",
+      "position": "2,0",
+      "clef": "Clef du Souvenir d'Imagiro",
+      "succes": [
+        "Prudent",
+        "Trio",
+        "Mains propres",
+        "Spécial",
+        "Compagnon"
+      ]
+    },
+    {
+      "id": "118",
+      "dofusdbId": 123,
+      "donjon": "Vallée de la Dame des eaux",
+      "boss": "Nagate",
+      "imageSource": "img/boss/dofus/118.png",
+      "niveau": 130,
+      "zone": "Île de Pandala",
+      "position": "22,-24",
+      "clef": "Clef de la Vallée de la Dame des eaux",
+      "succes": [
+        "Prudent",
+        "Nomade",
+        "Duo",
+        "Spécial",
+        "Compagnon"
+      ]
+    },
+    {
+      "id": "119",
+      "dofusdbId": 138,
+      "donjon": "Akadémie des Gobs",
+      "boss": "Directeur Grunob",
+      "imageSource": "img/boss/dofus/119.png",
+      "niveau": 40,
+      "zone": "Amakna",
+      "position": "-5,3",
+      "clef": "Clef de l'Akadémie des Gobs",
+      "succes": [
+        "Premier",
+        "Nomade",
+        "Duo",
+        "Spécial",
+        "Compagnon"
+      ]
+    },
+    {
+      "id": "120",
+      "dofusdbId": 139,
+      "donjon": "Tertre du long sommeil",
+      "boss": "Hell Mina",
+      "imageSource": "img/boss/dofus/120.png",
+      "niveau": 150,
+      "zone": "Forêt Maléfique",
+      "position": "-3,19",
+      "clef": "Clef du Tertre du long sommeil",
+      "succes": [
+        "Dernier",
+        "Statue",
+        "Duo",
+        "Spécial",
+        "Compagnon"
+      ]
+    },
+    {
+      "id": "121",
+      "dofusdbId": 141,
+      "donjon": "Bastion des Marteaux-Aigris",
+      "boss": "Barbéryl Clochecuivre",
+      "imageSource": "img/boss/dofus/121.png",
+      "niveau": 190,
+      "zone": "Archipel de Valonia",
+      "position": "32,-64",
+      "clef": "Clef du Bastion des Marteaux-Aigris",
+      "succes": [
+        "Dernier",
+        "Versatile",
+        "Duo",
+        "Spécial",
+        "Compagnon"
+      ]
+    },
+    {
+      "id": "122",
+      "dofusdbId": 132,
+      "donjon": "Tombe du Shogun Tofugawa",
+      "boss": "Shogun Tofugawa",
+      "imageSource": "img/boss/dofus/122.png",
+      "niveau": 160,
+      "zone": "Île de Grobe",
+      "position": "36,-44",
+      "clef": "Clef de la Tombe du Shogun Tofugawa",
+      "succes": [
+        "Hardi",
+        "Premier",
+        "Duo",
+        "Spécial",
+        "Compagnon"
+      ]
+    },
+    {
+      "id": "123",
+      "dofusdbId": 140,
+      "donjon": "Chambre des maléfices",
+      "boss": "Belladone",
+      "imageSource": "img/boss/dofus/123.png",
+      "niveau": 200,
+      "zone": "Archipel de Valonia",
+      "position": "29,-88",
+      "clef": "Clef de la Chambre des maléfices",
+      "succes": [
+        "Collant",
+        "Mains Propres",
+        "Duo",
+        "Spécial",
+        "Compagnon"
+      ]
+    },
+    {
+      "id": "124",
+      "dofusdbId": 142,
+      "donjon": "Refuge sylvestre",
+      "boss": "Rakoopeur",
+      "imageSource": "img/boss/dofus/124.png",
+      "niveau": 50,
+      "zone": "Archipel de Valonia",
+      "position": "40,-84",
+      "clef": "Clef du Refuge sylvestre",
+      "succes": [
+        "Dernier",
+        "Prudent",
+        "Duo",
+        "Spécial",
+        "Compagnon"
+      ]
+    },
+    {
       "id": "125",
+      "dofusdbId": 79,
       "donjon": "Galerie du Phossile",
       "boss": "Phossile",
       "imageSource": "img/boss/dofus/125.png",
       "niveau": 150,
-      "zone": "Énutrosor",
+      "zone": "Enutrosor",
       "position": "-2,-3",
       "clef": "Clef de la Galerie du Phossile",
       "succes": [
-        "Hardi",
         "Liberté",
+        "Hardi",
         "Duo",
         "Spécial"
       ]
     },
     {
       "id": "126",
+      "dofusdbId": 135,
       "donjon": "Rituel de Kabahal",
       "boss": "Kabahal",
       "imageSource": "img/boss/dofus/126.png",
       "niveau": 200,
-      "zone": "Pandamonium",
+      "zone": "Atoll des Possédés",
       "position": "43,-57",
       "clef": "Clef du Rituel de Kabahal",
       "succes": [
@@ -1903,6 +2079,7 @@
     },
     {
       "id": "128",
+      "dofusdbId": 164,
       "donjon": "Breuil du Vénérable",
       "boss": "Vénérable Endormi",
       "imageSource": "img/boss/dofus/128.png",
@@ -1911,14 +2088,15 @@
       "position": "6,9",
       "clef": "Clef du Breuil du Vénérable",
       "succes": [
-        "Hardi",
         "Premier",
+        "Hardi",
         "Trio",
         "Spécial"
       ]
     },
     {
       "id": "129",
+      "dofusdbId": 163,
       "donjon": "Poste de contrôle du Supervizœuf",
       "boss": "Supervizœuf",
       "imageSource": "img/boss/dofus/129.png",
@@ -1935,6 +2113,7 @@
     },
     {
       "id": "130",
+      "dofusdbId": 165,
       "donjon": "Autel de la Déchireuse",
       "boss": "Déchireuse",
       "imageSource": "img/boss/dofus/130.png",
@@ -1945,7 +2124,7 @@
       "succes": [
         "Nomade",
         "En ligne de mire",
-        "Duo",
+        "Trio",
         "Spécial"
       ]
     },
