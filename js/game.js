@@ -1,91 +1,69 @@
+/*
+ * Jeux disponibles : sélecteur de jeu (roulette, livre) et mentions des jeux,
+ * versions et éditeurs dans les pages d'information.
+ * Le texte des données passe par textContent, jamais innerHTML.
+ */
 document.addEventListener("readystatechange", async () => {
-    if (document.readyState === "complete") {
-        const uri = new URLSearchParams(window.location.search);
-        const gameInput = document.getElementById('game')
-        const gamesToShowSpans = document.querySelectorAll('.games-to-show')
-        const gamesWithVersionSpans = document.querySelectorAll('.games-with-version')
-        const editorsSpans = document.querySelectorAll('.editors-list')
-        const games = [
-            'dofus'
-        ];
-        let gameInfos = {}
-        let editors = []
+    if (document.readyState !== "complete") return;
 
-        for (const game of games) {
-            let dataGame = await fetch(`datas/${game}.json`).then(resp => resp.json());
+    const games = ['dofus'];
+    const current = new URLSearchParams(window.location.search).get('game') || 'dofus';
+    const infos = [];
 
-            if (dataGame.config !== undefined) {
-                if (dataGame.config.version) {
-                    gameInfos[game] = {
-                        version: dataGame.config.version
-                    }
-                }
-
-                if (dataGame.config.editor && !editors.includes(dataGame.config.editor)) {
-                    editors.push(dataGame.config.editor)
-                }
-
-
-                // On ajoute aussi le nom d'affichage
-                gameInfos[game].displayName = dataGame.config.displayName || game[0].toUpperCase() + game.slice(1);
-
-            }
-        }
-
-        let game = 'dofus';
-        if (gameInput) {
-            if (uri.has('game')) {
-                game = uri.get('game')
-            }
-
-            for (const availableGame of games) {
-                let option = document.createElement('option')
-                option.value = availableGame
-                option.innerText = gameInfos[availableGame].displayName
-
-                if (availableGame === game) {
-                    option.setAttribute('selected', '')
-                }
-
-                gameInput.appendChild(option)
-            }
-
-            gameInput.addEventListener('change', () => {
-                // On met à jour l'URL avec le jeu, et on recharge la page
-                const game = gameInput.value
-                let url = new URL(window.location.href)
-                url.searchParams.set('game', game)
-                window.location.href = url.href
-            })
-        }
-
-        let gamesToShowInSpan = '';
-        for (const game of Object.keys(gameInfos)) {
-            if (gamesToShowInSpan !== '') {
-                gamesToShowInSpan += ' et '
-            }
-            gamesToShowInSpan += gameInfos[game].displayName
-        }
-        for (const gamesToShowSpan of gamesToShowSpans) {
-            gamesToShowSpan.innerHTML = gamesToShowInSpan;
-        }
-
-        let gamesToShowInVersionSpan = '';
-        for (const game of Object.keys(gameInfos)) {
-            if (gameInfos[game].version !== undefined) {
-                if (gamesToShowInVersionSpan !== '') {
-                    gamesToShowInVersionSpan += ' et '
-                }
-                gamesToShowInVersionSpan += `la <strong>version ${gameInfos[game].version}</strong> du jeu ${gameInfos[game].displayName}`
-            }
-        }
-
-        for (const gamesWithVersionSpan of gamesWithVersionSpans) {
-            gamesWithVersionSpan.innerHTML = gamesToShowInVersionSpan;
-        }
-
-        for (const editorsSpan of editorsSpans) {
-            editorsSpan.innerHTML = editors.join(' et ');
+    for (const game of games) {
+        try {
+            const { config = {} } = await fetch(`datas/${game}.json`).then((response) => response.json());
+            infos.push({
+                game,
+                displayName: config.displayName || game[0].toUpperCase() + game.slice(1),
+                version: config.version,
+                editor: config.editor
+            });
+        } catch (error) {
+            console.error(`Impossible de charger les données du jeu ${game}`, error);
         }
     }
-})
+
+    const gameInput = document.getElementById('game');
+    if (gameInput) {
+        for (const info of infos) {
+            gameInput.add(new Option(info.displayName, info.game, false, info.game === current));
+        }
+
+        // Changer de jeu recharge la page avec ses données ; les autres paramètres sont gardés.
+        gameInput.addEventListener('change', () => {
+            const url = new URL(window.location.href);
+            url.searchParams.set('game', gameInput.value);
+            url.searchParams.delete('donjon');
+            window.location.href = url.href;
+        });
+    }
+
+    /** Remplit un élément avec des morceaux de texte, reliés par « et ». */
+    const fill = (element, parts) => {
+        element.replaceChildren();
+        parts.forEach((part, index) => {
+            if (index > 0) element.append(' et ');
+            element.append(part);
+        });
+    };
+
+    for (const span of document.querySelectorAll('.games-to-show')) {
+        fill(span, infos.map((info) => info.displayName));
+    }
+
+    for (const span of document.querySelectorAll('.games-with-version')) {
+        fill(span, infos.filter((info) => info.version).map((info) => {
+            const fragment = document.createDocumentFragment();
+            const strong = document.createElement('strong');
+            strong.textContent = `version ${info.version}`;
+            fragment.append('la ', strong, ` du jeu ${info.displayName}`);
+            return fragment;
+        }));
+    }
+
+    const editors = [...new Set(infos.map((info) => info.editor).filter(Boolean))];
+    for (const span of document.querySelectorAll('.editors-list')) {
+        fill(span, editors);
+    }
+});

@@ -26,3 +26,56 @@ Ce site propose :
 - Un **tirage aléatoire** de donjon dans Dofus  
 - Une **base complète** des donjons (boss, succès, clefs, etc.)  
 - Une interface **100% responsive**, utilisable sur mobile et PC
+- Un site **installable et utilisable hors ligne** (PWA)
+
+### Petits plus
+
+- Fourchette de niveaux retenue d'une visite à l'autre, nombre de donjons possibles affiché en direct
+- Historique des derniers tirages, sans retomber sur le même donjon
+- Commande `/travel x,y` copiée en un clic, lien de partage du tirage, touche <kbd>R</kbd> pour relancer
+- Donjons marqués comme faits (gardés dans le navigateur), écartables du tirage
+- Livre : recherche sans accents, filtre par niveaux et par progression, groupes repliables, filtres gardés dans l'URL
+
+## 🛠️ Développement
+
+Le site est en PHP (routage par `index.php` et `.htaccess`), HTML, CSS et JavaScript natif, sans dépendance. Les polices (DM Sans, Fraunces) sont servies par le site depuis `fonts/`.
+
+```bash
+php -S localhost:8000 router.php   # avec un petit routeur qui imite le .htaccess (voir ci-dessous)
+npm test                           # tests, avec le lanceur intégré à Node (22 ou plus)
+npm run fonts                      # met à jour les polices dans fonts/ depuis Google Fonts
+npm run build                      # site prêt pour le FTP dans dist/roulette-donjons/
+npm run sync                       # met à jour datas/dofus.json depuis l'API DofusDB
+```
+
+Routeur de développement pour `php -S` (à garder hors du dépôt) :
+
+```php
+<?php
+$path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+if ($path !== '/' && is_file(getcwd() . $path)) return false;
+$_GET['p'] = ltrim($path, '/');
+require getcwd() . '/index.php';
+```
+
+### Organisation
+
+```
+index.php, .htaccess     routage des pages (roulette → pages/roulette.php)
+pages/, partials/        pages et morceaux communs (head, menu, pied de page)
+js/modules/core.js       calculs purs (tirage, filtres, tri, groupes, /travel), testés par Node
+js/modules/store.js      préférences et progression dans localStorage (clés « rd-… »)
+js/modules/common.js     utilitaires DOM, fiche d'un donjon, presse-papiers, donjons faits
+js/modules/roulette.js   page roulette
+js/modules/livre.js      page livre des donjons
+js/offline.js, sw.js     mode hors ligne (service worker)
+scripts/                 polices, build, synchronisation DofusDB
+tests/                   tests (npm test)
+```
+
+Les clés `rd-…` de localStorage portent la progression des joueurs (donjons faits) : ne pas les renommer.
+
+## 🚀 Mise en ligne
+
+- **À chaque push sur `master`**, le workflow `roulette` envoie le dépôt sur le FTP.
+- **Pour une version**, pousser un tag `X.Y.Z` depuis `master` : le workflow `release` crée la release avec les notes tirées des commits ([Conventional Commits](https://www.conventionalcommits.org/fr/)), lance les tests, puis attache `roulette-donjons-X.Y.Z.zip`, le site prêt à déposer.
