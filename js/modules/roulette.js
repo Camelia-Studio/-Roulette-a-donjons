@@ -5,17 +5,12 @@
  */
 
 const Roulette = {
-    /**
-     * Configuration du module
-     */
     config: {
         minLevelGap: 10, // Écart minimum entre min et max
-        easterEggChance: 0.02 // 2% de chance d'easter egg
+        easterEggChance: 0.02, // 2% de chance d'easter egg
+        suspense: 700 // Durée de « réflexion » d'Écaflip (ms)
     },
 
-    /**
-     * Éléments DOM
-     */
     elements: {
         minSlider: null,
         maxSlider: null,
@@ -26,49 +21,41 @@ const Roulette = {
         buttonContainer: null
     },
 
-    /**
-     * État actuel
-     */
     state: {
         minLevel: 1,
         maxLevel: 200,
-        isGenerating: false
+        isGenerating: false,
+        lastDonjon: null
     },
 
-    /**
-     * Initialise le module roulette
-     */
-    init() {
+    async init() {
+        await dungeon.ready;
+
         if (!Common.init()) {
             console.error('Impossible d\'initialiser le module Common');
             return;
         }
 
-        this.bindElements();
+        if (!this.bindElements()) return;
         this.setupEventListeners();
+        this.updateLevels();
         this.updateSliderConstraints();
-
-        console.log('Module Roulette initialisé');
     },
 
-    /**
-     * Lie les éléments DOM
-     */
     bindElements() {
         const dom = Common.dom;
-        
+
         this.elements.minSlider = dom.$('#min');
         this.elements.maxSlider = dom.$('#max');
-        this.elements.form = dom.$('form');
+        this.elements.form = dom.$('#roulette-form');
         this.elements.button = dom.$('#quoteButton');
         this.elements.resultContainer = dom.$('#quoteContainer');
         this.elements.resultText = dom.$('#quoteGenius');
         this.elements.buttonContainer = dom.$('#buttonContainer');
 
-        // Vérifier que tous les éléments nécessaires sont présents
-        const requiredElements = ['minSlider', 'maxSlider', 'button', 'resultContainer'];
+        const requiredElements = ['minSlider', 'maxSlider', 'form', 'resultContainer', 'resultText', 'buttonContainer'];
         const missingElements = requiredElements.filter(key => !this.elements[key]);
-        
+
         if (missingElements.length > 0) {
             console.error('Éléments DOM manquants:', missingElements);
             return false;
@@ -77,96 +64,77 @@ const Roulette = {
         return true;
     },
 
-    /**
-     * Configure les événements
-     */
     setupEventListeners() {
         const dom = Common.dom;
 
-        // Événement sur le formulaire (empêcher le submit par défaut)
-        if (this.elements.form) {
-            dom.on(this.elements.form, 'submit', (e) => {
-                e.preventDefault();
-                this.generateRandomDonjon();
-            });
-        }
-
-        // Événement sur le bouton
-        dom.on(this.elements.button, 'click', (e) => {
+        dom.on(this.elements.form, 'submit', (e) => {
             e.preventDefault();
             this.generateRandomDonjon();
         });
 
-        // Événements sur les sliders
-        dom.on(this.elements.minSlider, 'input', () => {
-            this.updateLevels();
+        const onSlide = () => {
             this.updateSliderConstraints();
-        });
+            this.updateLevels();
+        };
 
-        dom.on(this.elements.maxSlider, 'input', () => {
-            this.updateLevels();
-            this.updateSliderConstraints();
+        dom.on(this.elements.minSlider, 'input', onSlide);
+        dom.on(this.elements.maxSlider, 'input', onSlide);
+
+        // Boutons d'action du résultat (délégation)
+        dom.on(this.elements.buttonContainer, 'click', (e) => {
+            const action = e.target.closest('[data-action]')?.dataset.action;
+
+            if (action === 'reroll') {
+                this.generateRandomDonjon();
+            } else if (action === 'details' && this.state.lastDonjon) {
+                Common.details.show(this.state.lastDonjon);
+            }
         });
     },
 
-    /**
-     * Met à jour les niveaux depuis les sliders
-     */
     updateLevels() {
-        this.state.minLevel = parseInt(this.elements.minSlider.value);
-        this.state.maxLevel = parseInt(this.elements.maxSlider.value);
+        this.state.minLevel = parseInt(this.elements.minSlider.value, 10);
+        this.state.maxLevel = parseInt(this.elements.maxSlider.value, 10);
     },
 
     /**
-     * Met à jour les contraintes des sliders
+     * Garde toujours au moins minLevelGap niveaux entre les deux curseurs
      */
     updateSliderConstraints() {
-        const min = parseInt(this.elements.minSlider.value);
-        const max = parseInt(this.elements.maxSlider.value);
+        const min = parseInt(this.elements.minSlider.value, 10);
+        const max = parseInt(this.elements.maxSlider.value, 10);
 
-        // S'assurer que max est toujours au moins min + 10
         if (max < min + this.config.minLevelGap) {
             this.elements.maxSlider.value = min + this.config.minLevelGap;
-            this.state.maxLevel = min + this.config.minLevelGap;
         }
 
-        // Mettre à jour les limites
         this.elements.maxSlider.min = min + this.config.minLevelGap;
+        this.elements.maxSlider.dispatchEvent(new CustomEvent('range:sync'));
     },
 
-    /**
-     * Génère un donjon aléatoire
-     */
     generateRandomDonjon() {
         if (this.state.isGenerating) return;
 
-        this.state.isGenerating = true;
-        this.showLoadingState();
-
-        // Valider la fourchette de niveaux
-        const validation = Common.validation.validateNiveauRange(
-            this.state.minLevel, 
-            this.state.maxLevel
-        );
+        this.updateLevels();
+        const validation = Common.validation.validateNiveauRange(this.state.minLevel, this.state.maxLevel);
 
         if (!validation.valid) {
             this.showError(validation.message);
-            this.state.isGenerating = false;
             return;
         }
 
-        // Simuler un petit délai pour l'effet "roulette"
+        this.state.isGenerating = true;
+        this.elements.button.disabled = true;
+        this.showLoadingState();
+
         setTimeout(() => {
             this.performRandomSelection();
             this.state.isGenerating = false;
-        }, 500);
+            this.elements.button.disabled = false;
+        }, this.config.suspense);
     },
 
-    /**
-     * Effectue la sélection aléatoire
-     */
     performRandomSelection() {
-        // Vérifier s'il faut afficher un easter egg
         if (Math.random() < this.config.easterEggChance) {
             const easterEgg = this.getRandomEasterEgg();
             if (easterEgg) {
@@ -175,11 +143,7 @@ const Roulette = {
             }
         }
 
-        // Sélection normale
-        const donjon = dungeon.getRandomDonjon(
-            this.state.minLevel, 
-            this.state.maxLevel
-        );
+        const donjon = dungeon.getRandomDonjon(this.state.minLevel, this.state.maxLevel);
 
         if (!donjon) {
             this.showError('Aucun donjon trouvé dans cette fourchette de niveaux.');
@@ -189,9 +153,6 @@ const Roulette = {
         this.displayResult(donjon);
     },
 
-    /**
-     * Sélectionne un easter egg aléatoire approprié
-     */
     getRandomEasterEgg() {
         const appropriateEggs = dungeon.datas.easterEggs.filter(egg =>
             egg.niveau >= this.state.minLevel && egg.niveau <= this.state.maxLevel
@@ -199,201 +160,84 @@ const Roulette = {
 
         if (appropriateEggs.length === 0) return null;
 
-        const randomIndex = Math.floor(Math.random() * appropriateEggs.length);
-        return appropriateEggs[randomIndex];
+        return appropriateEggs[Math.floor(Math.random() * appropriateEggs.length)];
     },
 
-    /**
-     * Affiche le résultat
-     */
     displayResult(donjon, isEasterEgg = false) {
         if (!donjon) return;
 
-        const cleanDonjonName = Common.format.cleanText(donjon.donjon);
-        const cleanBossName = Common.format.cleanText(donjon.boss);
+        const { escape, icon } = Common.dom;
+        const donjonName = escape(Common.format.cleanText(donjon.donjon));
+        const bossName = escape(Common.format.cleanText(donjon.boss));
 
-        // Texte principal avec image du boss
-        if (isEasterEgg) {
-            this.elements.resultText.innerHTML = `
-                <div class="text-center mb-3">
-                    <img src="${donjon.imageSource}" alt="${cleanBossName}" class="img-fluid mb-2" style="max-width: 120px;" onerror="this.style.display='none'">
-                </div>
-                <strong>${cleanDonjonName}</strong><br>
-            `;
-        } else {
-            this.elements.resultText.innerHTML = `
-                <div class="text-center mb-3">
-                    <img src="${donjon.imageSource}" alt="${cleanBossName}" class="img-fluid mb-2" style="max-width: 120px;" onerror="this.style.display='none'">
-                </div>
-                <strong>${cleanDonjonName}</strong><br>
-                <span class="text-muted">Boss : ${cleanBossName} (Niveau ${donjon.niveau})</span>
-            `;
-        }
+        this.state.lastDonjon = isEasterEgg ? null : donjon;
 
-        // Boutons d'action
-        this.createActionButtons(donjon, isEasterEgg);
+        this.elements.resultText.innerHTML = `
+            <div class="result-main">
+                <span class="result-boss">
+                    <img src="${escape(donjon.imageSource)}" alt="${bossName}" onerror="this.remove()">
+                </span>
+                <p class="eyebrow">${isEasterEgg ? 'Écaflip a une autre idée' : 'Écaflip a choisi'}</p>
+                <h2>${donjonName}</h2>
+                ${isEasterEgg ? `<p class="muted">— ${bossName}</p>` : `
+                    <div class="result-tags">
+                        <span class="chip chip--ink">Niveau ${escape(donjon.niveau)}</span>
+                        <span class="chip chip--gold">${icon('crown')}${bossName}</span>
+                        ${donjon.zone ? `<span class="chip">${icon('pin')}${escape(Common.format.cleanText(donjon.zone))}</span>` : ''}
+                    </div>
+                `}
+            </div>
+        `;
 
-        // Animation d'apparition
+        this.createActionButtons(isEasterEgg);
         Common.animation.fadeIn(this.elements.resultContainer);
     },
 
-    /**
-     * Crée les boutons d'action
-     */
-    createActionButtons(donjon, isEasterEgg = false) {
-        const dom = Common.dom;
-        
+    createActionButtons(isEasterEgg = false) {
+        const { icon } = Common.dom;
+
         let buttonsHTML = `
-            <button type="button" class="btn btn-secondary me-2" onclick="Roulette.generateRandomDonjon()">
-                🎲 Relancer
-            </button>
+            <button type="button" class="btn btn--rose" data-action="reroll">${icon('dice')}Relancer</button>
         `;
 
         if (!isEasterEgg) {
             buttonsHTML += `
-                <button type="button" class="btn btn-info me-2" onclick="Roulette.showDonjonDetails('${donjon.id}')">
-                    📋 Détails
-                </button>
-                <a href="livre" class="btn btn-outline-primary">
-                    📚 Voir tous les donjons
-                </a>
+                <button type="button" class="btn btn--dark" data-action="details">${icon('info')}Détails</button>
+                <a href="livre" class="btn btn--ghost">${icon('book')}Tous les donjons</a>
             `;
         }
 
         this.elements.buttonContainer.innerHTML = buttonsHTML;
     },
 
-    /**
-     * Affiche les détails d'un donjon dans une modal simple
-     */
-    showDonjonDetails(donjonId) {
-        const donjon = dungeon.getDonjonById(donjonId);
-        if (!donjon) return;
-
-        const cleanData = {
-            donjon: Common.format.cleanText(donjon.donjon),
-            boss: Common.format.cleanText(donjon.boss),
-            zone: Common.format.cleanText(donjon.zone),
-            position: donjon.position,
-            clef: Common.format.cleanText(donjon.clef),
-            succes: Common.format.formatSucces(donjon.succes)
-        };
-
-        // Créer une modal simple
-        const modalHTML = `
-            <div id="donjonModal" class="modal fade show" style="display: block; background: rgba(0,0,0,0.5);">
-                <div class="modal-dialog">
-                    <div class="modal-content">
-                        <div class="modal-header">
-                            <h5 class="modal-title">${cleanData.donjon}</h5>
-                            <button type="button" class="btn-close" onclick="Roulette.closeModal()"></button>
-                        </div>
-                        <div class="modal-body">
-                            <div class="text-center mb-3">
-                                <img src="${donjon.imageSource}" alt="${cleanData.boss}" class="img-fluid" style="max-width: 150px;">
-                            </div>
-                            <table class="table table-sm">
-                                <tr>
-                                    <td><strong>Boss :</strong></td>
-                                    <td>${cleanData.boss}</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>Niveau :</strong></td>
-                                    <td>${donjon.niveau}</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>Zone :</strong></td>
-                                    <td>${cleanData.zone}</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>Position :</strong></td>
-                                    <td>${cleanData.position}</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>Clef :</strong></td>
-                                    <td>${cleanData.clef}</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>Succès :</strong></td>
-                                    <td>${cleanData.succes}</td>
-                                </tr>
-                            </table>
-                        </div>
-                        <div class="modal-footer">
-                            <button type="button" class="btn btn-secondary" onclick="Roulette.closeModal()">Fermer</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        `;
-
-        document.body.insertAdjacentHTML('beforeend', modalHTML);
-    },
-
-    /**
-     * Ferme la modal
-     */
-    closeModal() {
-        const modal = Common.dom.$('#donjonModal');
-        if (modal) {
-            modal.remove();
-        }
-    },
-
-    /**
-     * Affiche l'état de chargement
-     */
     showLoadingState() {
         this.elements.resultText.innerHTML = `
-            <div class="text-center">
-                <div class="spinner-border text-primary" role="status">
-                    <span class="visually-hidden">Chargement...</span>
-                </div>
-                <p class="mt-2">Écaflip réfléchit...</p>
+            <div class="thinking" role="status">
+                <img src="img/ui/logo_ecaflip.png" alt="">
+                <p>Écaflip lance les dés…</p>
             </div>
         `;
         this.elements.buttonContainer.innerHTML = '';
+        Common.animation.fadeIn(this.elements.resultContainer);
+        this.elements.resultContainer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     },
 
-    /**
-     * Affiche une erreur
-     */
     showError(message) {
-        Common.display.showError(message, this.elements.resultContainer);
-        this.elements.buttonContainer.innerHTML = `
-            <button type="button" class="btn btn-primary" onclick="Roulette.clearResults()">
-                Réessayer
-            </button>
-        `;
+        Common.display.showError(message, this.elements.resultText);
+        this.elements.buttonContainer.innerHTML = '';
+        Common.animation.fadeIn(this.elements.resultContainer);
         Common.animation.shake(this.elements.resultContainer);
     },
 
-    /**
-     * Efface les résultats
-     */
     clearResults() {
-        Common.display.clear(this.elements.resultContainer);
+        Common.display.clear(this.elements.resultText);
         Common.display.clear(this.elements.buttonContainer);
+        this.elements.resultContainer.hidden = true;
     },
 };
 
-// Auto-initialisation quand le DOM est prêt
-document.addEventListener('readystatechange', () => {
-    if (document.readyState === 'complete') {
-        // On attend que window.Common soit dispo avant d'initialiser
-        if (typeof window.Common !== 'undefined') {
-            Roulette.init();
-        } else {
-            setTimeout(() => {
-                if (typeof window.Common !== 'undefined') {
-                    Roulette.init();
-                }
-            }, 1000); // Attendre 1 seconde avant de réessayer
-        }
-    }
-})
+document.addEventListener('DOMContentLoaded', () => Roulette.init());
 
-// Export pour utilisation globale
 if (typeof window !== 'undefined') {
     window.Roulette = Roulette;
 }

@@ -1,15 +1,16 @@
 // Fonction de partage
 function shareProject() {
+    // Racine du site (il peut être servi dans un sous-dossier)
+    const url = new URL('.', window.location.href).href;
+
     if (navigator.share) {
         // API Web Share native (mobile)
         navigator.share({
             title: 'Roulette à donjons',
             text: 'Découvrez cet outil génial pour choisir vos donjons Dofus au hasard !',
-            url: window.location.origin
+            url: url
         }).catch(err => console.log('Erreur de partage:', err));
     } else {
-        // Fallback : copier l'URL
-        const url = window.location.origin;
 
         if (navigator.clipboard) {
             navigator.clipboard.writeText(url).then(() => {

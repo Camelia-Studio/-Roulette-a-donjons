@@ -1,60 +1,27 @@
+/*
+ * Page livre : raccourcis clavier de la recherche.
+ * La liste, le tri et les fiches sont gérés par js/modules/livre.js.
+ */
+document.addEventListener('DOMContentLoaded', function () {
+    const searchInput = document.getElementById('query');
+    if (!searchInput) return;
 
-document.addEventListener('readystatechange', function() {
-    if (document.readyState === "complete") {
-
-        // Focus automatique sur le champ de recherche
-        setTimeout(() => {
-            const searchInput = document.getElementById('query');
-            if (searchInput && window.innerWidth > 768) {
-                searchInput.focus();
-            }
-        }, 500);
-
-        // Raccourcis clavier
-        document.addEventListener('keydown', function(e) {
-            // Ctrl/Cmd + K pour focus sur recherche
-            if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
-                e.preventDefault();
-                document.getElementById('query').focus();
-            }
-
-            // Escape pour effacer la recherche
-            if (e.key === 'Escape') {
-                const searchInput = document.getElementById('query');
-                if (searchInput.value) {
-                    Livre.clearSearch();
-                }
-            }
-        });
-
-        // Gestion du tri - mise à jour du module Livre
-        const sortSelect = document.getElementById('sort-select');
-        if (sortSelect && typeof Livre !== 'undefined') {
-            sortSelect.addEventListener('change', function(e) {
-                const value = e.target.value;
-
-                if (value.startsWith('-')) {
-                    Livre.state.currentSort = value.substring(1);
-                    Livre.state.currentOrder = 'desc';
-                } else {
-                    Livre.state.currentSort = value;
-                    Livre.state.currentOrder = 'asc';
-                }
-
-                Livre.filterAndRender();
-            });
-        }
+    // Focus automatique sur le champ de recherche (pas sur mobile : le clavier masquerait la liste)
+    if (window.matchMedia('(min-width: 768px)').matches) {
+        searchInput.focus({ preventScroll: true });
     }
 
-    // Fonction pour mettre à jour le compteur depuis le module Livre
-    window.updateLivreCounter = function(current, total) {
-        const counterText = document.getElementById('counter-text');
-        if (counterText) {
-            if (current === total) {
-                counterText.innerHTML = `Nombre de donjons dans la base : <strong>${total}</strong>`;
-            } else {
-                counterText.innerHTML = `<strong>${current}</strong> donjon(s) trouvé(s) sur <strong>${total}</strong> total`;
-            }
+    document.addEventListener('keydown', function (e) {
+        // Ctrl/Cmd + K : aller à la recherche
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            searchInput.focus();
+            searchInput.select();
         }
-    }
+
+        // Échap dans le champ : effacer la recherche (hors fiche ouverte, qu'Échap ferme déjà)
+        if (e.key === 'Escape' && document.activeElement === searchInput && searchInput.value && typeof Livre !== 'undefined') {
+            Livre.clearSearch();
+        }
+    });
 });

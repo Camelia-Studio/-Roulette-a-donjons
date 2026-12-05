@@ -1,272 +1,132 @@
 <!DOCTYPE html>
 <html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Soutenir le projet - Roulette à donjons</title>
-    
-    <!-- Meta tags -->
-    <meta name="description" content="Soutenez le développement de la Roulette à donjons et les projets de Camélia Studio. Découvrez comment nous aider.">
-    <meta name="keywords" content="soutenir, don, camélia studio, bénévole, gratuit, open source">
-    
-    <!-- Favicon -->
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    
-    <!-- Styles -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-
+<?php
+$pageName = 'Soutenir le projet';
+$description = "Soutenez le développement de la Roulette à donjons et les projets de Camélia Studio. Découvrez comment nous aider.";
+$keywords = "soutenir, don, camélia studio, bénévole, gratuit, open source";
+include "partials/head.php";
+?>
 <body data-page="soutenir">
-    <!-- Menu de navigation -->
-    <?php include 'partials/menu.php' ?>
-    
-    <!-- Contenu principal -->
-    <div class="main-container">
-        <div class="container">
-            <!-- En-tête -->
-            <div class="content-card text-center fade-in">
-                <h1 class="text-primary mb-3">
-                    <i class="fas fa-heart"></i> Soutenir le projet
-                </h1>
-                <p class="lead text-muted">
-                    Aidez-nous à maintenir et améliorer la Roulette à donjons
-                </p>
-                <div class="mt-3">
-                    <img src="img/ui/lingot.png" alt="Lingot Dofus" class="img-fluid" style="max-width: 100px;"
-                         onerror="this.style.display='none'">
-                </div>
+<?php include "partials/menu.php"; ?>
+
+<main id="contenu" class="page">
+    <!-- En-tête -->
+    <section class="hero hero--compact">
+        <div>
+            <p class="eyebrow">Projet bénévole</p>
+            <h1>Soutenir <em>le projet</em></h1>
+            <p class="lead">La Roulette à donjons est libre, gratuite et sans publicité. Voici comment nous aider à la faire vivre.</p>
+            <div class="hero-actions">
+                <a href="https://fr.tipeee.com/asso-camelia" target="_blank" rel="noopener" class="btn btn--rose btn--lg">
+                    <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Faire un don sur Tipeee
+                </a>
             </div>
-            
-            <!-- Philosophie du projet -->
-            <div class="content-card slide-up">
-                <div class="row align-items-center">
-                    <div class="col-lg-8">
-                        <h2 class="text-primary mb-4">
-                            <i class="fas fa-gift"></i> Un projet libre et gratuit
-                        </h2>
-                        <p class="mb-3">
-                            Cet outil est développé <strong>bénévolement</strong> par les membres de la branche 
-                            <strong>CILA</strong> de l'association <strong>Camélia Studio</strong>. 
-                            Pour suivre nos principes, l'association a décidé de laisser ce projet 
-                            <strong>libre, ouvert et entièrement gratuit</strong>.
-                        </p>
-                        <p class="mb-3">
-                            Nous ne vendons rien et ne mettons aucune publicité sur nos sites ou services. 
-                            L'association vit uniquement grâce aux dons de la communauté et à la passion 
-                            de ses bénévoles.
-                        </p>
-                        <div class="alert alert-info">
-                            <i class="fas fa-info-circle me-2"></i>
-                            <strong>100% transparent :</strong> Tous nos projets sont open source et nos comptes 
-                            sont transparents. Nous croyons en la philosophie du libre !
-                        </div>
-                    </div>
-                    <div class="col-lg-4 text-center">
-                        <div class="bg-light p-4 rounded">
-                            <i class="fas fa-code-branch text-primary fa-3x mb-3"></i>
-                            <h5>Open Source</h5>
-                            <p class="small text-muted mb-3">
-                                Code source entièrement libre et accessible à tous
-                            </p>
-                            <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" 
-                               target="_blank" rel="noopener" 
-                               class="btn btn-outline-primary btn-sm">
-                                <i class="fab fa-git-alt"></i> Voir le code
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Comment soutenir -->
-            <div class="content-card slide-up">
-                <h2 class="text-primary mb-4">
-                    <i class="fas fa-hands-helping"></i> Comment nous soutenir ?
-                </h2>
-                
-                <div class="row">
-                    <div class="col-lg-6 mb-4">
-                        <div class="bg-light p-4 rounded h-100">
-                            <div class="text-center mb-3">
-                                <i class="fas fa-euro-sign text-success fa-3x"></i>
-                            </div>
-                            <h5 class="text-center text-success mb-3">Don financier</h5>
-                            <p class="text-center text-muted mb-4">
-                                Soutenez financièrement l'association Camélia Studio 
-                                via notre page Tipeee sécurisée.
-                            </p>
-                            
-                            <div class="text-center mb-3">
-                                <a href="https://fr.tipeee.com/asso-camelia" 
-                                   target="_blank" rel="noopener" 
-                                   class="btn btn-success btn-lg">
-                                    <i class="fas fa-heart"></i> Faire un don sur Tipeee
-                                </a>
-                            </div>
-                            
-                            <div class="alert alert-success">
-                                <small>
-                                    <i class="fas fa-shield-alt me-1"></i>
-                                    <strong>Sécurisé :</strong> Tipeee est une plateforme française 
-                                    sécurisée et reconnue pour le financement participatif.
-                                </small>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="col-lg-6 mb-4">
-                        <div class="bg-light p-4 rounded h-100">
-                            <div class="text-center mb-3">
-                                <i class="fas fa-share-alt text-primary fa-3x"></i>
-                            </div>
-                            <h5 class="text-center text-primary mb-3">Partage & Promotion</h5>
-                            <p class="text-center text-muted mb-4">
-                                Aidez-nous en faisant connaître l'outil ! 
-                                C'est gratuit et très efficace.
-                            </p>
-                            
-                            <div class="d-grid gap-2">
-                                <button class="btn btn-outline-primary" onclick="shareProject()">
-                                    <i class="fas fa-share"></i> Partager l'outil
-                                </button>
-                                <a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener" class="btn btn-outline-primary">
-                                    <i class="fab fa-discord"></i> Rejoindre Discord
-                                </a>
-                                <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank" rel="noopener" class="btn btn-outline-primary">
-                                    <i class="fas fa-star"></i> Star sur Gitea
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Autres moyens d'aide -->
-                <div class="row mt-4">
-                    <div class="col-md-4 mb-3">
-                        <div class="text-center p-3 border rounded h-100">
-                            <i class="fas fa-code text-info fa-2x mb-2"></i>
-                            <h6 class="text-info">Contribuer au code</h6>
-                            <p class="small text-muted mb-3">
-                                Développeurs, aidez-nous à améliorer l'outil !
-                            </p>
-                            <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" 
-                               target="_blank" rel="noopener" 
-                               class="btn btn-outline-info btn-sm">
-                                <i class="fab fa-git-alt"></i> Contribuer
-                            </a>
-                        </div>
-                    </div>
-                    
-                    <div class="col-md-4 mb-3">
-                        <div class="text-center p-3 border rounded h-100">
-                            <i class="fas fa-bug text-warning fa-2x mb-2"></i>
-                            <h6 class="text-warning">Signaler des bugs</h6>
-                            <p class="small text-muted mb-3">
-                                Aidez-nous à améliorer la qualité de l'outil.
-                            </p>
-                            <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/issues" 
-                               target="_blank" rel="noopener" 
-                               class="btn btn-outline-warning btn-sm">
-                                <i class="fas fa-bug"></i> Signaler
-                            </a>
-                        </div>
-                    </div>
-                    
-                    <div class="col-md-4 mb-3">
-                        <div class="text-center p-3 border rounded h-100">
-                            <i class="fas fa-comments text-success fa-2x mb-2"></i>
-                            <h6 class="text-success">Feedback & Idées</h6>
-                            <p class="small text-muted mb-3">
-                                Partagez vos idées d'amélioration avec nous.
-                            </p>
-                            <a href="https://discord.gg/nBuZ9vJ" 
-                               target="_blank" rel="noopener" 
-                               class="btn btn-outline-success btn-sm">
-                                <i class="fab fa-discord"></i> Discuter
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Remerciements -->
-            <div class="content-card slide-up">
-                <div class="text-center">
-                    <h2 class="text-primary mb-4">
-                        <i class="fas fa-heart"></i> Merci à nos soutiens !
-                    </h2>
-                    <p class="lead text-muted mb-4">
-                        Un grand merci à toutes & tous pour votre bienveillance et votre générosité.
-                    </p>
-                    
-                    <div class="row justify-content-center">
-                        <div class="col-md-8">
-                            <div class="bg-light p-4 rounded">
-                                <p class="mb-3">
-                                    <strong>Grâce à vous :</strong>
-                                </p>
-                                <div class="row text-center">
-                                    <div class="col-6 col-md-3 mb-2">
-                                        <div class="h5 text-primary">100%</div>
-                                        <small class="text-muted">Gratuit</small>
-                                    </div>
-                                    <div class="col-6 col-md-3 mb-2">
-                                        <div class="h5 text-success">24/7</div>
-                                        <small class="text-muted">Disponible</small>
-                                    </div>
-                                    <div class="col-6 col-md-3 mb-2">
-                                        <div class="h5 text-info">0</div>
-                                        <small class="text-muted">Publicité</small>
-                                    </div>
-                                    <div class="col-6 col-md-3 mb-2">
-                                        <div class="h5 text-warning">∞</div>
-                                        <small class="text-muted">Améliorations</small>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="mt-4">
-                        <a href="https://fr.tipeee.com/asso-camelia" 
-                           target="_blank" rel="noopener" 
-                           class="btn btn-success btn-lg me-3">
-                            <i class="fas fa-heart"></i> Nous soutenir
-                        </a>
-                        <a href="roulette" class="btn btn-primary btn-lg">
-                            <i class="fas fa-dice"></i> Utiliser l'outil
-                        </a>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Navigation -->
-            <div class="text-center mt-4">
-                <div class="btn-group" role="group">
-                    <a href="home" class="btn btn-outline-secondary">
-                        <i class="fas fa-home"></i> Accueil
-                    </a>
-                    <a href="infos" class="btn btn-outline-primary">
-                        <i class="fas fa-info-circle"></i> Plus d'infos
-                    </a>
-                    <a href="faq" class="btn btn-outline-primary">
-                        <i class="fas fa-question-circle"></i> FAQ
-                    </a>
+        </div>
+        <div class="hero-art">
+            <div class="medallion medallion--sm">
+                <div class="medallion-inner">
+                    <img src="img/ui/lingot.png" alt="" width="120" height="120">
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <?php include_once 'partials/footer.php'; ?>
+    <!-- Chiffres -->
+    <section class="section stats reveal" aria-label="La roulette en chiffres">
+        <div class="stat"><b>100 %</b><span>Gratuit</span></div>
+        <div class="stat"><b>24/7</b><span>Disponible</span></div>
+        <div class="stat"><b>0</b><span>Publicité</span></div>
+        <div class="stat"><b>∞</b><span>Améliorations</span></div>
+    </section>
 
-    <?php
-    $scripts = ['js/soutenir.js', 'js/scroll.js'];
-    include_once 'partials/scripts.php';
-    ?>
+    <!-- Philosophie -->
+    <section class="section card reveal">
+        <div class="split">
+            <div class="prose">
+                <p class="eyebrow">Notre philosophie</p>
+                <h2 class="title">Un projet libre et gratuit</h2>
+                <p>Cet outil est développé <strong>bénévolement</strong> par les membres de la branche <strong>CILA</strong> de l'association <strong>Camélia Studio</strong>. Fidèle à ses principes, l'association a choisi de le laisser <strong>libre, ouvert et entièrement gratuit</strong>.</p>
+                <p>Nous ne vendons rien et ne mettons aucune publicité sur nos sites ou services : l'association vit uniquement grâce aux dons de la communauté et à la passion de ses bénévoles.</p>
+                <div class="notice">
+                    <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+                    <p><strong>100 % transparent :</strong> nos projets sont open source. <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank" rel="noopener">Voir le code</a></p>
+                </div>
+            </div>
+            <div class="split-aside">
+                <img src="img/ui/logo_camelia.png" alt="Camélia Studio" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Comment soutenir -->
+    <section class="section reveal">
+        <div class="section-head">
+            <p class="eyebrow">Comment nous aider</p>
+            <h2>Chaque coup de pouce compte</h2>
+        </div>
+        <div class="grid grid--2">
+            <article class="card feature">
+                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg></span>
+                <h3>Don financier</h3>
+                <p>Soutenez l'association Camélia Studio via Tipeee, plateforme française sécurisée de financement participatif. Vos dons couvrent l'hébergement et le développement.</p>
+                <div class="card-actions">
+                    <a href="https://fr.tipeee.com/asso-camelia" target="_blank" rel="noopener" class="btn btn--rose btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Faire un don</a>
+                </div>
+            </article>
+            <article class="card feature">
+                <span class="card-icon card-icon--gold"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></span>
+                <h3>Partage et promotion</h3>
+                <p>Faites connaître l'outil autour de vous, à votre guilde et à vos amis. C'est gratuit et très efficace !</p>
+                <div class="card-actions">
+                    <button type="button" class="btn btn--dark btn--sm" onclick="shareProject()"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>Partager l'outil</button>
+                    <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Star sur Gitea</a>
+                </div>
+            </article>
+        </div>
+
+        <div class="grid grid--3 section-inner">
+            <article class="card feature">
+                <span class="card-icon card-icon--ink"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
+                <h3>Contribuer au code</h3>
+                <p>Développeuses et développeurs, aidez-nous à améliorer l'outil.</p>
+                <div class="card-actions"><a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Contribuer</a></div>
+            </article>
+            <article class="card feature">
+                <span class="card-icon card-icon--gold"><svg class="icon" aria-hidden="true"><use href="#i-bug"/></svg></span>
+                <h3>Signaler des bugs</h3>
+                <p>Aidez-nous à améliorer la qualité de l'outil.</p>
+                <div class="card-actions"><a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/issues" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Signaler</a></div>
+            </article>
+            <article class="card feature">
+                <span class="card-icon card-icon--leaf"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
+                <h3>Retours et idées</h3>
+                <p>Partagez vos idées d'amélioration avec nous.</p>
+                <div class="card-actions"><a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Discuter</a></div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Remerciements -->
+    <section class="section cta reveal">
+        <p class="eyebrow">Merci à nos soutiens</p>
+        <h2>Un grand merci à toutes et à tous</h2>
+        <p>Pour votre bienveillance et votre générosité : c'est grâce à vous que l'outil reste gratuit et sans publicité.</p>
+        <div class="card-actions card-actions--center">
+            <a href="https://fr.tipeee.com/asso-camelia" target="_blank" rel="noopener" class="btn btn--rose">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Nous soutenir
+            </a>
+            <a href="roulette" class="btn btn--ghost">
+                <svg class="icon" aria-hidden="true"><use href="#i-dice"/></svg>Utiliser l'outil
+            </a>
+        </div>
+    </section>
+</main>
+
+<?php include 'partials/footer.php'; ?>
+
+<?php
+$scripts = ['js/soutenir.js'];
+include 'partials/scripts.php';
+?>
 </body>
-
 </html>

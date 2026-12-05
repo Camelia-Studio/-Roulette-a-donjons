@@ -1,5 +1,8 @@
-document.addEventListener('DOMContentLoaded', function() {
-    // Éléments DOM
+/*
+ * Page roulette : affichage de la fourchette de niveaux (valeurs, écart, remplissage des curseurs).
+ * La logique du tirage est dans js/modules/roulette.js.
+ */
+document.addEventListener('DOMContentLoaded', function () {
     const minSlider = document.getElementById('min');
     const maxSlider = document.getElementById('max');
     const minValue = document.getElementById('min-value');
@@ -7,12 +10,20 @@ document.addEventListener('DOMContentLoaded', function() {
     const rangeMin = document.getElementById('range-min');
     const rangeMax = document.getElementById('range-max');
     const rangeGap = document.getElementById('range-gap');
-    const resultContainer = document.getElementById('quoteContainer');
 
-    // Fonction de mise à jour des valeurs affichées
+    if (!minSlider || !maxSlider) return;
+
+    /** Remplit la piste jusqu'au curseur (WebKit n'a pas d'équivalent à ::-moz-range-progress). */
+    function paintFill(slider) {
+        const min = parseFloat(slider.min);
+        const max = parseFloat(slider.max);
+        const ratio = max > min ? (parseFloat(slider.value) - min) / (max - min) : 1;
+        slider.style.setProperty('--fill', `${Math.round(ratio * 100)}%`);
+    }
+
     function updateDisplayValues() {
-        const min = parseInt(minSlider.value);
-        const max = parseInt(maxSlider.value);
+        const min = parseInt(minSlider.value, 10);
+        const max = parseInt(maxSlider.value, 10);
         const gap = max - min;
 
         minValue.textContent = min;
@@ -21,35 +32,22 @@ document.addEventListener('DOMContentLoaded', function() {
         rangeMax.textContent = max;
         rangeGap.textContent = gap;
 
-        // Changer la couleur de l'écart selon sa validité
+        // Couleur de l'écart selon sa largeur
         if (gap < 10) {
-            rangeGap.className = 'badge bg-danger';
+            rangeGap.className = 'chip chip--bad';
         } else if (gap < 30) {
-            rangeGap.className = 'badge bg-warning';
+            rangeGap.className = 'chip chip--gold';
         } else {
-            rangeGap.className = 'badge bg-success';
+            rangeGap.className = 'chip chip--ok';
         }
+
+        paintFill(minSlider);
+        paintFill(maxSlider);
     }
 
-    // Écouteurs d'événements pour les sliders
     minSlider.addEventListener('input', updateDisplayValues);
     maxSlider.addEventListener('input', updateDisplayValues);
+    maxSlider.addEventListener('range:sync', updateDisplayValues);
 
-    // Initialisation
     updateDisplayValues();
-
-    // Intercepter les soumissions de formulaire pour le module Roulette
-    const form = document.getElementById('roulette-form');
-    form.addEventListener('submit', function(e) {
-        e.preventDefault();
-
-        // Afficher le conteneur de résultat s'il est caché
-        if (resultContainer.style.display === 'none') {
-            resultContainer.style.display = 'block';
-            resultContainer.scrollIntoView({
-                behavior: 'smooth',
-                block: 'center'
-            });
-        }
-    });
 });

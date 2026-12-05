@@ -1,26 +1,27 @@
-
-document.addEventListener('DOMContentLoaded', function() {
+/*
+ * Page FAQ : recherche dans les questions et réponses.
+ */
+document.addEventListener('DOMContentLoaded', function () {
     const searchInput = document.getElementById('faq-search');
-    const faqCategories = document.querySelectorAll('.faq-category');
+    const categories = document.querySelectorAll('.faq-category');
+    const noResults = document.getElementById('no-results-message');
 
-    // Fonction de recherche
+    if (!searchInput) return;
+
     function searchFAQ() {
-        const searchTerm = searchInput.value.toLowerCase();
+        const searchTerm = searchInput.value.trim().toLowerCase();
         let hasVisibleItems = false;
 
-        faqCategories.forEach(category => {
+        categories.forEach((category) => {
             let categoryHasVisible = false;
-            const items = category.querySelectorAll('.faq-item');
 
-            items.forEach(item => {
-                const keywords = item.getAttribute('data-keywords') || '';
-                const title = item.querySelector('.accordion-button').textContent;
-                const content = item.querySelector('.accordion-body').textContent;
-
-                const searchText = (keywords + ' ' + title + ' ' + content).toLowerCase();
+            category.querySelectorAll('.faq-item').forEach((item) => {
+                const searchText = ((item.dataset.keywords || '') + ' ' + item.textContent).toLowerCase();
                 const isVisible = searchTerm === '' || searchText.includes(searchTerm);
 
-                item.style.display = isVisible ? 'block' : 'none';
+                item.hidden = !isVisible;
+                // Ouvre les réponses trouvées pour que le texte cherché soit visible
+                item.open = searchTerm !== '' && isVisible;
 
                 if (isVisible) {
                     categoryHasVisible = true;
@@ -28,39 +29,20 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
             });
 
-            // Masquer la catégorie si aucun élément n'est visible
-            category.style.display = categoryHasVisible ? 'block' : 'none';
+            category.hidden = !categoryHasVisible;
         });
 
-        // Afficher un message si aucun résultat
-        let noResultsMessage = document.getElementById('no-results-message');
-        if (!hasVisibleItems && searchTerm !== '') {
-            if (!noResultsMessage) {
-                noResultsMessage = document.createElement('div');
-                noResultsMessage.id = 'no-results-message';
-                noResultsMessage.className = 'alert alert-info text-center';
-                noResultsMessage.innerHTML = `
-                            <i class="fas fa-search"></i>
-                            <strong>Aucun résultat trouvé pour "${searchTerm}"</strong><br>
-                            <small>Essayez des mots-clés différents ou 
-                            <a href="https://discord.gg/nBuZ9vJ" target="_blank">contactez-nous sur Discord</a></small>
-                        `;
-                document.querySelector('.container').appendChild(noResultsMessage);
-            } else {
-                noResultsMessage.querySelector('strong').innerHTML = `Aucun résultat trouvé pour "${searchTerm}"`;
-                noResultsMessage.style.display = 'block';
-            }
-        } else if (noResultsMessage) {
-            noResultsMessage.style.display = 'none';
+        if (noResults) {
+            noResults.querySelector('[data-ref="term"]').textContent = searchInput.value.trim();
+            noResults.hidden = hasVisibleItems;
         }
     }
 
-    // Écouteur d'événement pour la recherche
     searchInput.addEventListener('input', searchFAQ);
 
-    // Raccourci clavier pour focus sur recherche
-    document.addEventListener('keydown', function(e) {
-        if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+    // Ctrl/Cmd + K : aller à la recherche
+    document.addEventListener('keydown', function (e) {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
             e.preventDefault();
             searchInput.focus();
         }

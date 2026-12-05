@@ -10,12 +10,11 @@ const dungeon = new Dungeon(game);
 
 const Common = {
     /**
-     * Initialise les dépendances communes
+     * Vérifie que les données du jeu sont chargées
      */
     init() {
-        // Vérifier que DONJONS_DATA est disponible
-        if (typeof dungeon.datas === 'undefined') {
-            console.error('DONJONS_DATA non trouvé. Assurez-vous que donjons.js est chargé avant ce script.');
+        if (typeof dungeon.datas === 'undefined' || !Array.isArray(dungeon.datas.donjons)) {
+            console.error('Données des donjons introuvables. Assurez-vous que donjons.js est chargé avant ce script.');
             return false;
         }
         return true;
@@ -25,30 +24,14 @@ const Common = {
      * Utilitaires DOM simplifiés
      */
     dom: {
-        /**
-         * Sélecteur simplifié
-         * @param {string} selector - Sélecteur CSS
-         * @returns {Element|null}
-         */
         $(selector) {
             return document.querySelector(selector);
         },
 
-        /**
-         * Sélecteur multiple simplifié
-         * @param {string} selector - Sélecteur CSS
-         * @returns {NodeList}
-         */
         $$(selector) {
             return document.querySelectorAll(selector);
         },
 
-        /**
-         * Ajoute un événement
-         * @param {Element} element - Élément DOM
-         * @param {string} event - Type d'événement
-         * @param {Function} callback - Fonction de rappel
-         */
         on(element, event, callback) {
             if (element) {
                 element.addEventListener(event, callback);
@@ -56,28 +39,26 @@ const Common = {
         },
 
         /**
-         * Crée un élément HTML
-         * @param {string} tag - Tag HTML
-         * @param {Object} attributes - Attributs
-         * @param {string} content - Contenu
-         * @returns {Element}
+         * Échappe une chaîne avant de l'insérer dans du HTML
+         * @param {*} value - Valeur à échapper
+         * @returns {string}
          */
-        create(tag, attributes = {}, content = '') {
-            const element = document.createElement(tag);
-            
-            Object.keys(attributes).forEach(key => {
-                if (key === 'className') {
-                    element.className = attributes[key];
-                } else {
-                    element.setAttribute(key, attributes[key]);
-                }
-            });
-            
-            if (content) {
-                element.innerHTML = content;
-            }
-            
-            return element;
+        escape(value) {
+            return String(value ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        },
+
+        /**
+         * Icône du sprite SVG
+         * @param {string} name - Nom de l'icône (sans le préfixe i-)
+         * @returns {string}
+         */
+        icon(name) {
+            return `<svg class="icon" aria-hidden="true"><use href="#i-${name}"/></svg>`;
         }
     },
 
@@ -87,30 +68,19 @@ const Common = {
     validation: {
         /**
          * Vérifie si une fourchette de niveaux est valide
-         * @param {number} min - Niveau minimum
-         * @param {number} max - Niveau maximum
          * @returns {Object} {valid: boolean, message: string}
          */
         validateNiveauRange(min, max) {
             if (isNaN(min) || isNaN(max)) {
-                return {
-                    valid: false,
-                    message: "Les niveaux doivent être des nombres valides."
-                };
+                return { valid: false, message: "Les niveaux doivent être des nombres valides." };
             }
 
             if (min > max) {
-                return {
-                    valid: false,
-                    message: "Le niveau minimum ne peut pas être supérieur au niveau maximum."
-                };
+                return { valid: false, message: "Le niveau minimum ne peut pas être supérieur au niveau maximum." };
             }
 
             if (max - min < 10) {
-                return {
-                    valid: false,
-                    message: "La fourchette doit être d'au moins 10 niveaux."
-                };
+                return { valid: false, message: "La fourchette doit être d'au moins 10 niveaux." };
             }
 
             const config = dungeon.datas.config;
@@ -121,10 +91,7 @@ const Common = {
                 };
             }
 
-            return {
-                valid: true,
-                message: "Fourchette valide."
-            };
+            return { valid: true, message: "Fourchette valide." };
         }
     },
 
@@ -132,40 +99,28 @@ const Common = {
      * Utilitaires d'affichage
      */
     display: {
-        /**
-         * Affiche un message d'erreur
-         * @param {string} message - Message d'erreur
-         * @param {Element} container - Conteneur pour l'affichage
-         */
         showError(message, container) {
             if (!container) return;
-            
+
             container.innerHTML = `
-                <div class="alert alert-danger" role="alert">
-                    <strong>Erreur :</strong> ${message}
+                <div class="notice notice--error" role="alert">
+                    ${Common.dom.icon('alert')}
+                    <p><strong>Oups :</strong> ${Common.dom.escape(message)}</p>
                 </div>
             `;
         },
 
-        /**
-         * Affiche un message d'information
-         * @param {string} message - Message d'information
-         * @param {Element} container - Conteneur pour l'affichage
-         */
         showInfo(message, container) {
             if (!container) return;
-            
+
             container.innerHTML = `
-                <div class="alert alert-info" role="alert">
-                    ${message}
+                <div class="notice" role="status">
+                    ${Common.dom.icon('info')}
+                    <p>${message}</p>
                 </div>
             `;
         },
 
-        /**
-         * Vide le contenu d'un conteneur
-         * @param {Element} container - Conteneur à vider
-         */
         clear(container) {
             if (container) {
                 container.innerHTML = '';
@@ -177,11 +132,6 @@ const Common = {
      * Utilitaires de formatage
      */
     format: {
-        /**
-         * Formate la liste des succès
-         * @param {Array} succes - Tableau des succès
-         * @returns {string}
-         */
         formatSucces(succes) {
             if (!Array.isArray(succes) || succes.length === 0) {
                 return 'Aucun succès spécifique';
@@ -191,11 +141,9 @@ const Common = {
 
         /**
          * Nettoie le texte des caractères spéciaux d'encodage
-         * @param {string} text - Texte à nettoyer
-         * @returns {string}
          */
         cleanText(text) {
-            return text
+            return String(text ?? '')
                 .replace(/Ã‰/g, 'É')
                 .replace(/Ã /g, 'à')
                 .replace(/Ã©/g, 'é')
@@ -209,66 +157,90 @@ const Common = {
     },
 
     /**
-     * Animation simple pour les transitions
+     * Fiche détaillée d'un donjon, dans un <dialog> natif
+     */
+    details: {
+        dialog: null,
+
+        show(donjon) {
+            if (!donjon) return;
+
+            const { escape, icon } = Common.dom;
+            const clean = Common.format.cleanText;
+            const rows = [
+                ['Boss', clean(donjon.boss)],
+                ['Niveau', donjon.niveau],
+                ['Zone', clean(donjon.zone)],
+                ['Position', donjon.position],
+                ['Clef', clean(donjon.clef)],
+                ['Succès', Common.format.formatSucces(donjon.succes)],
+            ];
+
+            if (!this.dialog) {
+                this.dialog = document.createElement('dialog');
+                this.dialog.className = 'dialog';
+                this.dialog.setAttribute('aria-labelledby', 'donjonDialogTitle');
+                // Un clic sur le fond (hors de la boîte) ferme la fiche.
+                this.dialog.addEventListener('click', (event) => {
+                    if (event.target === this.dialog || event.target.closest('[data-close-dialog]')) {
+                        this.dialog.close();
+                    }
+                });
+                document.body.appendChild(this.dialog);
+            }
+
+            this.dialog.innerHTML = `
+                <header class="dialog-head">
+                    <span class="dungeon-img">
+                        <img src="${escape(donjon.imageSource)}" alt="" onerror="this.remove()">
+                    </span>
+                    <div>
+                        <p class="eyebrow">Niveau ${escape(donjon.niveau)}</p>
+                        <h2 id="donjonDialogTitle">${escape(clean(donjon.donjon))}</h2>
+                    </div>
+                    <button type="button" class="dialog-close" data-close-dialog aria-label="Fermer">${icon('close')}</button>
+                </header>
+                <div class="dialog-body">
+                    <dl class="details">
+                        ${rows.map(([label, value]) => `
+                            <div>
+                                <dt>${label}</dt>
+                                <dd>${escape(value || '—')}</dd>
+                            </div>
+                        `).join('')}
+                    </dl>
+                </div>
+            `;
+
+            this.dialog.showModal();
+        }
+    },
+
+    /**
+     * Animations simples
      */
     animation: {
         /**
-         * Fait apparaître un élément avec une animation simple
-         * @param {Element} element - Élément à animer
+         * Affiche un élément masqué par l'attribut hidden, en rejouant son animation d'entrée
          */
         fadeIn(element) {
             if (!element) return;
-            
-            element.style.opacity = '0';
-            element.style.display = 'block';
-            
-            let opacity = 0;
-            const timer = setInterval(() => {
-                if (opacity >= 1) {
-                    clearInterval(timer);
-                }
-                element.style.opacity = opacity;
-                opacity += 0.05;
-            }, 10);
+
+            element.hidden = false;
+            element.style.animation = 'none';
+            void element.offsetWidth;
+            element.style.animation = '';
         },
 
-        /**
-         * Animation de "shake" pour les erreurs
-         * @param {Element} element - Élément à animer
-         */
         shake(element) {
             if (!element) return;
-            
-            element.style.animation = 'shake 0.5s';
-            setTimeout(() => {
-                element.style.animation = '';
-            }, 500);
+
+            element.classList.remove('shake');
+            void element.offsetWidth;
+            element.classList.add('shake');
         }
     }
 };
-
-// CSS pour les animations (ajouté dynamiquement)
-if (!document.querySelector('#common-animations')) {
-    const style = document.createElement('style');
-    style.id = 'common-animations';
-    style.textContent = `
-        @keyframes shake {
-            0%, 100% { transform: translateX(0); }
-            10%, 30%, 50%, 70%, 90% { transform: translateX(-2px); }
-            20%, 40%, 60%, 80% { transform: translateX(2px); }
-        }
-        
-        .fade-in {
-            animation: fadeIn 0.3s ease-in;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    `;
-    document.head.appendChild(style);
-}
 
 // Export pour utilisation dans d'autres modules
 if (typeof window !== 'undefined') {
