@@ -8,7 +8,8 @@
 class Dungeon {
     datas = {};
     constructor(game) {
-        this.loadDatas(game).then(() => console.log(`Données chargé pour le jeu ${game} !`));
+        // Promesse résolue une fois les données chargées : les modules l'attendent avant de s'initialiser.
+        this.ready = this.loadDatas(game);
     }
 
     /**

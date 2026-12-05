@@ -1,210 +1,153 @@
 <!DOCTYPE html>
 <html lang="fr">
-
-<?php
-    include "partials/head.php";
-?>
-
+<?php include "partials/head.php"; ?>
 <body data-page="home">
-<!-- Menu de navigation -->
 <?php include "partials/menu.php"; ?>
 
-<!-- Section héro -->
-<section class="hero-section">
-    <div class="container text-center">
-        <h1 class="hero-title fade-in">Roulette à donjons</h1>
-        <p class="hero-subtitle fade-in">Laissez Écaflip vous guider dans le choix de votre prochaine aventure !</p>
-
-        <div class="fade-in">
-            <img src="img/ui/logo_ecaflip.png" alt="Dé d'Écaflip" class="hero-logo">
+<main id="contenu" class="page">
+    <!-- En-tête -->
+    <section class="hero">
+        <div>
+            <p class="eyebrow">Dofus · Tirage de donjons</p>
+            <h1>Roulette <em>à donjons</em></h1>
+            <p class="lead">Toute la guilde veut faire un donjon, mais personne n'arrive à choisir lequel ? Laissez Écaflip trancher : il tire au sort votre prochaine aventure dans la fourchette de niveaux de votre groupe.</p>
+            <div class="hero-actions">
+                <a href="roulette" class="btn btn--rose btn--lg">
+                    <svg class="icon" aria-hidden="true"><use href="#i-dice"/></svg>Lancer la roulette
+                </a>
+                <a href="livre" class="btn btn--ghost btn--lg">
+                    <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Tous les donjons
+                </a>
+            </div>
         </div>
+        <div class="hero-art">
+            <div class="medallion">
+                <div class="medallion-inner">
+                    <img src="img/ui/logo_ecaflip.png" alt="Le dé d'Écaflip" width="160" height="160">
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <div class="fade-in">
-            <a href="roulette" class="cta-button">
-                <i class="fas fa-dice"></i> Lancer la roulette
+    <!-- Fonctionnalités -->
+    <section class="section grid grid--3">
+        <article class="card feature reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-dice"/></svg></span>
+            <h3>Tirage aléatoire</h3>
+            <p>Réglez la fourchette de niveaux de votre équipe : Écaflip choisit un donjon adapté, avec son boss et sa clef.</p>
+            <div class="card-actions">
+                <a href="roulette" class="btn btn--dark btn--sm">Essayer maintenant</a>
+            </div>
+        </article>
+        <article class="card feature reveal">
+            <span class="card-icon card-icon--gold"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+            <h3>Base complète</h3>
+            <p>Plus de 120 donjons répertoriés : boss, position, clefs, succès… Recherchez et triez comme bon vous semble.</p>
+            <div class="card-actions">
+                <a href="livre" class="btn btn--ghost btn--sm">Explorer le livre</a>
+            </div>
+        </article>
+        <article class="card feature reveal">
+            <span class="card-icon card-icon--leaf"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <h3>Partout avec vous</h3>
+            <p>Ordinateur, tablette ou téléphone : l'outil s'adapte à votre écran, en thème clair comme en thème sombre.</p>
+        </article>
+    </section>
+
+    <!-- Origine -->
+    <section class="section card reveal">
+        <div class="split">
+            <div class="prose">
+                <p class="eyebrow">La légende</p>
+                <h2 class="title">Ne savez-vous jamais quel donjon faire ?</h2>
+                <p>Vous êtes en guilde, tout le monde a envie de faire un donjon, mais personne n'arrive à se décider. Les débats s'éternisent, les idées fusent dans tous les sens…</p>
+                <p><strong>Mais n'ayez crainte !</strong> Grâce à nos contacts privilégiés au sein de l'Inglorium, nous avons obtenu la bénédiction d'<strong>Écaflip</strong> pour vous proposer cet outil. Désormais, l'avis impartial du dieu de la chance sera là pour vous départager.</p>
+            </div>
+            <div class="split-aside">
+                <img src="img/ui/eca.png" alt="" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Communauté : retours des joueurs (datas/temoignages.json), les entrées sans message sont ignorées -->
+    <?php
+    $temoignages = json_decode(@file_get_contents(__DIR__ . '/../datas/temoignages.json') ?: '{}', true)['temoignages'] ?? [];
+    $temoignages = array_values(array_filter($temoignages, fn($t) => trim($t['message'] ?? '') !== ''));
+    ?>
+    <?php if ($temoignages): ?>
+    <?php
+    // Une série d'au moins 6 cartes, affichée deux fois : la seconde prend le relais de la première
+    // et le défilement boucle sans à-coup quelle que soit la largeur de l'écran.
+    $serie = $temoignages;
+    while (count($serie) < 6) {
+        $serie = array_merge($serie, $temoignages);
+    }
+    ?>
+    <section class="section reveal">
+        <div class="section-head">
+            <p class="eyebrow">Communauté</p>
+            <h2>Ils ont laissé faire le hasard</h2>
+            <p>Quelques retours envoyés par les joueuses et joueurs. Les vôtres sont précieux !</p>
+        </div>
+        <div class="marquee" style="--marquee-duration: <?= count($serie) * 7 ?>s">
+            <?php foreach ([0, 1] as $copie): ?>
+                <ul class="marquee-group"<?= $copie ? ' aria-hidden="true"' : '' ?>>
+                    <?php foreach ($serie as $i => $temoignage): ?>
+                        <?php // Les lecteurs d'écran ne lisent chaque retour qu'une fois. ?>
+                        <li<?= !$copie && $i >= count($temoignages) ? ' aria-hidden="true"' : '' ?>>
+                            <figure class="quote">
+                                <blockquote><?= htmlspecialchars(trim($temoignage['message'])) ?></blockquote>
+                                <figcaption><?= htmlspecialchars($temoignage['auteur'] ?? 'Anonyme') ?></figcaption>
+                            </figure>
+                        </li>
+                    <?php endforeach; ?>
+                </ul>
+            <?php endforeach; ?>
+        </div>
+    </section>
+    <?php endif; ?>
+
+    <!-- À propos -->
+    <section class="section card reveal">
+        <div class="split">
+            <div class="prose">
+                <p class="eyebrow">À propos du projet</p>
+                <p>Cet outil a été créé à l'origine pour <a href="https://camelia-studio.org/sufokia/" target="_blank" rel="noopener">La Compagnie de Sufokia</a>, guilde du serveur <strong>Orukam</strong>.</p>
+                <p>Il est développé bénévolement par la branche <strong>CILA</strong> de l'association <strong>Camélia Studio</strong>. Nous croyons aux valeurs du libre : l'outil est entièrement gratuit et son code source est public.</p>
+                <p>Projet à jour avec <span class="games-with-version"></span>.</p>
+            </div>
+            <div class="split-aside">
+                <a href="https://camelia-studio.org" target="_blank" rel="noopener" aria-label="Site de Camélia Studio">
+                    <img src="img/ui/logo_camelia.png" alt="Camélia Studio" loading="lazy">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appel -->
+    <section class="section cta reveal">
+        <p class="eyebrow">Projet bénévole</p>
+        <h2>Un coup de pouce pour Écaflip ?</h2>
+        <p>Une question, un souci ou l'envie de soutenir Camélia Studio : on vous attend sur Discord.</p>
+        <div class="card-actions card-actions--center">
+            <a href="soutenir" class="btn btn--rose">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Soutenir le projet
+            </a>
+            <a href="faq" class="btn btn--ghost">
+                <svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>FAQ
+            </a>
+            <a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener" class="btn btn--ghost">
+                <svg class="icon" aria-hidden="true"><use href="#i-discord"/></svg>Discord
             </a>
         </div>
-    </div>
-</section>
+    </section>
+</main>
 
-<!-- Contenu principal -->
-<div class="main-container">
-    <div class="container">
-        <!-- Présentation -->
-        <div class="content-card slide-up">
-            <div class="row align-items-center">
-                <div class="col-lg-8">
-                    <h2 class="text-primary mb-3">
-                        <i class="fas fa-question-circle"></i>
-                        Ne savez-vous jamais quel donjon faire ?
-                    </h2>
-                    <p class="lead mb-4">
-                        Voici la situation : vous êtes en guilde, tout le monde a envie de faire un donjon,
-                        mais personne n'arrive à se décider sur lequel choisir.
-                        Les débats s'éternisent, les idées fusent dans tous les sens...
-                    </p>
-                    <p class="mb-4">
-                        <strong>Mais n'ayez crainte !</strong> Grâce à nos contacts privilégiés au sein de l'Inglorium,
-                        nous avons obtenu la bénédiction d'<strong>Écaflip</strong> pour vous proposer cet outil exceptionnel.
-                    </p>
-                    <p class="mb-0">
-                        Fini les débats sans fin ! Désormais, l'avis impartial du dieu de la chance
-                        sera là pour vous départager et choisir votre prochaine aventure.
-                    </p>
-                </div>
-                <div class="col-lg-4 text-center">
-                    <i class="fas fa-dice-six text-primary" style="font-size: 6rem; opacity: 0.3;"></i>
-                </div>
-            </div>
-        </div>
-
-        <!-- Fonctionnalités -->
-        <div class="row">
-            <div class="col-md-4 mb-4">
-                <div class="content-card text-center h-100 slide-up">
-                    <div class="mb-3">
-                        <i class="fas fa-dice text-primary" style="font-size: 3rem;"></i>
-                    </div>
-                    <h4 class="text-primary">Tirage aléatoire</h4>
-                    <p class="mb-3">
-                        Sélectionnez votre fourchette de niveaux et laissez Écaflip
-                        choisir le donjon parfait pour votre équipe.
-                    </p>
-                    <a href="roulette" class="btn btn-primary">
-                        <i class="fas fa-play"></i> Essayer maintenant
-                    </a>
-                </div>
-            </div>
-
-            <div class="col-md-4 mb-4">
-                <div class="content-card text-center h-100 slide-up">
-                    <div class="mb-3">
-                        <i class="fas fa-book text-primary" style="font-size: 3rem;"></i>
-                    </div>
-                    <h4 class="text-primary">Base complète</h4>
-                    <p class="mb-3">
-                        Consultez la liste complète des 120+ donjons avec tous les détails :
-                        boss, position, clefs, succès...
-                    </p>
-                    <a href="livre" class="btn btn-primary">
-                        <i class="fas fa-search"></i> Explorer
-                    </a>
-                </div>
-            </div>
-
-            <div class="col-md-4 mb-4">
-                <div class="content-card text-center h-100 slide-up">
-                    <div class="mb-3">
-                        <i class="fas fa-mobile-alt text-primary" style="font-size: 3rem;"></i>
-                    </div>
-                    <h4 class="text-primary">100% Responsive</h4>
-                    <p class="mb-3">
-                        Utilisez l'outil sur votre ordinateur, tablette ou smartphone.
-                        Interface optimisée pour tous les écrans.
-                    </p>
-                    <a href="#" class="btn btn-outline-primary" onclick="alert('Vous y êtes déjà ! 😊')">
-                        <i class="fas fa-check"></i> Parfait !
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Carrousel des captures d'écran des joueurs -->
-        <div class="content-card">
-            <h3 class="text-center text-primary mb-4">
-                <i class="fas fa-users"></i> La communauté utilise la roulette
-            </h3>
-            <div class="carousel-container">
-                <div class="carousel-figure">
-                    <img src="img/ui/carrousel/gg-ez.png" alt="Capture d'écran - Gg-Ez">
-                    <img src="img/ui/carrousel/hidsad.png" alt="Capture d'écran - Hidsad">
-                    <img src="img/ui/carrousel/nerf-this-x.png" alt="Capture d'écran - Nerf-This-X">
-                    <img src="img/ui/carrousel/jmeposesurladalle.png" alt="Capture d'écran - Jmeposesurladalle">
-                    <img src="img/ui/carrousel/okita-souji.png" alt="Capture d'écran - Okita-Souji">
-                </div>
-            </div>
-            <p class="text-center text-muted mt-3">
-                <small>Vos retours sont précieux !</small>
-            </p>
-        </div>
-
-        <!-- Informations sur le projet -->
-        <div class="content-card">
-            <div class="row">
-                <div class="col-lg-8">
-                    <h3 class="text-primary mb-3">
-                        <i class="fas fa-info-circle"></i> À propos du projet
-                    </h3>
-                    <p>
-                        Cet outil a été créé originellement pour
-                        <a href="https://camelia-studio.org/sufokia/"
-                           target="_blank" rel="noopener">La Compagnie de Sufokia</a>,
-                        guilde du serveur <strong>Orukam</strong>.
-                    </p>
-                    <p>
-                        Le projet est développé bénévolement par la branche <strong>CILA</strong>
-                        de l'association <strong>Camélia Studio</strong>. Nous croyons aux valeurs
-                        du libre et de l'ouverture, c'est pourquoi cet outil est entièrement gratuit
-                        et son code source est disponible publiquement.
-                    </p>
-                    <p class="mb-0">
-                        Projet à jour avec <span class="games-with-version"></span>.
-                    </p>
-                </div>
-                <div class="col-lg-4 text-center">
-                    <div class="mt-3">
-                        <a href="https://camelia-studio.org" target="_blank" rel="noopener" class="d-block mb-2">
-                            <img src="img/ui/logo_camelia.png" alt="Camélia Studio" class="img-fluid" style="max-height: 200px;">
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Actions rapides -->
-        <div class="row">
-            <div class="col-md-6 mb-3">
-                <div class="content-card text-center">
-                    <h4 class="text-primary">
-                        <i class="fas fa-heart"></i> Soutenir le projet
-                    </h4>
-                    <p class="mb-3">
-                        Si vous appréciez cet outil, vous pouvez soutenir Camélia Studio
-                        pour l'encourager à développer d'autres projets.
-                    </p>
-                    <a href="soutenir" class="btn btn-outline-primary">
-                        <i class="fas fa-donate"></i> En savoir plus
-                    </a>
-                </div>
-            </div>
-
-            <div class="col-md-6 mb-3">
-                <div class="content-card text-center">
-                    <h4 class="text-primary">
-                        <i class="fas fa-question-circle"></i> Besoin d'aide ?
-                    </h4>
-                    <p class="mb-3">
-                        Des questions sur l'utilisation ? Un problème technique ?
-                        Consultez notre FAQ ou rejoignez-nous sur Discord.
-                    </p>
-                    <a href="faq" class="btn btn-outline-primary me-2">
-                        <i class="fas fa-book"></i> FAQ
-                    </a>
-                    <a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener" class="btn btn-outline-primary">
-                        <i class="fab fa-discord"></i> Discord
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<?php include_once 'partials/footer.php'; ?>
+<?php include 'partials/footer.php'; ?>
 
 <?php
-$scripts = ['js/scroll.js', 'js/game.js'];
-include_once 'partials/scripts.php';
+$scripts = ['js/game.js'];
+include 'partials/scripts.php';
 ?>
 </body>
-
 </html>

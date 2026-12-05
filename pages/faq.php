@@ -1,430 +1,218 @@
 <!DOCTYPE html>
 <html lang="fr">
-
-<!--<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAQ - Roulette à donjons</title>
-
-    <meta name="description" content="Foire aux questions de la Roulette à donjons : solutions aux problèmes courants, aide à l'utilisation et support technique.">
-    <meta name="keywords" content="faq, aide, support, problèmes, javascript, mobile, responsive">
-
-    <link rel="icon" href="/index.php" type="image/x-icon">
-
-
-</head>-->
-
 <?php
+$pageName = 'FAQ';
+$description = "Foire aux questions de la Roulette à donjons : solutions aux problèmes courants, aide à l'utilisation et support.";
+$keywords = "faq, aide, support, problèmes, javascript, mobile, responsive";
 include "partials/head.php";
 ?>
 <body data-page="faq">
-    <!-- Menu de navigation -->
-    <?php include "partials/menu.php"; ?>
-    
-    <!-- Contenu principal -->
-    <div class="main-container">
-        <div class="container">
-            <!-- En-tête -->
-            <div class="content-card text-center fade-in">
-                <h1 class="text-primary mb-3">
-                    <i class="fas fa-question-circle"></i> Foire aux questions
-                </h1>
-                <p class="lead text-muted">
-                    Solutions aux problèmes les plus fréquents et aide à l'utilisation
-                </p>
-                <div class="mt-3">
-                    <img src="img/ui/logo_ecaflip.png" alt="Écaflip" class="img-fluid" style="max-width: 100px;"
-                         onerror="this.style.display='none'">
-                </div>
-            </div>
-            
-            <!-- Recherche dans la FAQ -->
-            <div class="content-card slide-up">
-                <div class="input-group">
-                    <span class="input-group-text">
-                        <i class="fas fa-search"></i>
-                    </span>
-                    <input type="text" 
-                           id="faq-search" 
-                           class="form-control" 
-                           placeholder="Rechercher dans la FAQ..."
-                           aria-label="Recherche dans la FAQ">
-                </div>
-            </div>
-            
-            <!-- FAQ - Problèmes techniques -->
-            <div class="content-card slide-up faq-category" data-category="technique">
-                <h2 class="text-primary mb-4">
-                    <i class="fas fa-cog"></i> Problèmes techniques
-                </h2>
-                
-                <div class="accordion" id="accordionTechnique">
-                    <div class="accordion-item faq-item" data-keywords="bouton donjon affichage javascript">
-                        <h3 class="accordion-header" id="headingTech1">
-                            <button class="accordion-button collapsed" type="button" 
-                                    data-bs-toggle="collapse" data-bs-target="#collapseTech1">
-                                <i class="fas fa-exclamation-triangle text-warning me-2"></i>
-                                J'ai cliqué sur le bouton, mais aucun donjon ne s'affiche, pourquoi ?
-                            </button>
-                        </h3>
-                        <div id="collapseTech1" class="accordion-collapse collapse" data-bs-parent="#accordionTechnique">
-                            <div class="accordion-body">
-                                <p><strong>Causes possibles :</strong></p>
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <h6 class="text-primary">1. Fourchette de niveaux trop petite</h6>
-                                        <p class="small">
-                                            La fourchette de niveaux que vous avez choisie est probablement trop petite 
-                                            et aucun donjon n'est contenu dans cet intervalle. 
-                                            <strong>Solution :</strong> Élargissez votre fourchette à au moins 10 niveaux.
-                                        </p>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <h6 class="text-primary">2. JavaScript désactivé</h6>
-                                        <p class="small">
-                                            Le site utilise JavaScript pour fonctionner. Vérifiez que votre navigateur 
-                                            autorise bien l'utilisation de JavaScript et que votre bloqueur de publicités 
-                                            ne bloque pas les scripts (il n'y a aucune publicité chez nous !).
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="alert alert-info mt-3">
-                                    <strong>Note v3 :</strong> Depuis la version 3, l'outil n'utilise plus de dépendances 
-                                    externes, ce qui réduit considérablement les problèmes de compatibilité.
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion-item faq-item" data-keywords="mobile tablette affichage responsive design">
-                        <h3 class="accordion-header" id="headingTech2">
-                            <button class="accordion-button collapsed" type="button" 
-                                    data-bs-toggle="collapse" data-bs-target="#collapseTech2">
-                                <i class="fas fa-mobile-alt text-success me-2"></i>
-                                L'outil fonctionne-t-il sur mobile et tablette ?
-                            </button>
-                        </h3>
-                        <div id="collapseTech2" class="accordion-collapse collapse" data-bs-parent="#accordionTechnique">
-                            <div class="accordion-body">
-                                <div class="alert alert-success">
-                                    <h6 class="alert-heading">
-                                        <i class="fas fa-check-circle"></i> Bonne nouvelle !
-                                    </h6>
-                                    <p class="mb-0">
-                                        Depuis la <strong>version 3.0</strong>, notre outil est entièrement optimisé 
-                                        pour une utilisation sur smartphones et tablettes. L'interface s'adapte 
-                                        automatiquement à la taille de votre écran.
-                                    </p>
-                                </div>
-                                
-                                <div class="row mt-3">
-                                    <div class="col-md-4 text-center">
-                                        <i class="fas fa-mobile-alt fa-2x text-success mb-2"></i>
-                                        <h6>Smartphones</h6>
-                                        <p class="small text-muted">Interface tactile optimisée</p>
-                                    </div>
-                                    <div class="col-md-4 text-center">
-                                        <i class="fas fa-tablet-alt fa-2x text-info mb-2"></i>
-                                        <h6>Tablettes</h6>
-                                        <p class="small text-muted">Affichage adaptatif</p>
-                                    </div>
-                                    <div class="col-md-4 text-center">
-                                        <i class="fas fa-desktop fa-2x text-primary mb-2"></i>
-                                        <h6>Ordinateurs</h6>
-                                        <p class="small text-muted">Expérience complète</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion-item faq-item" data-keywords="lent chargement performance">
-                        <h3 class="accordion-header" id="headingTech3">
-                            <button class="accordion-button collapsed" type="button" 
-                                    data-bs-toggle="collapse" data-bs-target="#collapseTech3">
-                                <i class="fas fa-clock text-warning me-2"></i>
-                                Le site est lent à charger, que faire ?
-                            </button>
-                        </h3>
-                        <div id="collapseTech3" class="accordion-collapse collapse" data-bs-parent="#accordionTechnique">
-                            <div class="accordion-body">
-                                <p><strong>Solutions :</strong></p>
-                                <ul>
-                                    <li><strong>Videz le cache de votre navigateur</strong> (Ctrl+F5 sur PC, Cmd+R sur Mac)</li>
-                                    <li><strong>Vérifiez votre connexion internet</strong></li>
-                                    <li><strong>Essayez un autre navigateur</strong> (Chrome, Firefox, Safari, Edge)</li>
-                                    <li><strong>Désactivez temporairement vos extensions</strong> de navigateur</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- FAQ - Utilisation -->
-            <div class="content-card slide-up faq-category" data-category="utilisation">
-                <h2 class="text-primary mb-4">
-                    <i class="fas fa-user"></i> Utilisation de l'outil
-                </h2>
-                
-                <div class="accordion" id="accordionUtilisation">
-                    <div class="accordion-item faq-item" data-keywords="easter egg donjon événementiel nowel vulkania">
-                        <h3 class="accordion-header" id="headingUse1">
-                            <button class="accordion-button collapsed" type="button" 
-                                    data-bs-toggle="collapse" data-bs-target="#collapseUse1">
-                                <i class="fas fa-calendar-times text-danger me-2"></i>
-                                Je ne tombe jamais sur les donjons événementiels, est-ce normal ?
-                            </button>
-                        </h3>
-                        <div id="collapseUse1" class="accordion-collapse collapse" data-bs-parent="#accordionUtilisation">
-                            <div class="accordion-body">
-                                <p><strong>Oui, c'est tout à fait normal !</strong></p>
-                                <p>
-                                    Nous avons fait le choix de ne pas intégrer les donjons qui ne sont pas 
-                                    accessibles tout au long de l'année à notre base de données. 
-                                    Cela inclut par exemple :
-                                </p>
-                                <ul>
-                                    <li>Les donjons de Nowel</li>
-                                    <li>Les donjons de Vulkania</li>
-                                    <li>Autres événements temporaires</li>
-                                </ul>
-                                <p class="text-muted">
-                                    <strong>Note :</strong> Nous voulons éviter de proposer des donjons 
-                                    inaccessibles au moment où vous utilisez l'outil.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion-item faq-item" data-keywords="recherche livre tri filtre">
-                        <h3 class="accordion-header" id="headingUse3">
-                            <button class="accordion-button collapsed" type="button" 
-                                    data-bs-toggle="collapse" data-bs-target="#collapseUse3">
-                                <i class="fas fa-search text-info me-2"></i>
-                                Comment utiliser la recherche dans le livre des donjons ?
-                            </button>
-                        </h3>
-                        <div id="collapseUse3" class="accordion-collapse collapse" data-bs-parent="#accordionUtilisation">
-                            <div class="accordion-body">
-                                <p><strong>La recherche v3 est très puissante !</strong></p>
-                                
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <h6 class="text-primary">Champs de recherche</h6>
-                                        <ul class="small">
-                                            <li>Nom du donjon</li>
-                                            <li>Nom du boss</li>
-                                            <li>Zone géographique</li>
-                                            <li>Position sur la carte</li>
-                                            <li>Type de clef</li>
-                                            <li>Succès associés</li>
-                                            <li>Niveau</li>
-                                        </ul>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <h6 class="text-primary">Exemples de recherche</h6>
-                                        <ul class="small">
-                                            <li><code>frigost</code> - Tous les donjons de Frigost</li>
-                                            <li><code>scarafeuille</code> - Donjon des Scarafeuilles</li>
-                                            <li><code>100</code> - Tous les donjons niveau 100</li>
-                                            <li><code>blitzkrieg</code> - Donjons avec ce succès</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                                
-                                <div class="alert alert-info mt-3">
-                                    <strong>Astuce :</strong> Utilisez <kbd>Ctrl</kbd> + <kbd>K</kbd> pour accéder 
-                                    rapidement au champ de recherche !
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- FAQ - Contribution -->
-            <div class="content-card slide-up faq-category" data-category="contribution">
-                <h2 class="text-primary mb-4">
-                    <i class="fas fa-hands-helping"></i> Contribution et support
-                </h2>
-                
-                <div class="accordion" id="accordionContribution">
-                    <div class="accordion-item faq-item" data-keywords="aider projet contribuer développement">
-                        <h3 class="accordion-header" id="headingCont1">
-                            <button class="accordion-button collapsed" type="button" 
-                                    data-bs-toggle="collapse" data-bs-target="#collapseCont1">
-                                <i class="fas fa-heart text-danger me-2"></i>
-                                Je souhaite aider le projet, comment puis-je le faire ?
-                            </button>
-                        </h3>
-                        <div id="collapseCont1" class="accordion-collapse collapse" data-bs-parent="#accordionContribution">
-                            <div class="accordion-body">
-                                <p><strong>Il y a différentes façons de nous aider :</strong></p>
-                                
-                                <div class="row">
-                                    <div class="col-md-6 mb-3">
-                                        <div class="border rounded p-3 h-100">
-                                            <h6 class="text-primary">
-                                                <i class="fas fa-share-alt"></i> Partagez !
-                                            </h6>
-                                            <p class="small mb-0">
-                                                Partagez le projet à votre entourage, votre guilde et vos amis ! 
-                                                C'est le meilleur moyen de nous aider.
-                                            </p>
-                                        </div>
-                                    </div>
-                                    
-                                    <div class="col-md-6 mb-3">
-                                        <div class="border rounded p-3 h-100">
-                                            <h6 class="text-primary">
-                                                <i class="fab fa-discord"></i> Rejoignez-nous
-                                            </h6>
-                                            <p class="small mb-2">
-                                                Venez <a href="https://discord.gg/nBuZ9vJ" target="_blank">sur Discord</a> 
-                                                discuter avec nous des améliorations et des bogues.
-                                            </p>
-                                            <a href="https://discord.gg/nBuZ9vJ" target="_blank" class="btn btn-outline-primary btn-sm">
-                                                <i class="fab fa-discord"></i> Rejoindre
-                                            </a>
-                                        </div>
-                                    </div>
-                                    
-                                    <div class="col-md-6 mb-3">
-                                        <div class="border rounded p-3 h-100">
-                                            <h6 class="text-primary">
-                                                <i class="fas fa-code"></i> Développez
-                                            </h6>
-                                            <p class="small mb-2">
-                                                Aidez directement au développement via notre 
-                                                <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank">Gitea</a>. 
-                                                Technologies : HTML, CSS, JavaScript.
-                                            </p>
-                                            <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" 
-                                               target="_blank" class="btn btn-outline-primary btn-sm">
-                                                <i class="fab fa-git-alt"></i> Contribuer
-                                            </a>
-                                        </div>
-                                    </div>
-                                    
-                                    <div class="col-md-6 mb-3">
-                                        <div class="border rounded p-3 h-100">
-                                            <h6 class="text-primary">
-                                                <i class="fas fa-donate"></i> Soutenez
-                                            </h6>
-                                            <p class="small mb-2">
-                                                Soutenez financièrement notre association 
-                                                <strong>Camélia Studio</strong> sur Tipeee pour l'hébergement et le développement.
-                                            </p>
-                                            <a href="/soutenir" class="btn btn-outline-primary btn-sm">
-                                                <i class="fas fa-heart"></i> Soutenir
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion-item faq-item" data-keywords="bug problème signaler ticket">
-                        <h3 class="accordion-header" id="headingCont2">
-                            <button class="accordion-button collapsed" type="button" 
-                                    data-bs-toggle="collapse" data-bs-target="#collapseCont2">
-                                <i class="fas fa-bug text-warning me-2"></i>
-                                Comment signaler un bug ou proposer une amélioration ?
-                            </button>
-                        </h3>
-                        <div id="collapseCont2" class="accordion-collapse collapse" data-bs-parent="#accordionContribution">
-                            <div class="accordion-body">
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <h6 class="text-primary">Discord (Recommandé)</h6>
-                                        <p class="small">
-                                            Rejoignez notre <a href="https://discord.gg/nBuZ9vJ" target="_blank">Discord</a> 
-                                            pour une discussion directe et rapide avec l'équipe.
-                                        </p>
-                                        <a href="https://discord.gg/nBuZ9vJ" target="_blank" class="btn btn-primary btn-sm">
-                                            <i class="fab fa-discord"></i> Discord
-                                        </a>
-                                    </div>
-                                    
-                                    <div class="col-md-6">
-                                        <h6 class="text-primary">Gitea (Technique)</h6>
-                                        <p class="small">
-                                            Ouvrez un ticket sur notre 
-                                            <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/issues" target="_blank">Gitea</a>
-                                            pour les bugs techniques.
-                                        </p>
-                                        <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/issues" 
-                                           target="_blank" class="btn btn-outline-primary btn-sm">
-                                            <i class="fas fa-bug"></i> Ticket
-                                        </a>
-                                    </div>
-                                </div>
-                                
-                                <div class="alert alert-warning mt-3">
-                                    <strong>Important :</strong> Avant d'ouvrir un ticket, vérifiez qu'un sujet 
-                                    similaire ne soit pas déjà ouvert pour éviter les doublons.
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Section d'aide supplémentaire -->
-            <div class="content-card slide-up">
-                <div class="text-center">
-                    <h3 class="text-primary mb-3">
-                        <i class="fas fa-question-circle"></i> Votre problème n'est toujours pas résolu ?
-                    </h3>
-                    <p class="text-muted mb-4">
-                        N'hésitez pas à nous contacter directement ! Nous sommes là pour vous aider.
-                    </p>
-                    
-                    <div class="row justify-content-center">
-                        <div class="col-md-6">
-                            <div class="d-grid gap-2">
-                                <a href="https://discord.gg/nBuZ9vJ" 
-                                   target="_blank" rel="noopener" 
-                                   class="btn btn-primary">
-                                    <i class="fab fa-discord"></i> Rejoindre notre Discord
-                                </a>
-                                <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/issues" 
-                                   target="_blank" rel="noopener" 
-                                   class="btn btn-outline-primary">
-                                    <i class="fas fa-bug"></i> Ouvrir un ticket sur Gitea
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Navigation -->
-            <div class="text-center mt-4">
-                <div class="btn-group" role="group">
-                    <a href="index" class="btn btn-outline-secondary">
-                        <i class="fas fa-home"></i> Accueil
-                    </a>
-                    <a href="roulette" class="btn btn-primary">
-                        <i class="fas fa-dice"></i> Essayer la roulette
-                    </a>
-                    <a href="infos" class="btn btn-outline-primary">
-                        <i class="fas fa-info-circle"></i> Plus d'infos
-                    </a>
-                </div>
-            </div>
+<?php include "partials/menu.php"; ?>
+
+<main id="contenu" class="page page--narrow">
+    <!-- En-tête -->
+    <section class="hero hero--compact">
+        <div>
+            <p class="eyebrow">Aide</p>
+            <h1>Foire <em>aux questions</em></h1>
+            <p class="lead">Les réponses aux questions les plus fréquentes et les solutions aux petits soucis techniques.</p>
         </div>
+    </section>
+
+    <!-- Recherche dans la FAQ -->
+    <section class="toolbar" aria-label="Recherche dans la FAQ">
+        <label class="search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <span class="sr-only">Rechercher dans la FAQ</span>
+            <input type="search" id="faq-search" placeholder="Rechercher dans la FAQ…" autocomplete="off">
+        </label>
+    </section>
+
+    <div id="faq-results">
+        <!-- Problèmes techniques -->
+        <section class="faq-category" data-category="technique">
+            <h2><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-cog"/></svg></span>Problèmes techniques</h2>
+            <div class="faq-list">
+                <details class="faq-item" data-keywords="bouton donjon affichage javascript">
+                    <summary>J'ai cliqué sur le bouton, mais aucun donjon ne s'affiche, pourquoi ?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <div class="faq-answer">
+                        <div class="grid grid--2">
+                            <div class="prose">
+                                <h4>1. Fourchette de niveaux trop petite</h4>
+                                <p>Aucun donjon n'est peut-être contenu dans l'intervalle choisi. <strong>Solution :</strong> élargissez votre fourchette à au moins 10 niveaux.</p>
+                            </div>
+                            <div class="prose">
+                                <h4>2. JavaScript désactivé</h4>
+                                <p>Le site a besoin de JavaScript. Vérifiez que votre navigateur l'autorise et que votre bloqueur de publicités ne bloque pas les scripts (il n'y a aucune publicité chez nous !).</p>
+                            </div>
+                        </div>
+                        <div class="notice">
+                            <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+                            <p><strong>Bon à savoir :</strong> l'outil n'utilise plus de bibliothèque externe, ce qui limite fortement les problèmes de compatibilité.</p>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="faq-item" data-keywords="mobile tablette affichage responsive design">
+                    <summary>L'outil fonctionne-t-il sur mobile et tablette ?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <div class="faq-answer">
+                        <div class="notice notice--ok">
+                            <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+                            <p><strong>Bonne nouvelle !</strong> L'outil est entièrement pensé pour les smartphones, tablettes et ordinateurs : l'interface s'adapte automatiquement à votre écran.</p>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="faq-item" data-keywords="lent chargement performance">
+                    <summary>Le site est lent à charger, que faire ?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <div class="faq-answer prose">
+                        <ul class="bullets">
+                            <li><strong>Videz le cache de votre navigateur</strong> (Ctrl+F5 sur PC, Cmd+Maj+R sur Mac)</li>
+                            <li><strong>Vérifiez votre connexion internet</strong></li>
+                            <li><strong>Essayez un autre navigateur</strong> (Firefox, Chrome, Safari, Edge)</li>
+                            <li><strong>Désactivez temporairement vos extensions</strong> de navigateur</li>
+                        </ul>
+                    </div>
+                </details>
+
+                <details class="faq-item" data-keywords="thème sombre clair nuit couleur">
+                    <summary>Comment passer en thème sombre ?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <div class="faq-answer prose">
+                        <p>Le site suit par défaut le réglage de votre appareil. Le bouton rond en haut à droite (soleil / lune) permet de basculer entre thème clair et thème sombre ; votre choix est mémorisé.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Utilisation -->
+        <section class="faq-category" data-category="utilisation">
+            <h2><span class="card-icon card-icon--gold"><svg class="icon" aria-hidden="true"><use href="#i-dice"/></svg></span>Utilisation de l'outil</h2>
+            <div class="faq-list">
+                <details class="faq-item" data-keywords="easter egg donjon événementiel nowel vulkania">
+                    <summary>Je ne tombe jamais sur les donjons événementiels, est-ce normal ?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <div class="faq-answer prose">
+                        <p><strong>Oui, c'est tout à fait normal !</strong> Nous avons choisi de ne pas intégrer les donjons qui ne sont pas accessibles toute l'année, par exemple :</p>
+                        <ul class="bullets">
+                            <li>les donjons de Nowel ;</li>
+                            <li>les donjons de Vulkania ;</li>
+                            <li>les autres événements temporaires.</li>
+                        </ul>
+                        <p>Cela évite de vous proposer un donjon inaccessible au moment où vous utilisez l'outil.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" data-keywords="recherche livre tri filtre">
+                    <summary>Comment utiliser la recherche dans le livre des donjons ?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <div class="faq-answer">
+                        <div class="grid grid--2">
+                            <div class="prose">
+                                <h4>Champs de recherche</h4>
+                                <ul class="bullets">
+                                    <li>Nom du donjon et du boss</li>
+                                    <li>Zone et position sur la carte</li>
+                                    <li>Type de clef</li>
+                                    <li>Succès associés</li>
+                                    <li>Niveau</li>
+                                </ul>
+                            </div>
+                            <div class="prose">
+                                <h4>Exemples</h4>
+                                <ul class="bullets">
+                                    <li><code>frigost</code> : les donjons de Frigost</li>
+                                    <li><code>scarafeuille</code> : le donjon des Scarafeuilles</li>
+                                    <li><code>100</code> : les donjons de niveau 100</li>
+                                    <li><code>blitzkrieg</code> : les donjons avec ce succès</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="notice">
+                            <svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg>
+                            <p><strong>Astuce :</strong> <kbd>Ctrl</kbd> + <kbd>K</kbd> place directement le curseur dans le champ de recherche.</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Contribution -->
+        <section class="faq-category" data-category="contribution">
+            <h2><span class="card-icon card-icon--leaf"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>Contribution et support</h2>
+            <div class="faq-list">
+                <details class="faq-item" data-keywords="aider projet contribuer développement">
+                    <summary>Je souhaite aider le projet, comment faire ?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <div class="faq-answer">
+                        <div class="grid grid--2">
+                            <div class="card card--soft prose">
+                                <h4>Partagez</h4>
+                                <p>Parlez du projet à votre guilde et à vos amis : c'est le meilleur moyen de nous aider.</p>
+                            </div>
+                            <div class="card card--soft prose">
+                                <h4>Rejoignez-nous</h4>
+                                <p>Venez discuter des améliorations et des bogues <a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener">sur Discord</a>.</p>
+                            </div>
+                            <div class="card card--soft prose">
+                                <h4>Développez</h4>
+                                <p>Participez au code sur <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons" target="_blank" rel="noopener">notre Gitea</a> : HTML, CSS, JavaScript et PHP.</p>
+                            </div>
+                            <div class="card card--soft prose">
+                                <h4>Soutenez</h4>
+                                <p>Aidez l'association <strong>Camélia Studio</strong> à couvrir l'hébergement : <a href="soutenir">voir comment</a>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="faq-item" data-keywords="bug problème signaler ticket">
+                    <summary>Comment signaler un bug ou proposer une amélioration ?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                    <div class="faq-answer">
+                        <div class="grid grid--2">
+                            <div class="prose">
+                                <h4>Discord (recommandé)</h4>
+                                <p>Pour une discussion directe et rapide avec l'équipe.</p>
+                                <div class="card-actions"><a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener" class="btn btn--dark btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-discord"/></svg>Discord</a></div>
+                            </div>
+                            <div class="prose">
+                                <h4>Gitea (technique)</h4>
+                                <p>Pour les bugs techniques, ouvrez un ticket.</p>
+                                <div class="card-actions"><a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/issues" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-bug"/></svg>Ouvrir un ticket</a></div>
+                            </div>
+                        </div>
+                        <div class="notice notice--warn">
+                            <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+                            <p><strong>Important :</strong> avant d'ouvrir un ticket, vérifiez qu'un sujet similaire n'existe pas déjà.</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </section>
     </div>
 
+    <div id="no-results-message" class="empty" hidden>
+        <p><strong>Aucun résultat pour « <span data-ref="term"></span> ».</strong></p>
+        <p>Essayez d'autres mots-clés ou <a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener">posez-nous la question sur Discord</a>.</p>
+    </div>
 
-    <?php include_once 'partials/footer.php'; ?>
+    <!-- Contact -->
+    <section class="section cta reveal">
+        <p class="eyebrow">Toujours bloqué ?</p>
+        <h2>On est là pour vous aider</h2>
+        <p>N'hésitez pas à nous contacter directement : nous sommes bénévoles, mais nous répondons dès que possible.</p>
+        <div class="card-actions card-actions--center">
+            <a href="https://discord.gg/nBuZ9vJ" target="_blank" rel="noopener" class="btn btn--rose">
+                <svg class="icon" aria-hidden="true"><use href="#i-discord"/></svg>Rejoindre le Discord
+            </a>
+            <a href="https://git.crystalyx.net/camelia-studio/Roulette-a-donjons/issues" target="_blank" rel="noopener" class="btn btn--ghost">
+                <svg class="icon" aria-hidden="true"><use href="#i-bug"/></svg>Ouvrir un ticket
+            </a>
+        </div>
+    </section>
+</main>
 
-    <?php
-    $scripts = ['js/faq.js', 'js/scroll.js'];
-    include_once 'partials/scripts.php';
-    ?>
+<?php include 'partials/footer.php'; ?>
+
+<?php
+$scripts = ['js/faq.js'];
+include 'partials/scripts.php';
+?>
 </body>
-
 </html>
