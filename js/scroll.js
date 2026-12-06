@@ -1,4 +1,24 @@
 /*
+ * Bouton de retour en haut : visible dès que la page a défilé d'un écran environ.
+ */
+(function () {
+    const button = document.querySelector('.back-to-top');
+    if (!button) return;
+
+    const update = () => button.classList.toggle('is-visible', window.scrollY > window.innerHeight * 0.8);
+
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    update();
+
+    button.addEventListener('click', () => {
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        button.blur();
+    });
+}());
+
+/*
  * Apparition douce des blocs .reveal quand ils entrent dans l'écran.
  * Sans IntersectionObserver, tout est affiché d'emblée.
  */

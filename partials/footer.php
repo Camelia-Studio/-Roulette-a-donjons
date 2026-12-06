@@ -16,3 +16,8 @@
         </a>
     </div>
 </footer>
+
+<!-- Retour en haut de page, affiché une fois la page défilée (js/scroll.js) -->
+<button type="button" class="back-to-top" aria-label="Revenir en haut de la page" title="Revenir en haut de la page">
+    <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+</button>
