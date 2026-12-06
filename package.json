@@ -1,6 +1,6 @@
 {
   "name": "roulette-a-donjons",
-  "version": "3.2.0",
+  "version": "3.1.0",
   "private": true,
   "description": "Tirage au sort d'un donjon de Dofus selon une fourchette de niveaux.",
   "license": "CC-BY-NC-SA-4.0",
