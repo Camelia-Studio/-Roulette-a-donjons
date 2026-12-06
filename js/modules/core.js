@@ -11,6 +11,18 @@ const RouletteCore = (() => {
     /** Taille des tranches de niveaux du livre (1 à 50, 51 à 100…). */
     const TRANCHE = 50;
 
+    /** Niveau maximum : ses donjons forment une tranche à part (151 à 199, puis 200). */
+    const NIVEAU_MAX = 200;
+
+    /** Tranche de niveaux d'un donjon : sa clé (stable, gardée pour les groupes repliés) et son libellé. */
+    function levelBand(niveau) {
+        const level = Math.max(Number(niveau) || 1, 1);
+        if (level >= NIVEAU_MAX) return { key: 'max', label: `Niveau ${NIVEAU_MAX}` };
+        const index = Math.floor((level - 1) / TRANCHE);
+        const max = Math.min((index + 1) * TRANCHE, NIVEAU_MAX - 1);
+        return { key: String(index), label: `Niveaux ${index * TRANCHE + 1} à ${max}` };
+    }
+
     /** Corrige les caractères mal encodés hérités des anciennes données. */
     function cleanText(text) {
         return String(text ?? '')
@@ -138,8 +150,13 @@ const RouletteCore = (() => {
         let labelOf;
 
         if (field === 'niveau') {
-            keyOf = (donjon) => String(Math.floor((Math.max(donjon.niveau, 1) - 1) / TRANCHE));
-            labelOf = (key) => `Niveaux ${key * TRANCHE + 1} à ${(Number(key) + 1) * TRANCHE}`;
+            const labels = new Map();
+            keyOf = (donjon) => {
+                const band = levelBand(donjon.niveau);
+                labels.set(band.key, band.label);
+                return band.key;
+            };
+            labelOf = (key) => labels.get(key);
         } else if (field === 'zone') {
             keyOf = (donjon) => cleanText(donjon.zone) || 'Zone inconnue';
             labelOf = (key) => key;

@@ -132,6 +132,21 @@ describe('sortDonjons et groupDonjons', () => {
         ]);
     });
 
+    it('sépare les niveaux 151 à 199 du niveau 200', () => {
+        const hauts = [
+            { id: 'a', donjon: 'A', niveau: 150 },
+            { id: 'b', donjon: 'B', niveau: 151 },
+            { id: 'c', donjon: 'C', niveau: 199 },
+            { id: 'd', donjon: 'D', niveau: 200 },
+        ];
+        const groups = core.groupDonjons(core.sortDonjons(hauts, 'niveau'), 'niveau');
+        assert.deepEqual(groups.map((g) => [g.label, g.donjons.map((d) => d.id)]), [
+            ['Niveaux 101 à 150', ['a']],
+            ['Niveaux 151 à 199', ['b', 'c']],
+            ['Niveau 200', ['d']],
+        ]);
+    });
+
     it('regroupe par zone, et pas pour les autres tris', () => {
         assert.deepEqual(core.groupDonjons(sample, 'zone').map((g) => g.label), ['Incarnam', 'Astrub', 'Amakna']);
         assert.equal(core.groupDonjons(sample, 'boss'), null);
