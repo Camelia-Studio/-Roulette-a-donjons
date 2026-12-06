@@ -19,7 +19,7 @@ Grâce à lui, fini les débats sans fin où vous vous battiez contre vos amis. 
 
 👉 [Accéder à la version en ligne](https://cila.camelia-studio.org/roulette-donjons/)
 
-Un outil web permettant de **tirer au sort un donjon du jeu Dofus** selon une fourchette de niveaux sélectionnée.  
+Un outil web permettant de **tirer au sort un donjon des jeux Dofus et Wakfu** selon une fourchette de niveaux sélectionnée.  
 Développé par **Camélia Studio (CILA)** pour la guilde *La Compagnie de Sufokia*.
 
 Ce site propose :
@@ -46,6 +46,7 @@ npm test                           # tests, avec le lanceur intégré à Node (2
 npm run fonts                      # met à jour les polices dans fonts/ depuis Google Fonts
 npm run build                      # site prêt pour le FTP dans dist/roulette-donjons/
 npm run sync                       # met à jour datas/dofus.json depuis l'API DofusDB
+npm run sync:wakfu                 # génère datas/wakfu.json et img/boss/wakfu/ (wakassets + scripts/wakfu-manuel.json)
 ```
 
 Routeur de développement pour `php -S` (à garder hors du dépôt) :
@@ -74,6 +75,17 @@ tests/                   tests (npm test)
 ```
 
 Les clés `rd-…` de localStorage portent la progression des joueurs (donjons faits) : ne pas les renommer.
+
+### Données Wakfu
+
+`datas/wakfu.json` et `img/boss/wakfu/` ne sont pas écrits à la main : `npm run sync:wakfu` les génère, et le workflow `sync-wakfu` (chaque lundi, ou lancé à la main) ouvre une pull request quand ils changent, comme `sync-dofusdb` pour Dofus. Tant qu'ils manquent, le site ne propose que Dofus.
+
+- Les donjons, leurs noms, niveaux et illustrations viennent de [wakassets](https://github.com/Vertylo/wakassets) (`jsons/dungeons.json`, `bossIllustrations/<id>.png`), fourni pour des projets communautaires non commerciaux. L'`id` d'un donjon est celui de wakassets.
+- La version du jeu vient du CDN d'Ankama (`gamedata/config.json`).
+- Le reste est saisi à la main dans [`scripts/wakfu-manuel.json`](scripts/wakfu-manuel.json), aucune source réutilisable ne le donnant :
+  - `complements` : boss et zone (région : Astrub, Amakna, Sufokia…) de chaque donjon, vides tant que personne ne les a remplis (le site masque alors ces champs) ;
+  - `exclus` : donjons que la roulette ne propose pas (boss ultimes, combats spéciaux). Les versions « Néo- » et les brèches dimensionnelles sont écartées d'office.
+- Un nouveau donjon de wakassets est ajouté au site et signalé dans le journal de la pull request de synchro (« à classer ») : l'ajouter à `complements` ou à `exclus`.
 
 ## 🚀 Mise en ligne
 

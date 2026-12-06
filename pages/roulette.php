@@ -2,8 +2,8 @@
 <html lang="fr">
 <?php
 $pageName = 'Tirage aléatoire';
-$description = "Tirez au sort un donjon de Dofus selon votre fourchette de niveaux. Laissez Écaflip décider de votre prochaine aventure !";
-$keywords = "dofus, donjon, roulette, tirage, hasard, écaflip, aléatoire";
+$description = "Tirez au sort un donjon de Dofus ou de Wakfu selon votre fourchette de niveaux. Laissez Écaflip décider de votre prochaine aventure !";
+$keywords = "dofus, wakfu, donjon, roulette, tirage, hasard, écaflip, aléatoire";
 $title = "Roulette à donjons - Tirage aléatoire";
 include "partials/head.php";
 ?>

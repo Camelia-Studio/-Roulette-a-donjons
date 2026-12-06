@@ -32,11 +32,13 @@ if ($slug === 'roulette' && is_string($_GET['donjon'] ?? null)) {
 
 if ($shared) {
     $title = 'Écaflip a choisi : ' . $shared['donjon'];
-    $description = 'Niveau ' . $shared['niveau'] . ' · Boss : ' . $shared['boss']
+    $gameName = $gameData['config']['displayName'] ?? 'Dofus';
+    $description = 'Niveau ' . $shared['niveau']
+        . (!empty($shared['boss']) ? ' · Boss : ' . $shared['boss'] : '')
         . (!empty($shared['zone']) ? ' · ' . $shared['zone'] : '')
-        . '. Laissez Écaflip tirer au sort votre prochain donjon de Dofus.';
+        . '. Laissez Écaflip tirer au sort votre prochain donjon de ' . $gameName . '.';
     $shareUrl = $canonical . '?' . http_build_query(array_intersect_key($_GET, array_flip(['game', 'min', 'max', 'donjon'])));
-    $shareImageAlt = $shared['boss'];
+    $shareImageAlt = !empty($shared['boss']) ? $shared['boss'] : $shared['donjon'];
 
     $imageFile = __DIR__ . '/../' . ($shared['imageSource'] ?? '');
     if (!empty($shared['imageSource']) && is_file($imageFile)) {

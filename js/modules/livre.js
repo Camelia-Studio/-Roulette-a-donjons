@@ -72,10 +72,11 @@ const Livre = {
         return true;
     },
 
-    /** Champ de niveau : nombre entier entre 1 et 200, ou vide. */
+    /** Champ de niveau : nombre entier dans les bornes du jeu (1 à 200 pour Dofus), ou vide. */
     parseLevel(value) {
         const level = parseInt(value, 10);
-        return Number.isNaN(level) ? '' : String(Math.min(Math.max(level, 1), 200));
+        const { niveauMin = 1, niveauMax = 200 } = dungeon.datas.config || {};
+        return Number.isNaN(level) ? '' : String(Math.min(Math.max(level, niveauMin), niveauMax));
     },
 
     readUrl() {
@@ -90,6 +91,14 @@ const Livre = {
     },
 
     syncInputs() {
+        const { niveauMin = 1, niveauMax = 200 } = dungeon.datas.config || {};
+        for (const input of [this.elements.levelMin, this.elements.levelMax]) {
+            if (!input) continue;
+            input.min = niveauMin;
+            input.max = niveauMax;
+        }
+        if (this.elements.levelMax) this.elements.levelMax.placeholder = niveauMax;
+
         this.elements.searchInput.value = this.state.searchTerm;
         this.elements.sortSelect.value = this.state.sort;
         if (this.elements.statusSelect) this.elements.statusSelect.value = this.state.status;
@@ -237,7 +246,7 @@ const Livre = {
             <ul class="dungeons">${donjons.map((donjon) => this.renderDonjonItem(donjon, doneIds.has(donjon.id))).join('')}</ul>
         `;
 
-        const groups = RouletteCore.groupDonjons(this.state.filteredDonjons, field);
+        const groups = RouletteCore.groupDonjons(this.state.filteredDonjons, field, dungeon.datas.config?.niveauMax);
         if (!groups || groups.length < 2) {
             this.elements.notebook.innerHTML = renderItems(this.state.filteredDonjons);
             return;
@@ -280,9 +289,9 @@ const Livre = {
                             <span class="dungeon-name">${name}</span>
                             <span class="level" title="Niveau">${escape(donjon.niveau)}</span>
                         </span>
-                        <span class="dungeon-boss">Boss : <b>${escape(clean(donjon.boss))}</b></span>
+                        ${donjon.boss ? `<span class="dungeon-boss">Boss : <b>${escape(clean(donjon.boss))}</b></span>` : ''}
                         <span class="dungeon-tags">
-                            <span class="chip">${icon('pin')}${escape(clean(donjon.zone))}</span>
+                            ${donjon.zone ? `<span class="chip">${icon('pin')}${escape(clean(donjon.zone))}</span>` : ''}
                             ${donjon.position ? `<span class="chip">[${escape(donjon.position)}]</span>` : ''}
                             ${succesCount ? `<span class="chip chip--gold">${icon('trophy')}${succesCount} succès</span>` : ''}
                         </span>

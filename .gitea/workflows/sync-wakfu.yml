@@ -1,0 +1,60 @@
+# Génère datas/wakfu.json et les illustrations des boss (voir scripts/sync-wakfu.mjs)
+# et ouvre une pull request à relire quand quelque chose change.
+name: sync-wakfu
+on:
+  schedule:
+    - cron: '30 4 * * 1' # chaque lundi à 4h30, après la synchro DofusDB
+  workflow_dispatch:
+
+env:
+  BRANCH: chore/sync-wakfu
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Synchronisation depuis wakassets
+        run: node scripts/sync-wakfu.mjs | tee sync.log
+
+      - name: Ouvrir ou mettre à jour la pull request
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          API: ${{ github.server_url }}/api/v1/repos/${{ github.repository }}
+          # Branche sur laquelle le workflow tourne : master en planifié,
+          # n'importe quelle branche en lancement manuel (utile pour tester).
+          BASE: ${{ github.ref_name }}
+        run: |
+          # Données modifiées (ou créées) ou illustrations ajoutées ?
+          if [ -z "$(git status --porcelain -- datas/wakfu.json img/boss/wakfu)" ]; then
+            echo "datas/wakfu.json est déjà à jour."
+            exit 0
+          fi
+
+          git config user.name "roulette-bot"
+          git config user.email "roulette-bot@noreply.localhost"
+          git checkout -B "$BRANCH"
+          git add datas/wakfu.json img/boss/wakfu
+          git commit -m "chore(data): mise à jour des donjons Wakfu"
+          git push --force origin "$BRANCH"
+
+          body=$(jq -Rs '{
+            title: "chore(data): mise à jour des donjons Wakfu",
+            head: env.BRANCH,
+            base: env.BASE,
+            body: ("Synchronisation automatique depuis wakassets (boss, zones et exclusions : scripts/wakfu-manuel.json).\n\n```\n" + . + "```")
+          }' sync.log)
+
+          status=$(curl -sS -o response.json -w '%{http_code}' -X POST "$API/pulls" \
+            -H "Authorization: token $TOKEN" -H "Content-Type: application/json" -d "$body")
+
+          case "$status" in
+            201) echo "Pull request créée : $(jq -r .html_url response.json)" ;;
+            409|422) echo "Une pull request est déjà ouverte, branche mise à jour." ;;
+            *) cat response.json; exit 1 ;;
+          esac
