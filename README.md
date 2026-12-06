@@ -78,4 +78,4 @@ Les clés `rd-…` de localStorage portent la progression des joueurs (donjons f
 ## 🚀 Mise en ligne
 
 - **À chaque push sur `master`**, le workflow `roulette` envoie le dépôt sur le FTP.
-- **Pour une version**, pousser un tag `X.Y.Z` depuis `master` : le workflow `release` crée la release avec les notes tirées des commits ([Conventional Commits](https://www.conventionalcommits.org/fr/)), lance les tests, puis attache `roulette-donjons-X.Y.Z.zip`, le site prêt à déposer.
+- **Pour une version**, mettre le numéro à jour dans `package.json` et `partials/footer.php` (un test vérifie qu'ils concordent), puis pousser un tag `X.Y.Z` depuis `master` : le workflow `release` crée la release avec les notes tirées des commits ([Conventional Commits](https://www.conventionalcommits.org/fr/)), lance les tests, puis attache `roulette-donjons-X.Y.Z.zip`, le site prêt à déposer.
