@@ -2,9 +2,9 @@
 <html lang="fr">
 <?php
 $pageName = 'Livre des donjons';
-$description = "Base de données complète des donjons de Dofus. Recherchez, triez et consultez les détails de plus de 120 donjons.";
-$keywords = "dofus, donjons, base de données, recherche, boss, niveaux, zones";
-$title = "Livre des donjons - Base de données Dofus";
+$description = "Base de données des donjons de Dofus et de Wakfu. Recherchez, triez et consultez les détails de plus de 220 donjons.";
+$keywords = "dofus, wakfu, donjons, base de données, recherche, boss, niveaux, zones";
+$title = "Livre des donjons - Base de données Dofus et Wakfu";
 include "partials/head.php";
 ?>
 <body data-page="livre">

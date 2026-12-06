@@ -147,6 +147,18 @@ describe('sortDonjons et groupDonjons', () => {
         ]);
     });
 
+    it('suit le niveau maximum du jeu (Wakfu : 245)', () => {
+        const hauts = [
+            { id: 'a', donjon: 'A', niveau: 200 },
+            { id: 'b', donjon: 'B', niveau: 231 },
+        ];
+        const groups = core.groupDonjons(core.sortDonjons(hauts, 'niveau'), 'niveau', 245);
+        assert.deepEqual(groups.map((g) => [g.label, g.donjons.map((d) => d.id)]), [
+            ['Niveaux 151 à 200', ['a']],
+            ['Niveaux 201 à 244', ['b']],
+        ]);
+    });
+
     it('regroupe par zone, et pas pour les autres tris', () => {
         assert.deepEqual(core.groupDonjons(sample, 'zone').map((g) => g.label), ['Incarnam', 'Astrub', 'Amakna']);
         assert.equal(core.groupDonjons(sample, 'boss'), null);

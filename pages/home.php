@@ -8,7 +8,7 @@
     <!-- En-tête -->
     <section class="hero">
         <div>
-            <p class="eyebrow">Dofus · Tirage de donjons</p>
+            <p class="eyebrow">Dofus · Wakfu · Tirage de donjons</p>
             <h1>Roulette <em>à donjons</em></h1>
             <p class="lead">Toute la guilde veut faire un donjon, mais personne n'arrive à choisir lequel ? Laissez Écaflip trancher : il tire au sort votre prochaine aventure dans la fourchette de niveaux de votre groupe.</p>
             <div class="hero-actions">
@@ -42,7 +42,7 @@
         <article class="card feature reveal">
             <span class="card-icon card-icon--gold"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
             <h3>Base complète</h3>
-            <p>Plus de 120 donjons répertoriés : boss, position, clefs, succès… Recherchez et triez comme bon vous semble.</p>
+            <p>Plus de 220 donjons de Dofus et de Wakfu répertoriés : boss, zone, clefs, succès… Recherchez et triez comme bon vous semble.</p>
             <div class="card-actions">
                 <a href="livre" class="btn btn--ghost btn--sm">Explorer le livre</a>
             </div>

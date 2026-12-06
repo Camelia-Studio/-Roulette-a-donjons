@@ -6,13 +6,16 @@
 document.addEventListener("readystatechange", async () => {
     if (document.readyState !== "complete") return;
 
-    const games = ['dofus'];
+    const games = ['dofus', 'wakfu'];
     const current = new URLSearchParams(window.location.search).get('game') || 'dofus';
     const infos = [];
 
     for (const game of games) {
         try {
-            const { config = {} } = await fetch(`datas/${game}.json`).then((response) => response.json());
+            const response = await fetch(`datas/${game}.json`);
+            // Données pas encore générées (datas/wakfu.json vient de la CI) : le jeu n'est simplement pas proposé.
+            if (response.status === 404) continue;
+            const { config = {} } = await response.json();
             infos.push({
                 game,
                 displayName: config.displayName || game[0].toUpperCase() + game.slice(1),

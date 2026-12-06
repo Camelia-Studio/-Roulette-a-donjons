@@ -19,7 +19,7 @@ Grâce à lui, fini les débats sans fin où vous vous battiez contre vos amis. 
 
 👉 [Accéder à la version en ligne](https://cila.camelia-studio.org/roulette-donjons/)
 
-Un outil web permettant de **tirer au sort un donjon du jeu Dofus** selon une fourchette de niveaux sélectionnée.  
+Un outil web permettant de **tirer au sort un donjon des jeux Dofus et Wakfu** selon une fourchette de niveaux sélectionnée.  
 Développé par **Camélia Studio (CILA)** pour la guilde *La Compagnie de Sufokia*.
 
 Ce site propose :
@@ -46,6 +46,7 @@ npm test                           # tests, avec le lanceur intégré à Node (2
 npm run fonts                      # met à jour les polices dans fonts/ depuis Google Fonts
 npm run build                      # site prêt pour le FTP dans dist/roulette-donjons/
 npm run sync                       # met à jour datas/dofus.json depuis l'API DofusDB
+npm run sync:wakfu                 # génère datas/wakfu.json et img/boss/wakfu/ (Method Wakfu, wakassets)
 ```
 
 Routeur de développement pour `php -S` (à garder hors du dépôt) :
@@ -74,6 +75,15 @@ tests/                   tests (npm test)
 ```
 
 Les clés `rd-…` de localStorage portent la progression des joueurs (donjons faits) : ne pas les renommer.
+
+### Données Wakfu
+
+`datas/wakfu.json` et `img/boss/wakfu/` ne sont pas écrits à la main : `npm run sync:wakfu` les génère, et le workflow `sync-wakfu` (chaque lundi, ou lancé à la main) ouvre une pull request quand ils changent, comme `sync-dofusdb` pour Dofus. Tant qu'ils manquent, le site ne propose que Dofus.
+
+- La liste des donjons vient du sommaire des guides de [Method Wakfu](https://methodwakfu.com/donjons/) : seulement les donjons classiques, sans brèches, boss ultimes, versions « Néo- » ni donjons d'événement.
+- Les noms, niveaux et illustrations viennent de [wakassets](https://github.com/Vertylo/wakassets) (`jsons/dungeons.json`, `bossIllustrations/<id>.png`). L'`id` d'un donjon est celui de wakassets.
+- Les boss et les lieux viennent de la fiche Method Wakfu de chaque donjon. Ils restent vides quand la fiche n'existe pas, sauf s'ils ont été saisis à la main dans `datas/wakfu.json` : la synchro les garde.
+- Les zones sont ramenées à leur région par la table `ZONES` du script.
 
 ## 🚀 Mise en ligne
 

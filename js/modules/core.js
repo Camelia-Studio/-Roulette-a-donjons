@@ -11,15 +11,15 @@ const RouletteCore = (() => {
     /** Taille des tranches de niveaux du livre (1 à 50, 51 à 100…). */
     const TRANCHE = 50;
 
-    /** Niveau maximum : ses donjons forment une tranche à part (151 à 199, puis 200). */
-    const NIVEAU_MAX = 200;
-
-    /** Tranche de niveaux d'un donjon : sa clé (stable, gardée pour les groupes repliés) et son libellé. */
-    function levelBand(niveau) {
+    /**
+     * Tranche de niveaux d'un donjon : sa clé (stable, gardée pour les groupes repliés) et son libellé.
+     * Le niveau maximum du jeu forme une tranche à part (Dofus : 151 à 199, puis 200).
+     */
+    function levelBand(niveau, niveauMax = 200) {
         const level = Math.max(Number(niveau) || 1, 1);
-        if (level >= NIVEAU_MAX) return { key: 'max', label: `Niveau ${NIVEAU_MAX}` };
+        if (level >= niveauMax) return { key: 'max', label: `Niveau ${niveauMax}` };
         const index = Math.floor((level - 1) / TRANCHE);
-        const max = Math.min((index + 1) * TRANCHE, NIVEAU_MAX - 1);
+        const max = Math.min((index + 1) * TRANCHE, niveauMax - 1);
         return { key: String(index), label: `Niveaux ${index * TRANCHE + 1} à ${max}` };
     }
 
@@ -143,16 +143,18 @@ const RouletteCore = (() => {
      * Regroupe une liste déjà triée, dans l'ordre où les groupes apparaissent.
      * Par tranches de niveaux pour un tri par niveau, par zone pour un tri par zone ; null sinon.
      *
+     * `niveauMax` : niveau maximum du jeu, dont les donjons forment une tranche à part.
+     *
      * @returns {Array<{key: string, label: string, donjons: Array}>|null}
      */
-    function groupDonjons(donjons, field) {
+    function groupDonjons(donjons, field, niveauMax = 200) {
         let keyOf;
         let labelOf;
 
         if (field === 'niveau') {
             const labels = new Map();
             keyOf = (donjon) => {
-                const band = levelBand(donjon.niveau);
+                const band = levelBand(donjon.niveau, niveauMax);
                 labels.set(band.key, band.label);
                 return band.key;
             };

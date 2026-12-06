@@ -1290,6 +1290,23 @@ kbd {
     object-fit: contain;
 }
 
+/* Illustrations Wakfu : larges (boss dans l'encadrement de sa porte), recadrées sur le boss. */
+.result-boss,
+.dungeon-img {
+    overflow: hidden;
+}
+
+.result-boss img[src*="/wakfu/"],
+.dungeon-img img[src*="/wakfu/"] {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: cover;
+    object-position: 50% 65%;
+    transform: scale(1.35);
+}
+
 .result-tags {
     display: flex;
     flex-wrap: wrap;

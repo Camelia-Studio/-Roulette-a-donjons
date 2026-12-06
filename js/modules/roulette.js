@@ -324,7 +324,7 @@ const Roulette = {
                 ${isEasterEgg ? `<p class="muted">— ${bossName}</p>` : `
                     <div class="result-tags">
                         <span class="chip chip--ink">Niveau ${escape(donjon.niveau)}</span>
-                        <span class="chip chip--gold">${icon('crown')}${bossName}</span>
+                        ${bossName ? `<span class="chip chip--gold">${icon('crown')}${bossName}</span>` : ''}
                         ${donjon.zone ? `<span class="chip">${icon('pin')}${escape(Common.format.cleanText(donjon.zone))}</span>` : ''}
                         ${donjon.position ? `<span class="chip">[${escape(donjon.position)}]</span>` : ''}
                     </div>
