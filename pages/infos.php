@@ -75,6 +75,7 @@ include "partials/head.php";
                 <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
                 <h3>DofusDB</h3>
                 <p>Encyclopédie de Dofus : son API fournit les donjons, boss, clefs, positions et succès de la partie Dofus.</p>
+                <p><strong>Données issues de DofusDB. Utilisation soumise à la <a href="https://api.dofusdb.fr/" target="_blank" rel="noopener">LPNC-IA 1.0</a>.</strong></p>
                 <div class="card-actions">
                     <a href="https://dofusdb.fr" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>dofusdb.fr</a>
                 </div>
