@@ -1,0 +1,11 @@
+{
+  "11": { "boss": "Blops Royaux" },
+  "24": {
+    "boss": "Gelées Royales",
+    "clef": "Il faut manger une « Multigely » ce qui téléporte dedans le donjon"
+  },
+  "31": { "clef": "Il faut se positionner sur toutes les dalles de l'île" },
+  "33": { "clef": "Il faut utiliser un Œuf de Larve Dorée" },
+  "51": { "boss": "Tynrils" },
+  "122": { "boss": "Hanshi et Shihan" }
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Génère datas/wakfu.json et les illustrations des boss (même principe que sync-dofusdb.mjs).
+// Génère datas/wakfu.json et les illustrations des boss.
 //
 // Sources :
 // - Noms, niveaux et illustrations : wakassets (https://github.com/Vertylo/wakassets),
