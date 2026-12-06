@@ -1,7 +1,7 @@
 <!-- Pied de page -->
 <footer class="footer">
     <div>
-        <p><strong>Roulette à donjons v3.2.0</strong> · un outil de la CILA, branche de Camélia Studio.</p>
+        <p><strong>Roulette à donjons v3.1.1</strong> · un outil de la CILA, branche de Camélia Studio.</p>
         <p>Sauf mention contraire, les illustrations de ce site sont la propriété d'Ankama Games ©, tous droits réservés.</p>
     </div>
     <div class="footer-links">
