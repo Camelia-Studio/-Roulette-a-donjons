@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Synchronisation depuis Method Wakfu et wakassets
+      - name: Synchronisation depuis wakassets
         run: node scripts/sync-wakfu.mjs | tee sync.log
 
       - name: Ouvrir ou mettre à jour la pull request
@@ -47,7 +47,7 @@ jobs:
             title: "chore(data): mise à jour des donjons Wakfu",
             head: env.BRANCH,
             base: env.BASE,
-            body: ("Synchronisation automatique depuis Method Wakfu et wakassets.\n\n```\n" + . + "```")
+            body: ("Synchronisation automatique depuis wakassets (boss, zones et exclusions : scripts/wakfu-manuel.json).\n\n```\n" + . + "```")
           }' sync.log)
 
           status=$(curl -sS -o response.json -w '%{http_code}' -X POST "$API/pulls" \

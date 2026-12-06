@@ -12,6 +12,24 @@ describe('js/game.js', () => {
     });
 });
 
+describe('scripts/wakfu-manuel.json', async () => {
+    const manual = JSON.parse(await readFile(new URL('scripts/wakfu-manuel.json', root), 'utf8'));
+
+    it('a des compléments (boss, zone) et des exclusions par identifiant wakassets', () => {
+        for (const [id, extra] of Object.entries(manual.complements)) {
+            assert.match(id, /^\d+$/);
+            assert.equal(typeof extra.boss, 'string', `${id} : boss`);
+            assert.equal(typeof extra.zone, 'string', `${id} : zone`);
+        }
+        for (const id of Object.keys(manual.exclus)) assert.match(id, /^\d+$/);
+    });
+
+    it("n'exclut pas un donjon qui a des compléments", () => {
+        const both = Object.keys(manual.exclus).filter((id) => id in manual.complements);
+        assert.deepEqual(both, []);
+    });
+});
+
 for (const game of games) {
     // datas/wakfu.json est créé par la CI (workflow sync-wakfu) : il peut manquer dans une copie neuve.
     const text = await readFile(new URL(`datas/${game}.json`, root), 'utf8').catch(() => null);

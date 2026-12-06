@@ -67,7 +67,7 @@ include "partials/head.php";
     <section class="section reveal">
         <div class="notice notice--ok">
             <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
-            <p><strong>Mise à jour du contenu :</strong> projet à jour avec <span class="games-with-version"></span>. Les données sont régulièrement mises à jour pour inclure les nouveaux donjons et modifications apportées par <span class="editors-list"></span>.</p>
+            <p><strong>Mise à jour du contenu :</strong> projet à jour avec <span class="games-with-version"></span>. Les données sont régulièrement mises à jour pour inclure les nouveaux donjons et modifications apportées par <span class="editors-list"></span>. Données et illustrations Wakfu : <a href="https://github.com/Vertylo/wakassets" target="_blank" rel="noopener">wakassets</a>.</p>
         </div>
     </section>
 
