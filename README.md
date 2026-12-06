@@ -76,6 +76,12 @@ tests/                   tests (npm test)
 
 Les clés `rd-…` de localStorage portent la progression des joueurs (donjons faits) : ne pas les renommer.
 
+### Données Dofus
+
+`datas/dofus.json` est mis à jour par `npm run sync` et le workflow `sync-dofusdb` depuis l'[API DofusDB](https://api.dofusdb.fr/).
+
+Données issues de DofusDB. Utilisation soumise à la [LPNC-IA 1.0](https://api.dofusdb.fr/).
+
 ### Données Wakfu
 
 `datas/wakfu.json` et `img/boss/wakfu/` ne sont pas écrits à la main : `npm run sync:wakfu` les génère, et le workflow `sync-wakfu` (chaque lundi, ou lancé à la main) ouvre une pull request quand ils changent, comme `sync-dofusdb` pour Dofus. Tant qu'ils manquent, le site ne propose que Dofus.

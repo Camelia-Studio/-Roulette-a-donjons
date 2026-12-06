@@ -63,11 +63,47 @@ include "partials/head.php";
         </div>
     </section>
 
+    <!-- Sources et remerciements -->
+    <section class="section reveal">
+        <div class="section-head">
+            <p class="eyebrow">Sources et remerciements</p>
+            <h2>Merci à ceux qui partagent leurs données</h2>
+            <p class="lead">La roulette s'appuie sur le travail de projets communautaires qui rendent leurs données disponibles. Sans eux, pas de tirage !</p>
+        </div>
+        <div class="grid grid--3">
+            <article class="card feature">
+                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+                <h3>DofusDB</h3>
+                <p>Encyclopédie de Dofus : son API fournit les donjons, boss, clefs, positions et succès de la partie Dofus.</p>
+                <p><strong>Données issues de DofusDB. Utilisation soumise à la <a href="https://api.dofusdb.fr/" target="_blank" rel="noopener">LPNC-IA 1.0</a>.</strong></p>
+                <div class="card-actions">
+                    <a href="https://dofusdb.fr" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>dofusdb.fr</a>
+                </div>
+            </article>
+            <article class="card feature">
+                <span class="card-icon card-icon--gold"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg></span>
+                <h3>wakassets</h3>
+                <p>Données et ressources de Wakfu partagées par Vertylo : noms, niveaux et illustrations des boss de la partie Wakfu.</p>
+                <div class="card-actions">
+                    <a href="https://github.com/Vertylo/wakassets" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-git"/></svg>GitHub</a>
+                </div>
+            </article>
+            <article class="card feature">
+                <span class="card-icon card-icon--ink"><svg class="icon" aria-hidden="true"><use href="#i-gamepad"/></svg></span>
+                <h3>Ankama Games</h3>
+                <p>Créateur de Dofus et de Wakfu. Les noms et illustrations des jeux lui appartiennent ; la Roulette à donjons est un projet de fans non officiel.</p>
+                <div class="card-actions">
+                    <a href="https://www.ankama.com" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>ankama.com</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
     <!-- Versions -->
     <section class="section reveal">
         <div class="notice notice--ok">
             <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
-            <p><strong>Mise à jour du contenu :</strong> projet à jour avec <span class="games-with-version"></span>. Les données sont régulièrement mises à jour pour inclure les nouveaux donjons et modifications apportées par <span class="editors-list"></span>. Données Dofus : <a href="https://dofusdb.fr" target="_blank" rel="noopener">DofusDB</a>. Données et illustrations Wakfu : <a href="https://github.com/Vertylo/wakassets" target="_blank" rel="noopener">wakassets</a>.</p>
+            <p><strong>Mise à jour du contenu :</strong> projet à jour avec <span class="games-with-version"></span>. Les données sont régulièrement mises à jour pour inclure les nouveaux donjons et modifications apportées par <span class="editors-list"></span>.</p>
         </div>
     </section>
 
