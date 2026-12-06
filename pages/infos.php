@@ -73,11 +73,10 @@ include "partials/head.php";
         <div class="grid grid--3">
             <article class="card feature">
                 <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
-                <h3>DofusDB</h3>
-                <p>Encyclopédie de Dofus : son API fournit les donjons, boss, clefs, positions et succès de la partie Dofus.</p>
-                <p><strong>Données issues de DofusDB. Utilisation soumise à la <a href="https://api.dofusdb.fr/" target="_blank" rel="noopener">LPNC-IA 1.0</a>.</strong></p>
+                <h3>PyDofus3</h3>
+                <p>Outil communautaire utilisé pour extraire les donjons, boss, clefs, positions et succès du client Dofus d’Ankama.</p>
                 <div class="card-actions">
-                    <a href="https://dofusdb.fr" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>dofusdb.fr</a>
+                    <a href="https://github.com/PyDofus/pydofus3" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><svg class="icon" aria-hidden="true"><use href="#i-git"/></svg>GitHub</a>
                 </div>
             </article>
             <article class="card feature">

@@ -32,7 +32,7 @@
   "donjons": [
     {
       "id": "1",
-      "dofusdbId": 90,
+      "dungeonId": 90,
       "donjon": "Crypte de Kardorim",
       "boss": "Kardorim",
       "imageSource": "img/boss/dofus/1.png",
@@ -49,7 +49,7 @@
     },
     {
       "id": "2",
-      "dofusdbId": 8,
+      "dungeonId": 8,
       "donjon": "Grange du Tournesol Affamé",
       "boss": "Tournesol Affamé",
       "imageSource": "img/boss/dofus/2.png",
@@ -66,7 +66,7 @@
     },
     {
       "id": "3",
-      "dofusdbId": 19,
+      "dungeonId": 19,
       "donjon": "Château Ensablé",
       "boss": "Mob l'Éponge",
       "imageSource": "img/boss/dofus/3.png",
@@ -83,7 +83,7 @@
     },
     {
       "id": "4",
-      "dofusdbId": 1,
+      "dungeonId": 1,
       "donjon": "Cour du Bouftou Royal",
       "boss": "Bouftou Royal",
       "imageSource": "img/boss/dofus/4.png",
@@ -100,7 +100,7 @@
     },
     {
       "id": "5",
-      "dofusdbId": 45,
+      "dungeonId": 45,
       "donjon": "Donjon des Scarafeuilles",
       "boss": "Scarabosse Doré",
       "imageSource": "img/boss/dofus/5.png",
@@ -117,7 +117,7 @@
     },
     {
       "id": "6",
-      "dofusdbId": 48,
+      "dungeonId": 48,
       "donjon": "Donjon des Tofus",
       "boss": "Batofu",
       "imageSource": "img/boss/dofus/6.png",
@@ -135,7 +135,7 @@
     },
     {
       "id": "7",
-      "dofusdbId": 34,
+      "dungeonId": 34,
       "donjon": "Maison Fantôme",
       "boss": "Boostache",
       "imageSource": "img/boss/dofus/7.png",
@@ -153,7 +153,7 @@
     },
     {
       "id": "8",
-      "dofusdbId": 47,
+      "dungeonId": 47,
       "donjon": "Donjon des Squelettes",
       "boss": "Chafer Rōnin",
       "imageSource": "img/boss/dofus/8.png",
@@ -171,7 +171,7 @@
     },
     {
       "id": "9",
-      "dofusdbId": 88,
+      "dungeonId": 88,
       "donjon": "Cache de Kankreblath",
       "boss": "Kankreblath",
       "imageSource": "img/boss/dofus/9.png",
@@ -189,7 +189,7 @@
     },
     {
       "id": "10",
-      "dofusdbId": 13,
+      "dungeonId": 13,
       "donjon": "Donjon des Bworks",
       "boss": "Bworkette",
       "imageSource": "img/boss/dofus/10.png",
@@ -207,7 +207,7 @@
     },
     {
       "id": "11",
-      "dofusdbId": 21,
+      "dungeonId": 21,
       "donjon": "Donjon des Forgerons",
       "boss": "Coffre des Forgerons",
       "imageSource": "img/boss/dofus/11.png",
@@ -225,7 +225,7 @@
     },
     {
       "id": "12",
-      "dofusdbId": 33,
+      "dungeonId": 33,
       "donjon": "Donjon des Larves",
       "boss": "Shin Larve",
       "imageSource": "img/boss/dofus/12.png",
@@ -242,7 +242,7 @@
     },
     {
       "id": "13",
-      "dofusdbId": 25,
+      "dungeonId": 25,
       "donjon": "Grotte Hesque",
       "boss": "Corailleur Magistral",
       "imageSource": "img/boss/dofus/13.png",
@@ -260,7 +260,7 @@
     },
     {
       "id": "14",
-      "dofusdbId": 32,
+      "dungeonId": 32,
       "donjon": "Nid du Kwakwa",
       "boss": "Kwakwa",
       "imageSource": "img/boss/dofus/14.png",
@@ -278,7 +278,7 @@
     },
     {
       "id": "16",
-      "dofusdbId": 52,
+      "dungeonId": 52,
       "donjon": "Château du Wa Wabbit",
       "boss": "Wa Wabbit",
       "imageSource": "img/boss/dofus/16.png",
@@ -295,7 +295,7 @@
     },
     {
       "id": "17",
-      "dofusdbId": 27,
+      "dungeonId": 27,
       "donjon": "Village Kanniboul",
       "boss": "Kanniboul Ebil",
       "imageSource": "img/boss/dofus/17.png",
@@ -312,7 +312,7 @@
     },
     {
       "id": "18",
-      "dofusdbId": 11,
+      "dungeonId": 11,
       "donjon": "Clos des Blops",
       "boss": "Blops Royaux",
       "imageSource": "img/boss/dofus/18.png",
@@ -329,7 +329,7 @@
     },
     {
       "id": "19",
-      "dofusdbId": 24,
+      "dungeonId": 24,
       "donjon": "Gelaxième Dimension",
       "boss": "Gelées Royales",
       "imageSource": "img/boss/dofus/19.png",
@@ -346,7 +346,7 @@
     },
     {
       "id": "20",
-      "dofusdbId": 35,
+      "dungeonId": 35,
       "donjon": "Laboratoire de Brumen Tinctorias",
       "boss": "Nelween",
       "imageSource": "img/boss/dofus/20.png",
@@ -364,7 +364,7 @@
     },
     {
       "id": "21",
-      "dofusdbId": 39,
+      "dungeonId": 39,
       "donjon": "Cale de l'Arche d'Otomaï",
       "boss": "Gourlo le Terrible",
       "imageSource": "img/boss/dofus/21.png",
@@ -382,7 +382,7 @@
     },
     {
       "id": "22",
-      "dofusdbId": 18,
+      "dungeonId": 18,
       "donjon": "Pitons Rocheux des Craqueleurs",
       "boss": "Craqueleur Légendaire",
       "imageSource": "img/boss/dofus/22.png",
@@ -399,7 +399,7 @@
     },
     {
       "id": "24",
-      "dofusdbId": 17,
+      "dungeonId": 17,
       "donjon": "Terrier du Wa Wabbit",
       "boss": "Wa Wobot",
       "imageSource": "img/boss/dofus/24.png",
@@ -416,7 +416,7 @@
     },
     {
       "id": "25",
-      "dofusdbId": 100,
+      "dungeonId": 100,
       "donjon": "Cimetière des Mastodontes",
       "boss": "Mantiscore",
       "imageSource": "img/boss/dofus/25.png",
@@ -433,7 +433,7 @@
     },
     {
       "id": "26",
-      "dofusdbId": 89,
+      "dungeonId": 89,
       "donjon": "Antre de la Reine Nyée",
       "boss": "Reine Nyée",
       "imageSource": "img/boss/dofus/26.png",
@@ -451,7 +451,7 @@
     },
     {
       "id": "27",
-      "dofusdbId": 9,
+      "dungeonId": 9,
       "donjon": "Domaine Ancestral",
       "boss": "Abraknyde Ancestral",
       "imageSource": "img/boss/dofus/27.png",
@@ -468,7 +468,7 @@
     },
     {
       "id": "28",
-      "dofusdbId": 91,
+      "dungeonId": 91,
       "donjon": "Bateau du Chouque",
       "boss": "Le Chouque",
       "imageSource": "img/boss/dofus/28.png",
@@ -485,7 +485,7 @@
     },
     {
       "id": "29",
-      "dofusdbId": 105,
+      "dungeonId": 105,
       "donjon": "Chapiteau des Magik Riktus",
       "boss": "Choudini",
       "imageSource": "img/boss/dofus/29.png",
@@ -503,7 +503,7 @@
     },
     {
       "id": "30",
-      "dofusdbId": 6,
+      "dungeonId": 6,
       "donjon": "Antre du Dragon Cochon",
       "boss": "Dragon Cochon",
       "imageSource": "img/boss/dofus/30.png",
@@ -521,7 +521,7 @@
     },
     {
       "id": "31",
-      "dofusdbId": 30,
+      "dungeonId": 30,
       "donjon": "Caverne du Koulosse",
       "boss": "Koulosse",
       "imageSource": "img/boss/dofus/31.png",
@@ -538,7 +538,7 @@
     },
     {
       "id": "32",
-      "dofusdbId": 15,
+      "dungeonId": 15,
       "donjon": "Tanière du Meulou",
       "boss": "Meulou",
       "imageSource": "img/boss/dofus/32.png",
@@ -556,7 +556,7 @@
     },
     {
       "id": "33",
-      "dofusdbId": 92,
+      "dungeonId": 92,
       "donjon": "Arbre de Moon",
       "boss": "Moon",
       "imageSource": "img/boss/dofus/33.png",
@@ -574,7 +574,7 @@
     },
     {
       "id": "34",
-      "dofusdbId": 72,
+      "dungeonId": 72,
       "donjon": "Théâtre de Dramak",
       "boss": "Maître des Pantins",
       "imageSource": "img/boss/dofus/34.png",
@@ -592,7 +592,7 @@
     },
     {
       "id": "35",
-      "dofusdbId": 77,
+      "dungeonId": 77,
       "donjon": "Fabrique de Malléfisk",
       "boss": "Malléfisk",
       "imageSource": "img/boss/dofus/35.png",
@@ -610,7 +610,7 @@
     },
     {
       "id": "36",
-      "dofusdbId": 41,
+      "dungeonId": 41,
       "donjon": "Goulet du Rasboul",
       "boss": "Silf le Rasboul Majeur",
       "imageSource": "img/boss/dofus/36.png",
@@ -627,7 +627,7 @@
     },
     {
       "id": "37",
-      "dofusdbId": 3,
+      "dungeonId": 3,
       "donjon": "Bibliothèque du Maître Corbac",
       "boss": "Maître Corbac",
       "imageSource": "img/boss/dofus/37.png",
@@ -644,7 +644,7 @@
     },
     {
       "id": "40",
-      "dofusdbId": 93,
+      "dungeonId": 93,
       "donjon": "Miausolée du Pounicheur",
       "boss": "Pounicheur",
       "imageSource": "img/boss/dofus/40.png",
@@ -661,7 +661,7 @@
     },
     {
       "id": "41",
-      "dofusdbId": 49,
+      "dungeonId": 49,
       "donjon": "Antre du Blop Multicolore Royal",
       "boss": "Blop Multicolore Royal",
       "imageSource": "img/boss/dofus/41.png",
@@ -679,7 +679,7 @@
     },
     {
       "id": "42",
-      "dofusdbId": 4,
+      "dungeonId": 4,
       "donjon": "Centre du Labyrinthe du Minotoror",
       "boss": "Minotoror",
       "imageSource": "img/boss/dofus/42.png",
@@ -696,7 +696,7 @@
     },
     {
       "id": "43",
-      "dofusdbId": 54,
+      "dungeonId": 54,
       "donjon": "Serre du Royalmouth",
       "boss": "Royalmouth",
       "imageSource": "img/boss/dofus/43.png",
@@ -713,7 +713,7 @@
     },
     {
       "id": "45",
-      "dofusdbId": 50,
+      "dungeonId": 50,
       "donjon": "Tofulailler Royal",
       "boss": "Tofu Royal",
       "imageSource": "img/boss/dofus/45.png",
@@ -731,7 +731,7 @@
     },
     {
       "id": "46",
-      "dofusdbId": 7,
+      "dungeonId": 7,
       "donjon": "Antre de Crocabulia",
       "boss": "Crocabulia",
       "imageSource": "img/boss/dofus/46.png",
@@ -748,7 +748,7 @@
     },
     {
       "id": "47",
-      "dofusdbId": 46,
+      "dungeonId": 46,
       "donjon": "Repaire de Skeunk",
       "boss": "Skeunk",
       "imageSource": "img/boss/dofus/47.png",
@@ -765,7 +765,7 @@
     },
     {
       "id": "48",
-      "dofusdbId": 85,
+      "dungeonId": 85,
       "donjon": "Mégalithe de Fraktale",
       "boss": "Fraktale",
       "imageSource": "img/boss/dofus/48.png",
@@ -782,7 +782,7 @@
     },
     {
       "id": "50",
-      "dofusdbId": 80,
+      "dungeonId": 80,
       "donjon": "Volière de la Haute Truche",
       "boss": "Haute Truche",
       "imageSource": "img/boss/dofus/50.png",
@@ -799,7 +799,7 @@
     },
     {
       "id": "51",
-      "dofusdbId": 101,
+      "dungeonId": 101,
       "donjon": "Caverne d'El Piko",
       "boss": "El Piko",
       "imageSource": "img/boss/dofus/51.png",
@@ -816,7 +816,7 @@
     },
     {
       "id": "52",
-      "dofusdbId": 81,
+      "dungeonId": 81,
       "donjon": "Ring du Capitaine Ekarlatte",
       "boss": "Capitaine Ekarlatte",
       "imageSource": "img/boss/dofus/52.png",
@@ -834,7 +834,7 @@
     },
     {
       "id": "54",
-      "dofusdbId": 10,
+      "dungeonId": 10,
       "donjon": "Clairière du Chêne Mou",
       "boss": "Chêne Mou",
       "imageSource": "img/boss/dofus/54.png",
@@ -851,7 +851,7 @@
     },
     {
       "id": "55",
-      "dofusdbId": 51,
+      "dungeonId": 51,
       "donjon": "Laboratoire du Tynril",
       "boss": "Tynrils",
       "imageSource": "img/boss/dofus/55.png",
@@ -868,7 +868,7 @@
     },
     {
       "id": "57",
-      "dofusdbId": 55,
+      "dungeonId": 55,
       "donjon": "Excavation du Mansot Royal",
       "boss": "Mansot Royal",
       "imageSource": "img/boss/dofus/57.png",
@@ -886,7 +886,7 @@
     },
     {
       "id": "58",
-      "dofusdbId": 56,
+      "dungeonId": 56,
       "donjon": "Épave du Grolandais violent",
       "boss": "Ben le Ripate",
       "imageSource": "img/boss/dofus/58.png",
@@ -904,7 +904,7 @@
     },
     {
       "id": "59",
-      "dofusdbId": 44,
+      "dungeonId": 44,
       "donjon": "Repaire de Sphincter Cell",
       "boss": "Sphincter Cell",
       "imageSource": "img/boss/dofus/59.png",
@@ -921,7 +921,7 @@
     },
     {
       "id": "60",
-      "dofusdbId": 28,
+      "dungeonId": 28,
       "donjon": "Canopée du Kimbo",
       "boss": "Kimbo",
       "imageSource": "img/boss/dofus/60.png",
@@ -938,7 +938,7 @@
     },
     {
       "id": "61",
-      "dofusdbId": 53,
+      "dungeonId": 53,
       "donjon": "Salle du Minotot",
       "boss": "Minotot",
       "imageSource": "img/boss/dofus/61.png",
@@ -955,7 +955,7 @@
     },
     {
       "id": "62",
-      "dofusdbId": 57,
+      "dungeonId": 57,
       "donjon": "Hypogée de l'Obsidiantre",
       "boss": "Obsidiantre",
       "imageSource": "img/boss/dofus/62.png",
@@ -972,7 +972,7 @@
     },
     {
       "id": "63",
-      "dofusdbId": 75,
+      "dungeonId": 75,
       "donjon": "Grotte de Kanigroula",
       "boss": "Kanigroula",
       "imageSource": "img/boss/dofus/63.png",
@@ -990,7 +990,7 @@
     },
     {
       "id": "64",
-      "dofusdbId": 94,
+      "dungeonId": 94,
       "donjon": "Plateau de Ush",
       "boss": "Ush Galesh",
       "imageSource": "img/boss/dofus/64.png",
@@ -1007,7 +1007,7 @@
     },
     {
       "id": "65",
-      "dofusdbId": 58,
+      "dungeonId": 58,
       "donjon": "Tanière Givrefoux",
       "boss": "Tengu Givrefoux",
       "imageSource": "img/boss/dofus/65.png",
@@ -1029,7 +1029,7 @@
     },
     {
       "id": "66",
-      "dofusdbId": 102,
+      "dungeonId": 102,
       "donjon": "Boyau du Père Ver",
       "boss": "Père Ver",
       "imageSource": "img/boss/dofus/66.png",
@@ -1046,7 +1046,7 @@
     },
     {
       "id": "67",
-      "dofusdbId": 86,
+      "dungeonId": 86,
       "donjon": "Horologium de XLII",
       "boss": "XLII",
       "imageSource": "img/boss/dofus/67.png",
@@ -1063,7 +1063,7 @@
     },
     {
       "id": "68",
-      "dofusdbId": 59,
+      "dungeonId": 59,
       "donjon": "Antre du Korriandre",
       "boss": "Korriandre",
       "imageSource": "img/boss/dofus/68.png",
@@ -1080,7 +1080,7 @@
     },
     {
       "id": "69",
-      "dofusdbId": 31,
+      "dungeonId": 31,
       "donjon": "Antre du Kralamoure Géant",
       "boss": "Kralamoure Géant",
       "imageSource": "img/boss/dofus/69.png",
@@ -1098,7 +1098,7 @@
     },
     {
       "id": "70",
-      "dofusdbId": 14,
+      "dungeonId": 14,
       "donjon": "Grotte du Bworker",
       "boss": "Bworker",
       "imageSource": "img/boss/dofus/70.png",
@@ -1115,7 +1115,7 @@
     },
     {
       "id": "71",
-      "dofusdbId": 22,
+      "dungeonId": 22,
       "donjon": "Temple du Grand Ougah",
       "boss": "Ougah",
       "imageSource": "img/boss/dofus/71.png",
@@ -1133,7 +1133,7 @@
     },
     {
       "id": "72",
-      "dofusdbId": 82,
+      "dungeonId": 82,
       "donjon": "Cave du Toxoliath",
       "boss": "Toxoliath",
       "imageSource": "img/boss/dofus/72.png",
@@ -1150,7 +1150,7 @@
     },
     {
       "id": "73",
-      "dofusdbId": 60,
+      "dungeonId": 60,
       "donjon": "Cavernes du Kolosso",
       "boss": "Kolosso",
       "imageSource": "img/boss/dofus/73.png",
@@ -1182,7 +1182,7 @@
     },
     {
       "id": "75",
-      "dofusdbId": 62,
+      "dungeonId": 62,
       "donjon": "Donjon de la mine de Sakaï",
       "boss": "Grolloum",
       "imageSource": "img/boss/dofus/75.png",
@@ -1200,7 +1200,7 @@
     },
     {
       "id": "76",
-      "dofusdbId": 61,
+      "dungeonId": 61,
       "donjon": "Antichambre des Gloursons",
       "boss": "Glourséleste",
       "imageSource": "img/boss/dofus/76.png",
@@ -1218,7 +1218,7 @@
     },
     {
       "id": "77",
-      "dofusdbId": 74,
+      "dungeonId": 74,
       "donjon": "Pyramide d'Ombre",
       "boss": "Ombre",
       "imageSource": "img/boss/dofus/77.png",
@@ -1236,7 +1236,7 @@
     },
     {
       "id": "78",
-      "dofusdbId": 104,
+      "dungeonId": 104,
       "donjon": "Camp du Comte Razof",
       "boss": "Comte Razof",
       "imageSource": "img/boss/dofus/78.png",
@@ -1253,7 +1253,7 @@
     },
     {
       "id": "79",
-      "dofusdbId": 69,
+      "dungeonId": 69,
       "donjon": "Forgefroide de Missiz Frizz",
       "boss": "Missiz Frizz",
       "imageSource": "img/boss/dofus/79.png",
@@ -1271,7 +1271,7 @@
     },
     {
       "id": "80",
-      "dofusdbId": 67,
+      "dungeonId": 67,
       "donjon": "Transporteur de Sylargh",
       "boss": "Sylargh",
       "imageSource": "img/boss/dofus/80.png",
@@ -1289,7 +1289,7 @@
     },
     {
       "id": "81",
-      "dofusdbId": 68,
+      "dungeonId": 68,
       "donjon": "Salons privés de Klime",
       "boss": "Klime",
       "imageSource": "img/boss/dofus/81.png",
@@ -1307,7 +1307,7 @@
     },
     {
       "id": "82",
-      "dofusdbId": 70,
+      "dungeonId": 70,
       "donjon": "Laboratoire de Nileza",
       "boss": "Nileza",
       "imageSource": "img/boss/dofus/82.png",
@@ -1325,7 +1325,7 @@
     },
     {
       "id": "83",
-      "dofusdbId": 71,
+      "dungeonId": 71,
       "donjon": "Donjon du Comte Harebourg",
       "boss": "Comte Harebourg",
       "imageSource": "img/boss/dofus/83.png",
@@ -1343,7 +1343,7 @@
     },
     {
       "id": "84",
-      "dofusdbId": 73,
+      "dungeonId": 73,
       "donjon": "Aquadôme de Merkator",
       "boss": "Merkator",
       "imageSource": "img/boss/dofus/84.png",
@@ -1361,7 +1361,7 @@
     },
     {
       "id": "85",
-      "dofusdbId": 76,
+      "dungeonId": 76,
       "donjon": "Palais du roi Nidas",
       "boss": "Roi Nidas",
       "imageSource": "img/boss/dofus/85.png",
@@ -1379,7 +1379,7 @@
     },
     {
       "id": "86",
-      "dofusdbId": 83,
+      "dungeonId": 83,
       "donjon": "Trône de la Cour Sombre",
       "boss": "Reine des Voleurs",
       "imageSource": "img/boss/dofus/86.png",
@@ -1397,7 +1397,7 @@
     },
     {
       "id": "87",
-      "dofusdbId": 84,
+      "dungeonId": 84,
       "donjon": "Ventre de la Baleine",
       "boss": "Protozorreur",
       "imageSource": "img/boss/dofus/87.png",
@@ -1414,7 +1414,7 @@
     },
     {
       "id": "88",
-      "dofusdbId": 87,
+      "dungeonId": 87,
       "donjon": "Œil de Vortex",
       "boss": "Vortex",
       "imageSource": "img/boss/dofus/88.png",
@@ -1431,7 +1431,7 @@
     },
     {
       "id": "89",
-      "dofusdbId": 95,
+      "dungeonId": 95,
       "donjon": "Défi du Chalœil",
       "boss": "Chalœil",
       "imageSource": "img/boss/dofus/89.png",
@@ -1449,7 +1449,7 @@
     },
     {
       "id": "90",
-      "dofusdbId": 97,
+      "dungeonId": 97,
       "donjon": "Vaisseau du Capitaine Meno",
       "boss": "Capitaine Meno",
       "imageSource": "img/boss/dofus/90.png",
@@ -1467,7 +1467,7 @@
     },
     {
       "id": "91",
-      "dofusdbId": 98,
+      "dungeonId": 98,
       "donjon": "Temple de Koutoulou",
       "boss": "Larve de Koutoulou",
       "imageSource": "img/boss/dofus/91.png",
@@ -1485,7 +1485,7 @@
     },
     {
       "id": "92",
-      "dofusdbId": 99,
+      "dungeonId": 99,
       "donjon": "Palais de Dantinéa",
       "boss": "Dantinéa",
       "imageSource": "img/boss/dofus/92.png",
@@ -1503,7 +1503,7 @@
     },
     {
       "id": "93",
-      "dofusdbId": 103,
+      "dungeonId": 103,
       "donjon": "Chambre de Tal Kasha",
       "boss": "Tal Kasha",
       "imageSource": "img/boss/dofus/93.png",
@@ -1520,7 +1520,7 @@
     },
     {
       "id": "94",
-      "dofusdbId": 106,
+      "dungeonId": 106,
       "donjon": "Manoir des Katrepat",
       "boss": "Anerice la Shushess",
       "imageSource": "img/boss/dofus/94.png",
@@ -1538,7 +1538,7 @@
     },
     {
       "id": "95",
-      "dofusdbId": 107,
+      "dungeonId": 107,
       "donjon": "Belvédère d'Ilyzaelle",
       "boss": "Ilyzaelle",
       "imageSource": "img/boss/dofus/95.png",
@@ -1556,7 +1556,7 @@
     },
     {
       "id": "96",
-      "dofusdbId": 109,
+      "dungeonId": 109,
       "donjon": "Tour de Solar",
       "boss": "Solar",
       "imageSource": "img/boss/dofus/96.png",
@@ -1574,7 +1574,7 @@
     },
     {
       "id": "97",
-      "dofusdbId": 108,
+      "dungeonId": 108,
       "donjon": "Tour de Bethel",
       "boss": "Bethel Akarna",
       "imageSource": "img/boss/dofus/97.png",
@@ -1592,7 +1592,7 @@
     },
     {
       "id": "98",
-      "dofusdbId": 110,
+      "dungeonId": 110,
       "donjon": "Brasserie du roi Dazak",
       "boss": "Dazak Martegel",
       "imageSource": "img/boss/dofus/98.png",
@@ -1610,7 +1610,7 @@
     },
     {
       "id": "101",
-      "dofusdbId": 115,
+      "dungeonId": 115,
       "donjon": "Repaire du Kharnozor",
       "boss": "Kharnozor",
       "imageSource": "img/boss/dofus/101.png",
@@ -1627,7 +1627,7 @@
     },
     {
       "id": "102",
-      "dofusdbId": 114,
+      "dungeonId": 114,
       "donjon": "Sanctuaire de Torkélonia",
       "boss": "Torkélonia",
       "imageSource": "img/boss/dofus/102.png",
@@ -1645,7 +1645,7 @@
     },
     {
       "id": "103",
-      "dofusdbId": 116,
+      "dungeonId": 116,
       "donjon": "Épreuve de Draegnerys",
       "boss": "Draegnerys",
       "imageSource": "img/boss/dofus/103.png",
@@ -1663,7 +1663,7 @@
     },
     {
       "id": "104",
-      "dofusdbId": 118,
+      "dungeonId": 118,
       "donjon": "Fers de la Tyrannie",
       "boss": "Servitude",
       "imageSource": "img/boss/dofus/104.png",
@@ -1680,7 +1680,7 @@
     },
     {
       "id": "105",
-      "dofusdbId": 119,
+      "dungeonId": 119,
       "donjon": "Sentence de la Balance",
       "boss": "Misère",
       "imageSource": "img/boss/dofus/105.png",
@@ -1697,7 +1697,7 @@
     },
     {
       "id": "106",
-      "dofusdbId": 117,
+      "dungeonId": 117,
       "donjon": "Arbre de Mort",
       "boss": "Corruption",
       "imageSource": "img/boss/dofus/106.png",
@@ -1714,7 +1714,7 @@
     },
     {
       "id": "107",
-      "dofusdbId": 120,
+      "dungeonId": 120,
       "donjon": "Trône de Sang",
       "boss": "Guerre",
       "imageSource": "img/boss/dofus/107.png",
@@ -1731,7 +1731,7 @@
     },
     {
       "id": "108",
-      "dofusdbId": 126,
+      "dungeonId": 126,
       "donjon": "Atelier du Tanukouï San",
       "boss": "Tanukouï San",
       "imageSource": "img/boss/dofus/108.png",
@@ -1749,7 +1749,7 @@
     },
     {
       "id": "109",
-      "dofusdbId": 125,
+      "dungeonId": 125,
       "donjon": "Bambusaie de Damadrya",
       "boss": "Damadrya",
       "imageSource": "img/boss/dofus/109.png",
@@ -1766,7 +1766,7 @@
     },
     {
       "id": "110",
-      "dofusdbId": 136,
+      "dungeonId": 136,
       "donjon": "Bataille de l'Aurore Pourpre",
       "boss": "L'Éternel Conflit",
       "imageSource": "img/boss/dofus/110.png",
@@ -1783,7 +1783,7 @@
     },
     {
       "id": "111",
-      "dofusdbId": 131,
+      "dungeonId": 131,
       "donjon": "Demeure des Esprits",
       "boss": "Koumiho",
       "imageSource": "img/boss/dofus/111.png",
@@ -1801,7 +1801,7 @@
     },
     {
       "id": "112",
-      "dofusdbId": 122,
+      "dungeonId": 122,
       "donjon": "Dojo du Vent",
       "boss": "Hanshi et Shihan",
       "imageSource": "img/boss/dofus/112.png",
@@ -1819,7 +1819,7 @@
     },
     {
       "id": "113",
-      "dofusdbId": 124,
+      "dungeonId": 124,
       "donjon": "Fabrique de foux d'artifice",
       "boss": "Founoroshi",
       "imageSource": "img/boss/dofus/113.png",
@@ -1836,7 +1836,7 @@
     },
     {
       "id": "114",
-      "dofusdbId": 42,
+      "dungeonId": 42,
       "donjon": "Garde-manger du Rat Blanc",
       "boss": "Rat Blanc",
       "imageSource": "img/boss/dofus/114.png",
@@ -1853,7 +1853,7 @@
     },
     {
       "id": "115",
-      "dofusdbId": 43,
+      "dungeonId": 43,
       "donjon": "Sousouricière du Rat Noir",
       "boss": "Rat Noir",
       "imageSource": "img/boss/dofus/115.png",
@@ -1871,7 +1871,7 @@
     },
     {
       "id": "116",
-      "dofusdbId": 133,
+      "dungeonId": 133,
       "donjon": "Mémoire d'Orukam",
       "boss": "Roi Imagami",
       "imageSource": "img/boss/dofus/116.png",
@@ -1888,7 +1888,7 @@
     },
     {
       "id": "117",
-      "dofusdbId": 134,
+      "dungeonId": 134,
       "donjon": "Souvenir d'Imagiro",
       "boss": "Reine Amirukam",
       "imageSource": "img/boss/dofus/117.png",
@@ -1906,7 +1906,7 @@
     },
     {
       "id": "118",
-      "dofusdbId": 123,
+      "dungeonId": 123,
       "donjon": "Vallée de la Dame des eaux",
       "boss": "Nagate",
       "imageSource": "img/boss/dofus/118.png",
@@ -1924,7 +1924,7 @@
     },
     {
       "id": "119",
-      "dofusdbId": 138,
+      "dungeonId": 138,
       "donjon": "Akadémie des Gobs",
       "boss": "Directeur Grunob",
       "imageSource": "img/boss/dofus/119.png",
@@ -1942,7 +1942,7 @@
     },
     {
       "id": "120",
-      "dofusdbId": 139,
+      "dungeonId": 139,
       "donjon": "Tertre du long sommeil",
       "boss": "Hell Mina",
       "imageSource": "img/boss/dofus/120.png",
@@ -1960,7 +1960,7 @@
     },
     {
       "id": "121",
-      "dofusdbId": 141,
+      "dungeonId": 141,
       "donjon": "Bastion des Marteaux-Aigris",
       "boss": "Barbéryl Clochecuivre",
       "imageSource": "img/boss/dofus/121.png",
@@ -1978,7 +1978,7 @@
     },
     {
       "id": "122",
-      "dofusdbId": 132,
+      "dungeonId": 132,
       "donjon": "Tombe du Shogun Tofugawa",
       "boss": "Shogun Tofugawa",
       "imageSource": "img/boss/dofus/122.png",
@@ -1996,7 +1996,7 @@
     },
     {
       "id": "123",
-      "dofusdbId": 140,
+      "dungeonId": 140,
       "donjon": "Chambre des maléfices",
       "boss": "Belladone",
       "imageSource": "img/boss/dofus/123.png",
@@ -2014,7 +2014,7 @@
     },
     {
       "id": "124",
-      "dofusdbId": 142,
+      "dungeonId": 142,
       "donjon": "Refuge sylvestre",
       "boss": "Rakoopeur",
       "imageSource": "img/boss/dofus/124.png",
@@ -2032,7 +2032,7 @@
     },
     {
       "id": "125",
-      "dofusdbId": 79,
+      "dungeonId": 79,
       "donjon": "Galerie du Phossile",
       "boss": "Phossile",
       "imageSource": "img/boss/dofus/125.png",
@@ -2049,7 +2049,7 @@
     },
     {
       "id": "126",
-      "dofusdbId": 135,
+      "dungeonId": 135,
       "donjon": "Rituel de Kabahal",
       "boss": "Kabahal",
       "imageSource": "img/boss/dofus/126.png",
@@ -2079,7 +2079,7 @@
     },
     {
       "id": "128",
-      "dofusdbId": 164,
+      "dungeonId": 164,
       "donjon": "Breuil du Vénérable",
       "boss": "Vénérable Endormi",
       "imageSource": "img/boss/dofus/128.png",
@@ -2096,7 +2096,7 @@
     },
     {
       "id": "129",
-      "dofusdbId": 163,
+      "dungeonId": 163,
       "donjon": "Poste de contrôle du Supervizœuf",
       "boss": "Supervizœuf",
       "imageSource": "img/boss/dofus/129.png",
@@ -2113,7 +2113,7 @@
     },
     {
       "id": "130",
-      "dofusdbId": 165,
+      "dungeonId": 165,
       "donjon": "Autel de la Déchireuse",
       "boss": "Déchireuse",
       "imageSource": "img/boss/dofus/130.png",

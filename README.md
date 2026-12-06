@@ -45,7 +45,7 @@ php -S localhost:8000 router.php   # avec un petit routeur qui imite le .htacces
 npm test                           # tests, avec le lanceur intégré à Node (22 ou plus)
 npm run fonts                      # met à jour les polices dans fonts/ depuis Google Fonts
 npm run build                      # site prêt pour le FTP dans dist/roulette-donjons/
-npm run sync                       # met à jour datas/dofus.json depuis l'API DofusDB
+npm run sync -- "/chemin/vers/Dofus-dofus3" # met à jour les données depuis le client Dofus local
 npm run sync:wakfu                 # génère datas/wakfu.json et img/boss/wakfu/ (wakassets + scripts/wakfu-manuel.json)
 ```
 
@@ -70,7 +70,7 @@ js/modules/common.js     utilitaires DOM, fiche d'un donjon, presse-papiers, don
 js/modules/roulette.js   page roulette
 js/modules/livre.js      page livre des donjons
 js/offline.js, sw.js     mode hors ligne (service worker)
-scripts/                 polices, build, synchronisation DofusDB
+scripts/                 polices, build, synchronisation des données
 tests/                   tests (npm test)
 ```
 
@@ -78,13 +78,25 @@ Les clés `rd-…` de localStorage portent la progression des joueurs (donjons f
 
 ### Données Dofus
 
-`datas/dofus.json` est mis à jour par `npm run sync` et le workflow `sync-dofusdb` depuis l'[API DofusDB](https://api.dofusdb.fr/).
+Les fiches sont générées depuis le client Dofus Unity d’Ankama avec PyDofus3. Le site utilise ensuite les fichiers du dépôt. [Dépôt PyDofus3](https://github.com/PyDofus/pydofus3)
 
-Données issues de DofusDB. Utilisation soumise à la [LPNC-IA 1.0](https://api.dofusdb.fr/).
+Le workflow Gitea `sync-dofus` tourne chaque mercredi à 05 h 15 UTC et peut aussi être lancé depuis l’onglet Actions. Il télécharge les fichiers nécessaires du client Linux depuis le CDN d’Ankama via `cytrus-v6`, exécute la synchronisation et lance les tests. Sur `master`, il ouvre une pull request brouillon ou met sa branche à jour si les fiches ou les portraits ont changé. [Workflow Dofus](.gitea/workflows/sync-dofus.yml)
+
+Pour lancer la synchronisation en local, installez la CLI externe avec `uv` et Python 3.14, puis indiquez le dossier d’installation du jeu ouvert depuis l’Ankama Launcher. Ce dossier contient `Dofus_Data` ou, sur macOS, `DofusContent` et `Dofus.app`.
+
+```bash
+uv tool install --python 3.14 'git+https://github.com/PyDofus/pydofus3.git@1cfce8ab9073d9ab7c16be714a0f26062678b931'
+npm run sync -- "/chemin/vers/Dofus-dofus3"
+npm run sync:check -- "/chemin/vers/Dofus-dofus3"
+```
+
+`DOFUS_PATH` peut aussi fournir le chemin. `sync:check` vérifie les fiches et les portraits sans modifier le dépôt. La synchronisation utilise l’identifiant du donjon dans le client (`dungeonId`) tout en conservant l’identifiant des liens et de la progression (`id`). Les portraits manquants des fiches synchronisées sont extraits du client. Les données et illustrations du jeu appartiennent à Ankama.
+
+La synchronisation conserve les fiches historiques saisies à la main et applique les libellés définis par le projet. [Libellés Dofus](scripts/dofus-manuel.json)
 
 ### Données Wakfu
 
-`datas/wakfu.json` et `img/boss/wakfu/` ne sont pas écrits à la main : `npm run sync:wakfu` les génère, et le workflow `sync-wakfu` (chaque lundi, ou lancé à la main) ouvre une pull request quand ils changent, comme `sync-dofusdb` pour Dofus. Tant qu'ils manquent, le site ne propose que Dofus.
+`npm run sync:wakfu` génère `datas/wakfu.json` et `img/boss/wakfu/`. Le workflow `sync-wakfu` (chaque lundi, ou lancé à la main) ouvre une pull request quand ils changent. Tant qu'ils manquent, le site ne propose que Dofus.
 
 - Les donjons, leurs noms, niveaux et illustrations viennent de [wakassets](https://github.com/Vertylo/wakassets) (`jsons/dungeons.json`, `bossIllustrations/<id>.png`), fourni pour des projets communautaires non commerciaux. L'`id` d'un donjon est celui de wakassets.
 - La version du jeu vient du CDN d'Ankama (`gamedata/config.json`).

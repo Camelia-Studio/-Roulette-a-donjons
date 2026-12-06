@@ -12,8 +12,8 @@
     "test": "node --test",
     "fonts": "node scripts/fonts.mjs",
     "build": "node scripts/build.mjs",
-    "sync": "node scripts/sync-dofusdb.mjs",
-    "sync:check": "node scripts/sync-dofusdb.mjs --check",
+    "sync": "node scripts/sync-dofus.mjs",
+    "sync:check": "node scripts/sync-dofus.mjs --check",
     "sync:wakfu": "node scripts/sync-wakfu.mjs",
     "sync:wakfu:check": "node scripts/sync-wakfu.mjs --check"
   }

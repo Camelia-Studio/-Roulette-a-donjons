@@ -3,7 +3,7 @@
 name: sync-wakfu
 on:
   schedule:
-    - cron: '30 4 * * 1' # chaque lundi à 4h30, après la synchro DofusDB
+    - cron: '30 4 * * 1' # chaque lundi à 4h30
   workflow_dispatch:
 
 env:
