@@ -1018,11 +1018,8 @@
       "succes": [
         "Premier",
         "Statue",
-        "Statue",
         "Dernier",
         "Duo",
-        "Duo",
-        "Spécial",
         "Spécial",
         "Compagnon"
       ]
@@ -2456,6 +2453,162 @@
         "2 améliorations",
         "1 amélioration"
       ]
+    },
+    {
+      "id": "dofus-36",
+      "dungeonId": 36,
+      "donjon": "Donjon de Nowel",
+      "boss": "Sapik",
+      "imageSource": "img/boss/dofus/dofus-36.png",
+      "niveau": 50,
+      "zone": "Île de Nowel",
+      "position": "-32,-89",
+      "clef": "Clef du Donjon de Nowel",
+      "succes": [
+        "Chrono",
+        "Hardi",
+        "Blitzkrieg",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Nowel"
+    },
+    {
+      "id": "dofus-37",
+      "dungeonId": 37,
+      "donjon": "Caverne de Nowel",
+      "boss": "Papa Nowel",
+      "imageSource": "img/boss/dofus/dofus-37.png",
+      "niveau": 110,
+      "zone": "Île de Nowel",
+      "position": "-36,-89",
+      "clef": "Clef de la Caverne de Nowel",
+      "succes": [
+        "Chrono",
+        "Statue",
+        "Premier",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Nowel"
+    },
+    {
+      "id": "dofus-38",
+      "dungeonId": 38,
+      "donjon": "Maison du Papa Nowel",
+      "boss": "Père Fwetar",
+      "imageSource": "img/boss/dofus/dofus-38.png",
+      "niveau": 180,
+      "zone": "Île de Nowel",
+      "position": "-34,-89",
+      "clef": "Clef de la Maison du Papa Nowel",
+      "succes": [
+        "Chrono",
+        "Hardi",
+        "Nomade",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Nowel"
+    },
+    {
+      "id": "dofus-66",
+      "dungeonId": 66,
+      "donjon": "Potager d'Halouine",
+      "boss": "Halouine",
+      "imageSource": "img/boss/dofus/dofus-66.png",
+      "niveau": 100,
+      "zone": "Forêt Maléfique",
+      "position": "-1,22",
+      "clef": "Clef du Potager d'Halouine",
+      "succes": [
+        "Chrono",
+        "Hardi",
+        "Dernier",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Halouine"
+    },
+    {
+      "id": "dofus-111",
+      "dungeonId": 111,
+      "donjon": "Temple du dieu Kao",
+      "boss": "Prêtresse de Kao",
+      "imageSource": "img/boss/dofus/dofus-111.png",
+      "niveau": 200,
+      "zone": "Île de Pwâk",
+      "position": "-1,-10",
+      "clef": "Clef du Temple du dieu Kao",
+      "succes": [
+        "Liberté",
+        "Chrono",
+        "Premier",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Pwâk"
+    },
+    {
+      "id": "dofus-112",
+      "dungeonId": 112,
+      "donjon": "Croquanterie",
+      "boss": "Croqueleur",
+      "imageSource": "img/boss/dofus/dofus-112.png",
+      "niveau": 130,
+      "zone": "Île de Pwâk",
+      "position": "-1,-7",
+      "clef": "Clef de la Croquanterie",
+      "succes": [
+        "Chrono",
+        "Circulez",
+        "Blitzkrieg",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Pwâk"
+    },
+    {
+      "id": "dofus-113",
+      "dungeonId": 113,
+      "donjon": "Fonderie des Waddicts",
+      "boss": "Mawabouaino",
+      "imageSource": "img/boss/dofus/dofus-113.png",
+      "niveau": 60,
+      "zone": "Île de Pwâk",
+      "position": "-3,-4",
+      "clef": "Clef de la Fonderie des Waddicts",
+      "succes": [
+        "Chrono",
+        "Collant",
+        "Versatile",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Pwâk"
+    },
+    {
+      "id": "dofus-121",
+      "dungeonId": 121,
+      "donjon": "Tempête de l'Eliocalypse",
+      "boss": "Cavaliers de l'Eliocalypse",
+      "imageSource": "img/boss/dofus/dofus-121.png",
+      "niveau": 200,
+      "zone": "Eliocalypse",
+      "position": "15,-20",
+      "clef": "Clef de la Tempête de l'Eliocalypse",
+      "succes": [
+        "Zombie",
+        "Misanthrope",
+        "Versatile",
+        "Focus",
+        "Hardi",
+        "Mains Propres",
+        "Collant",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Eliocalypse"
     }
   ]
 }

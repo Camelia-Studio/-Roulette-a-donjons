@@ -65,6 +65,25 @@ describe('pickRandom', () => {
     });
 });
 
+describe('donjons d\'events', () => {
+    const withEvents = [
+        ...sample,
+        { id: '5', donjon: 'Donjon de Noël', niveau: 50, event: 'Noël' },
+        { id: '6', donjon: 'Autre donjon de Noël', niveau: 90, event: 'Noël' },
+        { id: '7', donjon: 'Donjon d\'Halloween', niveau: 80, event: 'Halloween' },
+    ];
+
+    it('liste les events présents, triés, avec leur nombre de donjons', () => {
+        assert.deepEqual(core.listEvents(withEvents), [{ name: 'Halloween', count: 1 }, { name: 'Noël', count: 2 }]);
+        assert.deepEqual(core.listEvents(sample), []);
+    });
+
+    it('écarte les donjons des events non activés', () => {
+        assert.deepEqual(core.filterEvents(withEvents).map((d) => d.id), ['1', '2', '3', '4']);
+        assert.deepEqual(core.filterEvents(withEvents, ['Noël']).map((d) => d.id), ['1', '2', '3', '4', '5', '6']);
+    });
+});
+
 describe('historique et liste de faits', () => {
     it('met le dernier tirage en tête, sans doublon, en limitant la taille', () => {
         assert.deepEqual(core.pushHistory(['a', 'b', 'c'], 'b', 3), ['b', 'a', 'c']);

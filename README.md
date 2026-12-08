@@ -94,6 +94,10 @@ npm run sync:check -- "/chemin/vers/Dofus-dofus3"
 
 La synchronisation conserve les fiches historiques saisies à la main et applique les libellés définis par le projet. [Libellés Dofus](scripts/dofus-manuel.json)
 
+### Donjons d'events
+
+Un donjon qui porte un champ `event` (ex. `"event": "Noël"`) n'est tiré par la roulette que si cet event est coché dans ses réglages ; une case apparaît par event présent dans les données, aucune n'est cochée par défaut. Pour Dofus, l'ajouter dans `scripts/dofus-manuel.json` sous l'identifiant du donjon dans le client (`dungeonId`) : la synchronisation garde alors ce donjon même s'il n'est pas proposé dans le lobby, comme les donjons de Nowel, d'Halouine, de Pwâk et de l'Eliocalypse ; pour Wakfu, dans `complements` de `scripts/wakfu-manuel.json`.
+
 ### Données Wakfu
 
 `npm run sync:wakfu` génère `datas/wakfu.json` et `img/boss/wakfu/`. Le workflow `sync-wakfu` (chaque lundi, ou lancé à la main) ouvre une pull request quand ils changent. Tant qu'ils manquent, le site ne propose que Dofus.
@@ -101,7 +105,7 @@ La synchronisation conserve les fiches historiques saisies à la main et appliqu
 - Les donjons, leurs noms, niveaux et illustrations viennent de [wakassets](https://github.com/Vertylo/wakassets) (`jsons/dungeons.json`, `bossIllustrations/<id>.png`), fourni pour des projets communautaires non commerciaux. L'`id` d'un donjon est celui de wakassets.
 - La version du jeu vient du CDN d'Ankama (`gamedata/config.json`).
 - Le reste est saisi à la main dans [`scripts/wakfu-manuel.json`](scripts/wakfu-manuel.json), aucune source réutilisable ne le donnant :
-  - `complements` : boss et zone (région : Astrub, Amakna, Sufokia…) de chaque donjon, vides tant que personne ne les a remplis (le site masque alors ces champs) ;
+  - `complements` : boss et zone (région : Astrub, Amakna, Sufokia…) de chaque donjon, vides tant que personne ne les a remplis (le site masque alors ces champs), et `event` pour un donjon d'event ;
   - `exclus` : donjons que la roulette ne propose pas (boss ultimes, combats spéciaux). Les versions « Néo- » et les brèches dimensionnelles sont écartées d'office.
 - Un nouveau donjon de wakassets est ajouté au site et signalé dans le journal de la pull request de synchro (« à classer ») : l'ajouter à `complements` ou à `exclus`.
 

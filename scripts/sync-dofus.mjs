@@ -77,7 +77,9 @@ function mergeCatalog(previous, game, overrides) {
     const name = (row) => nameOf(row, game.texts);
 
     for (const dungeon of Object.values(game.Dungeons)) {
-        if (!dungeon.availableInLobby || !dungeon.bosses.length) continue;
+        // Les donjons d'events ne sont pas dans le lobby : on garde ceux que dofus-manuel.json rattache à un event.
+        const isEvent = Boolean(overrides[dungeon.id]?.event);
+        if (!(dungeon.availableInLobby || isEvent) || !dungeon.bosses.length) continue;
 
         const donjon = name(dungeon);
         const monster = game.Monsters[dungeon.bosses[0]];
@@ -95,9 +97,9 @@ function mergeCatalog(previous, game, overrides) {
         const subarea = game.SubAreas[firstRoom?.subAreaId ?? entrance?.subAreaId];
         const area = game.Areas[subarea?.areaId];
         const key = game.Items[dungeon.requiredObjects[0]?.id];
-        const succes = dungeon.achievements
+        const succes = [...new Set(dungeon.achievements
             .map((achievement) => name(game.Achievements[achievement]).match(/\(([^()]+)\)\s*$/)?.[1])
-            .filter(Boolean)
+            .filter(Boolean))]
             .sort((a, b) => COMMON_SUCCES.indexOf(a) - COMMON_SUCCES.indexOf(b));
 
         const entry = {

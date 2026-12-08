@@ -1,7 +1,7 @@
 {
   "_aide": [
     "Données Wakfu saisies à la main, lues par scripts/sync-wakfu.mjs (npm run sync:wakfu).",
-    "complements : boss et zone (région : Astrub, Amakna, Sufokia…) de chaque donjon, par identifiant wakassets. « donjon » et « niveau » ne servent qu'à s'y retrouver.",
+    "complements : boss et zone (région : Astrub, Amakna, Sufokia…) de chaque donjon, par identifiant wakassets. « donjon » et « niveau » ne servent qu'à s'y retrouver. « event » (facultatif, ex. « Noël ») range le donjon dans un event : la roulette ne le tire que si l'event est coché.",
     "exclus : donjons de wakassets que la roulette ne propose pas (boss ultimes, combats spéciaux). Les versions « Néo- » et les brèches dimensionnelles sont écartées d'office.",
     "Un donjon de wakassets absent des deux listes est ajouté au site, et signalé dans le journal de synchro : le classer ici."
   ],

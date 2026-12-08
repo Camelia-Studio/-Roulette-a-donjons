@@ -293,6 +293,7 @@ const Livre = {
                         <span class="dungeon-tags">
                             ${donjon.zone ? `<span class="chip">${icon('pin')}${escape(clean(donjon.zone))}</span>` : ''}
                             ${donjon.position ? `<span class="chip">[${escape(donjon.position)}]</span>` : ''}
+                            ${donjon.event ? `<span class="chip chip--rose">${icon('sparkle')}${escape(donjon.event)}</span>` : ''}
                             ${succesCount ? `<span class="chip chip--gold">${icon('trophy')}${succesCount} succès</span>` : ''}
                         </span>
                     </span>

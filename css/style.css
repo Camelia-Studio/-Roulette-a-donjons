@@ -829,7 +829,8 @@ kbd {
     color: var(--ok-fg);
 }
 
-.chip--bad {
+.chip--bad,
+.chip--rose {
     border-color: transparent;
     background: color-mix(in srgb, var(--rose) 12%, transparent);
     color: var(--rose-text);
@@ -1132,6 +1133,29 @@ kbd {
 
 .check small {
     font-weight: 600;
+}
+
+.events {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.events legend {
+    padding: 0;
+    margin-bottom: 0.4rem;
+}
+
+.events-hint {
+    font-size: 0.85rem;
+}
+
+.events-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.5rem;
 }
 
 .roller-submit {
