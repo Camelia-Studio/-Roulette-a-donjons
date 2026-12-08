@@ -80,6 +80,12 @@ include "partials/head.php";
             </label>
         </div>
 
+        <fieldset id="events" class="events" hidden>
+            <legend class="field-label">Donjons d'events</legend>
+            <p class="events-hint muted">Cochez les events en cours pour qu'Écaflip puisse aussi tirer leurs donjons.</p>
+            <div id="events-list" class="events-list"></div>
+        </fieldset>
+
         <div class="notice">
             <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
             <p>Gardez au moins <strong>10 niveaux</strong> d'écart pour qu'Écaflip ait de quoi choisir. Vos réglages sont retenus pour la prochaine fois.</p>

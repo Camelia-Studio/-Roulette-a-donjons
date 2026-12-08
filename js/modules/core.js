@@ -81,6 +81,30 @@ const RouletteCore = (() => {
         return from[Math.floor(random() * from.length)] ?? null;
     }
 
+    /**
+     * Events présents dans les données (champ `event` des donjons), triés, avec leur nombre de donjons.
+     * @returns {Array<{name: string, count: number}>}
+     */
+    function listEvents(donjons) {
+        const counts = new Map();
+        for (const donjon of donjons) {
+            const name = typeof donjon.event === 'string' ? donjon.event.trim() : '';
+            if (name) counts.set(name, (counts.get(name) ?? 0) + 1);
+        }
+        return [...counts]
+            .map(([name, count]) => ({ name, count }))
+            .sort((a, b) => a.name.localeCompare(b.name, 'fr', { sensitivity: 'base' }));
+    }
+
+    /** Écarte les donjons d'events, sauf ceux des events activés. */
+    function filterEvents(donjons, enabled = []) {
+        const allowed = new Set(enabled);
+        return donjons.filter((donjon) => {
+            const name = typeof donjon.event === 'string' ? donjon.event.trim() : '';
+            return !name || allowed.has(name);
+        });
+    }
+
     /** Ajoute un identifiant en tête d'historique, sans doublon, limité à `size` entrées. */
     function pushHistory(history, id, size = 5) {
         return [id, ...history.filter((other) => other !== id)].slice(0, size);
@@ -181,6 +205,8 @@ const RouletteCore = (() => {
         parseRange,
         inRange,
         pickRandom,
+        listEvents,
+        filterEvents,
         pushHistory,
         toggleId,
         travelCommand,

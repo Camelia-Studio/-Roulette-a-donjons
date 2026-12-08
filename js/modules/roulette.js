@@ -29,7 +29,9 @@ const Roulette = {
         excludeDone: null,
         doneCount: null,
         history: null,
-        historyList: null
+        historyList: null,
+        events: null,
+        eventsList: null
     },
 
     state: {
@@ -70,6 +72,8 @@ const Roulette = {
         this.elements.doneCount = dom.$('#done-count');
         this.elements.history = dom.$('#history');
         this.elements.historyList = dom.$('#history-list');
+        this.elements.events = dom.$('#events');
+        this.elements.eventsList = dom.$('#events-list');
 
         const requiredElements = ['minSlider', 'maxSlider', 'form', 'resultContainer', 'resultText', 'buttonContainer'];
         const missingElements = requiredElements.filter(key => !this.elements[key]);
@@ -114,6 +118,31 @@ const Roulette = {
         if (this.elements.excludeDone) {
             this.elements.excludeDone.checked = Store.getExcludeDone();
         }
+
+        this.renderEvents();
+    },
+
+    /** Une case par event présent dans les données ; le bloc reste caché s'il n'y en a aucun. */
+    renderEvents() {
+        if (!this.elements.events || !this.elements.eventsList) return;
+
+        const { escape } = Common.dom;
+        const events = RouletteCore.listEvents(dungeon.datas.donjons);
+        const enabled = new Set(Store.getEvents(game));
+
+        this.elements.events.hidden = events.length === 0;
+        this.elements.eventsList.innerHTML = events.map(({ name, count }) => `
+            <label class="check">
+                <input type="checkbox" name="event" value="${escape(name)}"${enabled.has(name) ? ' checked' : ''}>
+                <span>${escape(name)} <small class="muted">· ${count} donjon${count > 1 ? 's' : ''}</small></span>
+            </label>
+        `).join('');
+    },
+
+    /** Events cochés. */
+    enabledEvents() {
+        return [...(this.elements.eventsList?.querySelectorAll('input[name="event"]:checked') ?? [])]
+            .map((input) => input.value);
     },
 
     setupEventListeners() {
@@ -136,6 +165,11 @@ const Roulette = {
 
         dom.on(this.elements.excludeDone, 'change', () => {
             Store.setExcludeDone(this.elements.excludeDone.checked);
+            this.updatePool();
+        });
+
+        dom.on(this.elements.eventsList, 'change', () => {
+            Store.setEvents(game, this.enabledEvents());
             this.updatePool();
         });
 
@@ -208,9 +242,10 @@ const Roulette = {
         this.elements.maxSlider.dispatchEvent(new CustomEvent('range:sync'));
     },
 
-    /** Donjons tirables : dans la fourchette, moins les donjons faits si l'option est cochée. */
+    /** Donjons tirables : dans la fourchette, hors events non cochés, moins les donjons faits si l'option est cochée. */
     getPool() {
-        const inRange = RouletteCore.inRange(dungeon.datas.donjons, this.state.minLevel, this.state.maxLevel);
+        const available = RouletteCore.filterEvents(dungeon.datas.donjons, this.enabledEvents());
+        const inRange = RouletteCore.inRange(available, this.state.minLevel, this.state.maxLevel);
         const done = new Set(Store.getDone(game));
         const excludeDone = this.elements.excludeDone?.checked;
         const pool = excludeDone ? inRange.filter((donjon) => !done.has(donjon.id)) : inRange;
@@ -327,6 +362,7 @@ const Roulette = {
                         ${bossName ? `<span class="chip chip--gold">${icon('crown')}${bossName}</span>` : ''}
                         ${donjon.zone ? `<span class="chip">${icon('pin')}${escape(Common.format.cleanText(donjon.zone))}</span>` : ''}
                         ${donjon.position ? `<span class="chip">[${escape(donjon.position)}]</span>` : ''}
+                        ${donjon.event ? `<span class="chip chip--rose">${icon('sparkle')}${escape(donjon.event)}</span>` : ''}
                     </div>
                 `}
             </div>

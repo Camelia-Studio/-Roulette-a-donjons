@@ -67,6 +67,14 @@ const Store = (() => {
             write('exclude-done', Boolean(value));
         },
 
+        /** Events dont la roulette propose les donjons (aucun par défaut). */
+        getEvents(game) {
+            return asIds(read(`events-${game}`, []));
+        },
+        setEvents(game, names) {
+            write(`events-${game}`, names);
+        },
+
         /** Groupes repliés du livre (clés de RouletteCore.groupDonjons). */
         getCollapsed(game) {
             return asIds(read(`collapsed-${game}`, []));

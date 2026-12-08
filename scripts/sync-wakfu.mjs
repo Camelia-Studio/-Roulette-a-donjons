@@ -91,6 +91,7 @@ async function main() {
             imageSource: `${IMAGE_DIR}/${id}.png`,
             niveau: dungeon.level,
             zone: extra.zone || '',
+            ...(extra.event ? { event: extra.event } : {}),
         };
     });
 

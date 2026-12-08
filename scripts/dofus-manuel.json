@@ -6,6 +6,14 @@
   },
   "31": { "clef": "Il faut se positionner sur toutes les dalles de l'île" },
   "33": { "clef": "Il faut utiliser un Œuf de Larve Dorée" },
+  "36": { "event": "Nowel" },
+  "37": { "event": "Nowel" },
+  "38": { "event": "Nowel" },
   "51": { "boss": "Tynrils" },
+  "66": { "event": "Halouine" },
+  "111": { "event": "Pwâk" },
+  "112": { "event": "Pwâk" },
+  "113": { "event": "Pwâk" },
+  "121": { "event": "Eliocalypse", "boss": "Cavaliers de l'Eliocalypse" },
   "122": { "boss": "Hanshi et Shihan" }
 }
