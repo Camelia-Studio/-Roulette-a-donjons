@@ -2,7 +2,7 @@
   "config": {
     "niveauMin": 1,
     "niveauMax": 200,
-    "version": "3.7",
+    "version": "3.8",
     "displayName": "Dofus",
     "editor": "Ankama Games"
   },
@@ -2066,16 +2066,15 @@
     },
     {
       "id": "127",
+      "dungeonId": 206,
       "donjon": "Caverne de Cire Momore",
       "boss": "Cire Momore",
       "imageSource": "img/boss/dofus/127.png",
       "niveau": 200,
-      "zone": "Ereboria",
+      "zone": "Archipel de Valonia",
       "position": "36,-70",
       "clef": "Fleur de Cendrepierre",
-      "succes": [
-        "Aucun"
-      ]
+      "succes": []
     },
     {
       "id": "128",
@@ -2130,15 +2129,332 @@
     },
     {
       "id": "131",
+      "dungeonId": 207,
       "donjon": "Temple de Gargandyas",
       "boss": "Gargandyas",
       "imageSource": "img/boss/dofus/131.png",
       "niveau": 200,
       "zone": "Osavora",
       "position": "17,8",
-      "clef": "Aucune, il faut faire une offrande d'une ressource qui varie en fonction de la saison en cours.",
+      "clef": "Peau de zarbivore",
+      "succes": []
+    },
+    {
+      "id": "dofus-208",
+      "dungeonId": 208,
+      "donjon": "Pinacle du Temple",
+      "boss": "Zuhul le Gardien",
+      "imageSource": "img/boss/dofus/dofus-208.png",
+      "niveau": 200,
+      "zone": "La Source",
+      "position": "21,64",
+      "clef": "Aucune",
       "succes": [
-        "Aucun"
+        "forme ultime",
+        "5 améliorations",
+        "4 améliorations",
+        "3 améliorations",
+        "2 améliorations",
+        "1 amélioration"
+      ]
+    },
+    {
+      "id": "dofus-209",
+      "dungeonId": 209,
+      "donjon": "Puits des Ombrâmes (Aventure)",
+      "boss": "Amertume de la Psychopompe",
+      "imageSource": "img/boss/dofus/dofus-209.png",
+      "niveau": 30,
+      "zone": "La Source",
+      "position": "34,69",
+      "clef": "Aucune",
+      "succes": [
+        "Blitzkrieg",
+        "Hardi",
+        "Trio",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-210",
+      "dungeonId": 210,
+      "donjon": "Puits des Ombrâmes",
+      "boss": "Amertume de la Psychopompe",
+      "imageSource": "img/boss/dofus/dofus-210.png",
+      "niveau": 200,
+      "zone": "La Source",
+      "position": "34,69",
+      "clef": "Aucune",
+      "succes": [
+        "Blitzkrieg",
+        "Hardi",
+        "Trio",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-211",
+      "dungeonId": 211,
+      "donjon": "Arène Vitrifiée (Aventure)",
+      "boss": "Colère de la Protectrice",
+      "imageSource": "img/boss/dofus/dofus-211.png",
+      "niveau": 30,
+      "zone": "La Source",
+      "position": "14,58",
+      "clef": "Aucune",
+      "succes": [
+        "Trio",
+        "Premier",
+        "Statue",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-212",
+      "dungeonId": 212,
+      "donjon": "Arène Vitrifiée",
+      "boss": "Colère de la Protectrice",
+      "imageSource": "img/boss/dofus/dofus-212.png",
+      "niveau": 200,
+      "zone": "La Source",
+      "position": "14,58",
+      "clef": "Aucune",
+      "succes": [
+        "Trio",
+        "Premier",
+        "Statue",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-213",
+      "dungeonId": 213,
+      "donjon": "Cachette du Vent Voyageur (Aventure)",
+      "boss": "Mélancolie de la Vagabonde",
+      "imageSource": "img/boss/dofus/dofus-213.png",
+      "niveau": 30,
+      "zone": "La Source",
+      "position": "19,54",
+      "clef": "Aucune",
+      "succes": [
+        "Hardi",
+        "Premier",
+        "Duo",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-214",
+      "dungeonId": 214,
+      "donjon": "Cachette du Vent Voyageur",
+      "boss": "Mélancolie de la Vagabonde",
+      "imageSource": "img/boss/dofus/dofus-214.png",
+      "niveau": 200,
+      "zone": "La Source",
+      "position": "19,54",
+      "clef": "Aucune",
+      "succes": [
+        "Hardi",
+        "Premier",
+        "Duo",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-215",
+      "dungeonId": 215,
+      "donjon": "Archives d'Écorce (Aventure)",
+      "boss": "Fardeau de l'Historienne",
+      "imageSource": "img/boss/dofus/dofus-215.png",
+      "niveau": 30,
+      "zone": "La Source",
+      "position": "23,57",
+      "clef": "Aucune",
+      "succes": [
+        "Hardi",
+        "Premier",
+        "Duo",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-216",
+      "dungeonId": 216,
+      "donjon": "Archives d'Écorce",
+      "boss": "Fardeau de l'Historienne",
+      "imageSource": "img/boss/dofus/dofus-216.png",
+      "niveau": 200,
+      "zone": "La Source",
+      "position": "23,57",
+      "clef": "Aucune",
+      "succes": [
+        "Hardi",
+        "Premier",
+        "Duo",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-217",
+      "dungeonId": 217,
+      "donjon": "Ordalie des Justes (Aventure)",
+      "boss": "Déni de la Juge",
+      "imageSource": "img/boss/dofus/dofus-217.png",
+      "niveau": 30,
+      "zone": "La Source",
+      "position": "31,51",
+      "clef": "Aucune",
+      "succes": [
+        "Hardi",
+        "Dernier",
+        "Duo",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-218",
+      "dungeonId": 218,
+      "donjon": "Ordalie des Justes",
+      "boss": "Déni de la Juge",
+      "imageSource": "img/boss/dofus/dofus-218.png",
+      "niveau": 200,
+      "zone": "La Source",
+      "position": "31,51",
+      "clef": "Aucune",
+      "succes": [
+        "Hardi",
+        "Dernier",
+        "Duo",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-219",
+      "dungeonId": 219,
+      "donjon": "Échos Hiératiques (Aventure)",
+      "boss": "Tiama",
+      "imageSource": "img/boss/dofus/dofus-219.png",
+      "niveau": 30,
+      "zone": "La Source",
+      "position": "2,5",
+      "clef": "Aucune",
+      "succes": [
+        "Premier",
+        "Statue",
+        "Duo",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-220",
+      "dungeonId": 220,
+      "donjon": "Échos Hiératiques",
+      "boss": "Tiama",
+      "imageSource": "img/boss/dofus/dofus-220.png",
+      "niveau": 200,
+      "zone": "La Source",
+      "position": "2,5",
+      "clef": "Aucune",
+      "succes": [
+        "Premier",
+        "Statue",
+        "Duo",
+        "Spécial"
+      ]
+    },
+    {
+      "id": "dofus-221",
+      "dungeonId": 221,
+      "donjon": "Pinacle du Temple (Aventure)",
+      "boss": "Zuhul le Gardien",
+      "imageSource": "img/boss/dofus/dofus-221.png",
+      "niveau": 40,
+      "zone": "La Source",
+      "position": "21,64",
+      "clef": "Aucune",
+      "succes": [
+        "forme ultime",
+        "5 améliorations",
+        "4 améliorations",
+        "3 améliorations",
+        "2 améliorations",
+        "1 amélioration"
+      ]
+    },
+    {
+      "id": "dofus-222",
+      "dungeonId": 222,
+      "donjon": "Pinacle du Temple (Aventure)",
+      "boss": "Zuhul le Gardien",
+      "imageSource": "img/boss/dofus/dofus-222.png",
+      "niveau": 40,
+      "zone": "La Source",
+      "position": "21,64",
+      "clef": "Aucune",
+      "succes": [
+        "forme ultime",
+        "5 améliorations",
+        "4 améliorations",
+        "3 améliorations",
+        "2 améliorations",
+        "1 amélioration"
+      ]
+    },
+    {
+      "id": "dofus-223",
+      "dungeonId": 223,
+      "donjon": "Pinacle du Temple (Aventure)",
+      "boss": "Zuhul le Gardien",
+      "imageSource": "img/boss/dofus/dofus-223.png",
+      "niveau": 40,
+      "zone": "La Source",
+      "position": "21,64",
+      "clef": "Aucune",
+      "succes": [
+        "forme ultime",
+        "5 améliorations",
+        "4 améliorations",
+        "3 améliorations",
+        "2 améliorations",
+        "1 amélioration"
+      ]
+    },
+    {
+      "id": "dofus-224",
+      "dungeonId": 224,
+      "donjon": "Pinacle du Temple (Aventure)",
+      "boss": "Zuhul le Gardien",
+      "imageSource": "img/boss/dofus/dofus-224.png",
+      "niveau": 40,
+      "zone": "La Source",
+      "position": "21,64",
+      "clef": "Aucune",
+      "succes": [
+        "forme ultime",
+        "5 améliorations",
+        "4 améliorations",
+        "3 améliorations",
+        "2 améliorations",
+        "1 amélioration"
+      ]
+    },
+    {
+      "id": "dofus-225",
+      "dungeonId": 225,
+      "donjon": "Pinacle du Temple (Aventure)",
+      "boss": "Zuhul le Gardien",
+      "imageSource": "img/boss/dofus/dofus-225.png",
+      "niveau": 40,
+      "zone": "La Source",
+      "position": "21,64",
+      "clef": "Aucune",
+      "succes": [
+        "forme ultime",
+        "5 améliorations",
+        "4 améliorations",
+        "3 améliorations",
+        "2 améliorations",
+        "1 amélioration"
       ]
     }
   ]
