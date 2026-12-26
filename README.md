@@ -96,7 +96,9 @@ La synchronisation conserve les fiches historiques saisies à la main et appliqu
 
 ### Donjons d'events
 
-Un donjon qui porte un champ `event` (ex. `"event": "Noël"`) n'est tiré par la roulette que si cet event est coché dans ses réglages ; une case apparaît par event présent dans les données, aucune n'est cochée par défaut. Pour Dofus, l'ajouter dans `scripts/dofus-manuel.json` sous l'identifiant du donjon dans le client (`dungeonId`) : la synchronisation garde alors ce donjon même s'il n'est pas proposé dans le lobby, comme les donjons de Nowel, d'Halouine, de Pwâk et de l'Eliocalypse ; pour Wakfu, dans `complements` de `scripts/wakfu-manuel.json`.
+Un donjon qui porte un champ `event` (ex. `"event": "Noël"`) n'est tiré par la roulette que si cet event est coché dans ses réglages ; une case apparaît par event présent dans les données, aucune n'est cochée par défaut. Pour Dofus, l'ajouter dans `scripts/dofus-manuel.json` sous l'identifiant du donjon dans le client (`dungeonId`) : la synchronisation garde alors ce donjon même s'il n'est pas proposé dans le lobby, comme les donjons de Nowel, d'Halouine et de Pwâk (un donjon permanent hors lobby, comme la Tempête de l'Eliocalypse, y figure sans `event`) ; pour Wakfu, dans `complements` de `scripts/wakfu-manuel.json`.
+
+Le Cratère Minus de Vulkania n'est pas dans la table des donjons du client : ses quatre difficultés sont saisies à la main dans `datas/dofus.json`, sans `dungeonId`, et la synchronisation les conserve.
 
 ### Données Wakfu
 

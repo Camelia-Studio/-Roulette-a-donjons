@@ -2607,8 +2607,79 @@
         "Collant",
         "Duo",
         "Spécial"
+      ]
+    },
+    {
+      "id": "vulkania-somnambule",
+      "donjon": "Cratère Minus Somnambule",
+      "boss": "Grozilla et Grasmera Somnambules",
+      "imageSource": "img/boss/dofus/vulkania.png",
+      "niveau": 50,
+      "zone": "Archipel de Vulkania",
+      "position": "-51,40",
+      "clef": "Totem Eh-Rehr ou Passeport de Vulkania tamponné",
+      "succes": [
+        "Chrono",
+        "Statue",
+        "Mains propres",
+        "Duo",
+        "Spécial"
       ],
-      "event": "Eliocalypse"
+      "event": "Vulkania"
+    },
+    {
+      "id": "vulkania-epuise",
+      "donjon": "Cratère Minus Épuisé",
+      "boss": "Grozilla et Grasmera Épuisés",
+      "imageSource": "img/boss/dofus/vulkania.png",
+      "niveau": 100,
+      "zone": "Archipel de Vulkania",
+      "position": "-51,40",
+      "clef": "Totem Eh-Rehr ou Passeport de Vulkania tamponné",
+      "succes": [
+        "Chrono",
+        "Premier",
+        "Collant",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Vulkania"
+    },
+    {
+      "id": "vulkania-fatigue",
+      "donjon": "Cratère Minus Fatigué",
+      "boss": "Grozilla et Grasmera Fatigués",
+      "imageSource": "img/boss/dofus/vulkania.png",
+      "niveau": 150,
+      "zone": "Archipel de Vulkania",
+      "position": "-51,40",
+      "clef": "Totem Eh-Rehr ou Passeport de Vulkania tamponné",
+      "succes": [
+        "Chrono",
+        "Nomade",
+        "Blitzkrieg",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Vulkania"
+    },
+    {
+      "id": "vulkania",
+      "donjon": "Cratère Minus",
+      "boss": "Grozilla et Grasmera",
+      "imageSource": "img/boss/dofus/vulkania.png",
+      "niveau": 200,
+      "zone": "Archipel de Vulkania",
+      "position": "-51,40",
+      "clef": "Totem Eh-Rehr ou Passeport de Vulkania tamponné",
+      "succes": [
+        "Chrono",
+        "Zombie",
+        "Hardi",
+        "Duo",
+        "Spécial"
+      ],
+      "event": "Vulkania"
     }
   ]
 }
