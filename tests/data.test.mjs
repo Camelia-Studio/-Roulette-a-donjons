@@ -30,6 +30,21 @@ describe('scripts/wakfu-manuel.json', async () => {
     });
 });
 
+describe("donjons d'events de Dofus", async () => {
+    const { donjons } = JSON.parse(await readFile(new URL('datas/dofus.json', root), 'utf8'));
+
+    it('a les donjons de Vulkania, un par difficulté', () => {
+        const vulkania = donjons.filter((donjon) => donjon.event === 'Vulkania');
+        assert.deepEqual(vulkania.map((donjon) => donjon.niveau), [50, 100, 150, 200]);
+    });
+
+    it("propose la Tempête de l'Eliocalypse toute l'année", () => {
+        const eliocalypse = donjons.find((donjon) => donjon.dungeonId === 121);
+        assert.ok(eliocalypse);
+        assert.equal(eliocalypse.event, undefined);
+    });
+});
+
 for (const game of games) {
     // datas/wakfu.json est créé par la CI (workflow sync-wakfu) : il peut manquer dans une copie neuve.
     const text = await readFile(new URL(`datas/${game}.json`, root), 'utf8').catch(() => null);

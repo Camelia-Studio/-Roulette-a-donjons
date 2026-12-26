@@ -109,13 +109,13 @@ include "partials/head.php";
                 <details class="faq-item" data-keywords="easter egg donjon événementiel nowel vulkania">
                     <summary>Je ne tombe jamais sur les donjons événementiels, est-ce normal ?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
                     <div class="faq-answer prose">
-                        <p><strong>Oui, c'est tout à fait normal !</strong> Nous avons choisi de ne pas intégrer les donjons qui ne sont pas accessibles toute l'année, par exemple :</p>
+                        <p><strong>Oui, c'est tout à fait normal !</strong> Par défaut, la roulette écarte les donjons qui ne sont pas accessibles toute l'année, par exemple :</p>
                         <ul class="bullets">
                             <li>les donjons de Nowel ;</li>
                             <li>les donjons de Vulkania ;</li>
                             <li>les autres événements temporaires.</li>
                         </ul>
-                        <p>Cela évite de vous proposer un donjon inaccessible au moment où vous utilisez l'outil.</p>
+                        <p>Cela évite de vous proposer un donjon inaccessible au moment où vous utilisez l'outil. Quand un event est en cours, cochez-le dans les réglages de la roulette pour que ses donjons puissent être tirés.</p>
                     </div>
                 </details>
 

@@ -77,9 +77,9 @@ function mergeCatalog(previous, game, overrides) {
     const name = (row) => nameOf(row, game.texts);
 
     for (const dungeon of Object.values(game.Dungeons)) {
-        // Les donjons d'events ne sont pas dans le lobby : on garde ceux que dofus-manuel.json rattache à un event.
-        const isEvent = Boolean(overrides[dungeon.id]?.event);
-        if (!(dungeon.availableInLobby || isEvent) || !dungeon.bosses.length) continue;
+        // Certains donjons (events, Eliocalypse) ne sont pas dans le lobby : on garde ceux que cite dofus-manuel.json.
+        const isListed = dungeon.id in overrides;
+        if (!(dungeon.availableInLobby || isListed) || !dungeon.bosses.length) continue;
 
         const donjon = name(dungeon);
         const monster = game.Monsters[dungeon.bosses[0]];

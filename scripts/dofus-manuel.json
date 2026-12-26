@@ -14,6 +14,6 @@
   "111": { "event": "Pwâk" },
   "112": { "event": "Pwâk" },
   "113": { "event": "Pwâk" },
-  "121": { "event": "Eliocalypse", "boss": "Cavaliers de l'Eliocalypse" },
+  "121": { "boss": "Cavaliers de l'Eliocalypse" },
   "122": { "boss": "Hanshi et Shihan" }
 }
